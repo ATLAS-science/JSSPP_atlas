@@ -1,0 +1,416 @@
+# One row per programme item of JSSPP. Read by tools/import_items.py.
+year	kind	title	people	source
+1995	session	Organizers		https://doi.org/10.1007/3-540-60153-8
+1995	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/3-540-60153-8
+1995	session	Papers		https://doi.org/10.1007/3-540-60153-8
+1995	paper	Parallel job scheduling: Issues and approaches	Dror G. Feitelson#f/DGFeitelson;Larry Rudolph#56/3748	https://dblp.org/rec/conf/jsspp/FeitelsonR95.html
+1995	paper	Scheduling on the Tera MTA	Gail A. Alverson#58/2427;Simon Kahan#99/5342;Richard Korry#03/6769;Cathy McCann#06/6991;Burton J. Smith#36/6104	https://dblp.org/rec/conf/jsspp/AlversonKKMS95.html
+1995	paper	A scalable multi-discipline, multiple-processor scheduling framework for IRIX	James M. Barton#09/3258;Nawaf Bitar#65/3851	https://dblp.org/rec/conf/jsspp/BartonB95.html
+1995	paper	Scheduling to reduce memory coherence overhead on coarse-grain multiprocessors	Christopher Connelly#24/3992;Carla Schlatter Ellis#e/CSEllis	https://dblp.org/rec/conf/jsspp/ConnellyE95.html
+1995	paper	Time Space Sharing Scheduling and architectural support	Atsushi Hori#81/7017;Takashi Yokota#93/2272;Yutaka Ishikawa#97/6217;Shuichi Sakai#56/2263;Hiroki Konaka#21/736;Munenori Maeda#88/6203;Takashi Tomokiyo#28/3617;Jörg Nolte#85/1892;Hiroshi Matsuoka#52/224;Kazuaki Okamoto#16/995;Hideo Hirono#85/2803	https://dblp.org/rec/conf/jsspp/HoriYISKMTNMOH95.html
+1995	paper	Demand-based coscheduling of parallel jobs on multiprogrammed multiprocessors	Patrick Sobalvarro#17/198;William E. Weihl#16/6237	https://dblp.org/rec/conf/jsspp/SobalvarroW95.html
+1995	paper	Multiprocessor scheduling for high-variability service time distributions	Eric W. Parsons#44/5788;Kenneth C. Sevcik#s/KennethCSevcik	https://dblp.org/rec/conf/jsspp/ParsonsS95.html
+1995	paper	The interaction between memory allocation and adaptive partitioning in message-passing multicomputers	Sanjeev Setia#10/2676	https://dblp.org/rec/conf/jsspp/Setia95.html
+1995	paper	Analysis of non-work-conserving processor partitioning policies	Emilia Rosti#14/969;Evgenia Smirni#s/EvgeniaSmirni;Giuseppe Serazzi#31/2878;Lawrence W. Dowdy#d/LWDowdy	https://dblp.org/rec/conf/jsspp/RostiSSD95.html
+1995	paper	Loop-Level Process Control: An effective processor allocation policy for multiprogrammed shared-memory multiprocessors	Kelvin K. Yue#57/6877;David J. Lilja#38/5692	https://dblp.org/rec/conf/jsspp/YueL95.html
+1995	paper	A microeconomic scheduler for parallel computers	Ion Stoica#s/IonStoica;Hussein M. Abdel-Wahab#a/HusseinMAbdelWahab;Alex Pothen#03/854	https://dblp.org/rec/conf/jsspp/StoicaAP95.html
+1995	paper	On the benefits and limitations of dynamic partitioning in parallel computer systems	Mark S. Squillante#67/3865	https://dblp.org/rec/conf/jsspp/Squillante95.html
+1995	paper	Intelligent fuzzy control to augment scheduling capabilities of network queuing systems	Oscar Kipersztok#37/2258;James C. Patterson#42/6362	https://dblp.org/rec/conf/jsspp/KipersztokP95.html
+1995	paper	Parallel processing on dynamic resources with CARMI	Jim Pruyne#28/74;Miron Livny#l/MironLivny	https://dblp.org/rec/conf/jsspp/PruyneL95.html
+1995	paper	Job scheduling under the Portable Batch System	Robert L. Henderson#19/1699	https://dblp.org/rec/conf/jsspp/Henderson95.html
+1995	paper	The ANL/IBM SP scheduling system	David A. Lifka#l/DavidALifka	https://dblp.org/rec/conf/jsspp/Lifka95.html
+1995	paper	Requirements of the Cornell Theory Center for resource management and process scheduling	Marcy E. Rosenkrantz#41/6926;David J. Schneider#16/49-4;Roslyn Leibensperger#42/6242;Melinda Shore#23/4156;John Zollweg#56/6802	https://dblp.org/rec/conf/jsspp/RosenkrantzSLSZ95.html
+1995	paper	Job management requirements for nas parallel systems and clusters	William Saphir#85/6748;Leigh Ann Tanner#42/3225;Bernard Traversat#71/1787	https://dblp.org/rec/conf/jsspp/SaphirTT95.html
+1995	paper	Job characteristics of a production parallel scientific workload on the NASA Ames iPSC/860	Dror G. Feitelson#f/DGFeitelson;Bill Nitzberg#39/5452	https://dblp.org/rec/conf/jsspp/FeitelsonN95.html
+1996	session	Organizers		https://doi.org/10.1007/BFb0022283
+1996	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/BFb0022283
+1996	session	Papers		https://doi.org/10.1007/BFb0022283
+1996	paper	Toward convergence in job schedulers for parallel supercomputers	Dror G. Feitelson#f/DGFeitelson;Larry Rudolph#56/3748	https://dblp.org/rec/conf/jsspp/FeitelsonR96.html
+1996	paper	Workload evolution on the Cornell Theory Center IBM SP2	Steven Hotovy#25/523	https://dblp.org/rec/conf/jsspp/Hotovy96.html
+1996	paper	The EASY — LoadLeveler API project	Joseph Skovira#60/3372;Waiman Chan#89/1173;Honbo Zhou#74/5975;David A. Lifka#l/DavidALifka	https://dblp.org/rec/conf/jsspp/SkoviraCZL96.html
+1996	paper	A batch scheduler for the Intel Paragon with a non-contiguous node allocation algorithm	Michael Wan#84/4643;Reagan W. Moore#m/ReaganMoore;George Kremenek#18/3083;Ken Steube#95/5025	https://dblp.org/rec/conf/jsspp/WanMKS96.html
+1996	paper	Architecture-independent request-scheduling with tight waiting-time estimations	Jörn Gehring#10/3160;Friedhelm Ramme#27/601	https://dblp.org/rec/conf/jsspp/GehringR96.html
+1996	paper	Packing schemes for gang scheduling	Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/Feitelson96.html
+1996	paper	A gang scheduling design for multiprogrammed parallel computing environments	Fang Wang#35/5625;Hubertus Franke#17/3453;Marios C. Papaefthymiou#73/197;Pratap Pattnaik#47/6258;Larry Rudolph#56/3748;Mark S. Squillante#67/3865	https://dblp.org/rec/conf/jsspp/WangFPPRS96.html
+1996	paper	Implementation of gang-scheduling on workstation cluster	Atsushi Hori#81/7017;Hiroshi Tezuka#08/4413;Yutaka Ishikawa#97/6217;Noriyuki Soda#49/7044;Hiroki Konaka#21/736;Munenori Maeda#88/6203	https://dblp.org/rec/conf/jsspp/HoriTISKM96.html
+1996	paper	Managing checkpoints for parallel programs	Jim Pruyne#28/74;Miron Livny#l/MironLivny	https://dblp.org/rec/conf/jsspp/PruyneL96.html
+1996	paper	Using runtime measured workload characteristics in parallel processor scheduling	Thu D. Nguyen#n/ThuDNguyen;Raj Vaswani#97/1861;John Zahorjan#z/JZahorjan	https://dblp.org/rec/conf/jsspp/NguyenVZ96.html
+1996	paper	Parallel application characterization for multiprocessor scheduling policy design	Thu D. Nguyen#n/ThuDNguyen;Raj Vaswani#97/1861;John Zahorjan#z/JZahorjan	https://dblp.org/rec/conf/jsspp/NguyenVZ96a.html
+1996	paper	Dynamic vs. static quantum-based parallel processor allocation	Su-Hui Chiang#78/4383;Mary K. Vernon#v/MaryKVernon	https://dblp.org/rec/conf/jsspp/ChiangV96.html
+1996	paper	Dynamic versus adaptive processor allocation policies for message passing parallel computers: An empirical comparison	Jitendra Padhye#p/JPadhye;Lawrence W. Dowdy#d/LWDowdy	https://dblp.org/rec/conf/jsspp/PadhyeD96.html
+1996	paper	Dynamic partitioning in different distributed-memory environments	Nayeem Islam#38/3967;Andreas L. Prodromidis#14/4744;Mark S. Squillante#67/3865	https://dblp.org/rec/conf/jsspp/IslamPS96.html
+1996	paper	Locality-information-based scheduling in shared-memory multiprocessors	Frank Bellosa#b/FrankBellosa	https://dblp.org/rec/conf/jsspp/Bellosa96.html
+1997	session	Organizers		https://doi.org/10.1007/3-540-63574-2
+1997	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/3-540-63574-2
+1997	session	Papers		https://doi.org/10.1007/3-540-63574-2
+1997	paper	Theory and practice in parallel job scheduling	Dror G. Feitelson#f/DGFeitelson;Larry Rudolph#56/3748;Uwe Schwiegelshohn#10/489;Kenneth C. Sevcik#s/KennethCSevcik;Parkson Wong#33/6421	https://dblp.org/rec/conf/jsspp/FeitelsonRSSW97.html
+1997	paper	Using queue time predictions for processor allocation	Allen B. Downey#62/6735	https://dblp.org/rec/conf/jsspp/Downey97.html
+1997	paper	A historical application profiler for use by parallel schedulers	Richard Gibbons#19/5902	https://dblp.org/rec/conf/jsspp/Gibbons97.html
+1997	paper	Memory usage in the LANL CM-5 workload	Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/Feitelson97.html
+1997	paper	Modeling of workload in MPPs	Joefon Jann#02/6879;Pratap Pattnaik#47/6258;Hubertus Franke#17/3453;Fang Wang#35/5625;Joseph Skovira#60/3372;Joseph Riordan#45/5427	https://dblp.org/rec/conf/jsspp/JannPFWSR97.html
+1997	paper	PScheD Political scheduling on the CRAY T3E	Richard N. Lagerstrom#79/1223;Stephan K. Gipp#57/837	https://dblp.org/rec/conf/jsspp/LagerstromG97.html
+1997	paper	An experimental evaluation of processor pool-based scheduling for shared-memory NUMA multiprocessors	Tim Brecht#b/TimBrecht	https://dblp.org/rec/conf/jsspp/Brecht97.html
+1997	paper	Implementing multiprocessor scheduling disciplines	Eric W. Parsons#44/5788;Kenneth C. Sevcik#s/KennethCSevcik	https://dblp.org/rec/conf/jsspp/ParsonsS97.html
+1997	paper	Objective-oriented algorithm for job scheduling in parallel heterogeneous systems	Pham Hong Hanh#77/4451;Valery Simonenko#67/3686	https://dblp.org/rec/conf/jsspp/HanhS97.html
+1997	paper	Implications of I/O for gang scheduled workloads	Walter Lee#64/797;Matthew I. Frank#10/5657;Victor Lee#89/226;Kenneth Mackenzie#28/314;Larry Rudolph#56/3748	https://dblp.org/rec/conf/jsspp/LeeFLMR97.html
+1997	paper	Improved utilization and responsiveness with gang scheduling	Dror G. Feitelson#f/DGFeitelson;Morris A. Jette#64/5228	https://dblp.org/rec/conf/jsspp/FeitelsonJ97.html
+1997	paper	Global state detection using network preemption	Atsushi Hori#81/7017;Hiroshi Tezuka#08/4413;Yutaka Ishikawa#97/6217	https://dblp.org/rec/conf/jsspp/HoriTI97.html
+1997	paper	Performance evaluation of gang scheduling for parallel and distributed multiprogramming	Fang Wang#35/5625;Marios C. Papaefthymiou#73/197;Mark S. Squillante#67/3865	https://dblp.org/rec/conf/jsspp/WangPS97.html
+1998	session	Organizers		https://doi.org/10.1007/BFb0053977
+1998	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/BFb0053977
+1998	session	Papers		https://doi.org/10.1007/BFb0053977
+1998	paper	Metrics and benchmarking for parallel job scheduling	Dror G. Feitelson#f/DGFeitelson;Larry Rudolph#56/3748	https://dblp.org/rec/conf/jsspp/FeitelsonR98.html
+1998	paper	A comparative study of real workload traces and synthetic workload models for parallel job scheduling	Virginia Mary Lo#l/VMLo;Jens Mache#m/JensMache;Kurt J. Windisch#40/307	https://dblp.org/rec/conf/jsspp/LoMW98.html
+1998	paper	Lachesis: A job scheduler for the cray T3E	Allen B. Downey#62/6735	https://dblp.org/rec/conf/jsspp/Downey98.html
+1998	paper	A resource management architecture for metacomputing systems	Karl Czajkowski#62/5912;Ian T. Foster#f/IanTFoster;Nicholas T. Karonis#97/5929;Carl Kesselman#06/4477;Stuart Martin#28/997;Warren Smith#11/5082;Steven Tuecke#63/5605	https://dblp.org/rec/conf/jsspp/CzajkowskiFKKMST98.html
+1998	paper	Implementing the combination of time sharing and space sharing on AP/Linux	Kuniyasu Suzaki#22/2784;David Walsh#86/4050-6	https://dblp.org/rec/conf/jsspp/SuzakiW98.html
+1998	paper	Job scheduling scheme for pure space sharing among rigid jobs	Kento Aida#70/4912;Hironori Kasahara#71/825;Seinosuke Narita#41/132	https://dblp.org/rec/conf/jsspp/AidaKN98.html
+1998	paper	Predicting application run times using historical information	Warren Smith#11/5082;Ian T. Foster#f/IanTFoster;Valerie E. Taylor#50/1380	https://dblp.org/rec/conf/jsspp/SmithFT98.html
+1998	paper	Job scheduling strategies for networks of workstations	Bing Bing Zhou#60/6545;Richard P. Brent#b/RichardPBrent;David Walsh#86/4050-6;Kuniyasu Suzaki#22/2784	https://dblp.org/rec/conf/jsspp/ZhouBWS98.html
+1998	paper	Probabilistic loop scheduling considering communication overhead	Sissades Tongsima#29/1264;Chantana Chantrapornchai#c/CChantrapornchai;Edwin Hsing-Mean Sha#27/2376	https://dblp.org/rec/conf/jsspp/TongsimaCS98.html
+1998	paper	Improving first-come-first-serve job scheduling by gang scheduling	Uwe Schwiegelshohn#10/489;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/jsspp/SchwiegelshohnY98.html
+1998	paper	Expanding symmetric multiprocessor capability through gang scheduling	Morris A. Jette#64/5228	https://dblp.org/rec/conf/jsspp/Jette98.html
+1998	paper	Overhead analysis of preemptive gang scheduling	Atsushi Hori#81/7017;Hiroshi Tezuka#08/4413;Yutaka Ishikawa#97/6217	https://dblp.org/rec/conf/jsspp/HoriTI98.html
+1998	paper	Dynamic coscheduling on workstation clusters	Patrick Sobalvarro#17/198;Scott Pakin#01/397;William E. Weihl#16/6237;Andrew A. Chien#c/AAChien	https://dblp.org/rec/conf/jsspp/SobalvarroPWC98.html
+1999	session	Organizers		https://doi.org/10.1007/3-540-47954-6
+1999	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/3-540-47954-6
+1999	session	Papers		https://doi.org/10.1007/3-540-47954-6
+1999	paper	Scheduling for Parallel Supercomputing: A Historical Perspective of Achievable Utilization	James Patton Jones#21/3427;Bill Nitzberg#39/5452	https://dblp.org/rec/conf/ipps/JonesN99.html
+1999	paper	On the Design and Evaluation of Job Scheduling Algorithms	Jochen Krallmann#85/408;Uwe Schwiegelshohn#10/489;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/ipps/KrallmannSY99.html
+1999	paper	Comparing Logs and Models of Parallel Workloads Using the Co-plot Method	David Talby#76/1644;Dror G. Feitelson#f/DGFeitelson;Adi Raveh#84/4018	https://dblp.org/rec/conf/ipps/TalbyFR99.html
+1999	paper	Benchmarks and Standards for the Evaluation of Parallel Job Schedulers	Steve J. Chapin#c/SJChapin;Walfredo Cirne#20/2031;Dror G. Feitelson#f/DGFeitelson;James Patton Jones#21/3427;Scott T. Leutenegger#l/STLeutenegger;Uwe Schwiegelshohn#10/489;Warren Smith#11/5082;David Talby#76/1644	https://dblp.org/rec/conf/ipps/ChapinCFJLSST99.html
+1999	paper	The Effect of Correlating Quantum Allocation and Job Size for Gang Scheduling	Gaurav D. Ghare#78/2651;Scott T. Leutenegger#l/STLeutenegger	https://dblp.org/rec/conf/ipps/GhareL99.html
+1999	paper	Scheduling on AP/Linux for Fine and Coarse Grain Parallel Processes	Kuniyasu Suzaki#22/2784;David Walsh#86/4050-6	https://dblp.org/rec/conf/ipps/SuzakiW99.html
+1999	paper	Job Re-packing for Enhancing the Performance of Gang Scheduling	Bing Bing Zhou#60/6545;Richard P. Brent#b/RichardPBrent;Chris W. Johnson#40/8339-2;David Walsh#86/4050-6	https://dblp.org/rec/conf/ipps/ZhouBJW99.html
+1999	paper	Process Tracking for Parallel Job Control	Hubertus Franke#17/3453;José E. Moreira#12/1593;Pratap Pattnaik#47/6258	https://dblp.org/rec/conf/ipps/FrankeMP99.html
+1999	paper	The Legion Resource Management System	Steve J. Chapin#c/SJChapin;Dimitrios Katramatos#67/3973;John F. Karpovich#28/663;Andrew S. Grimshaw#g/AndrewSGrimshaw	https://dblp.org/rec/conf/ipps/ChapinKKG99.html
+1999	paper	Scheduling a Metacomputer with Uncooperative Sub-schedulers	Jörn Gehring#10/3160;Thomas Preiss#96/1409	https://dblp.org/rec/conf/ipps/GehringP99.html
+1999	paper	Using Run-Time Predictions to Estimate Queue Wait Times and Improve Scheduler Performance	Warren Smith#11/5082;Valerie E. Taylor#50/1380;Ian T. Foster#f/IanTFoster	https://dblp.org/rec/conf/ipps/SmithTF99.html
+1999	paper	Deterministic Batch Scheduling without Static Partitioning	Kostadis Roussos#08/1334;Nawaf Bitar#65/3851;Robert English#42/3212	https://dblp.org/rec/conf/ipps/RoussosBE99.html
+2000	session	Organizers		https://doi.org/10.1007/3-540-39997-6
+2000	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/3-540-39997-6
+2000	session	Papers		https://doi.org/10.1007/3-540-39997-6
+2000	paper	Effect of Job Size Characteristics on Job Scheduling Performance	Kento Aida#70/4912	https://dblp.org/rec/conf/jsspp/Aida00.html
+2000	paper	Improving Parallel Job Scheduling Using Runtime Measurements	Fabrício Alves Barbosa da Silva#22/9778;Isaac D. Scherson#s/IsaacDScherson	https://dblp.org/rec/conf/jsspp/SilvaS00.html
+2000	paper	Valuation of Ultra-scale Computing Systems	Larry Rudolph#56/3748;Paul H. Smith#56/4668	https://dblp.org/rec/conf/jsspp/RudolphS00.html
+2000	paper	System Utilization Benchmark on the Cray T3E and IBM SP	Adrian T. Wong#32/1789;Leonid Oliker#74/1801;William T. C. Kramer#28/5204;Teresa L. Kaltz#72/5258;David H. Bailey#74/2925	https://dblp.org/rec/conf/jsspp/WongOKKB00.html
+2000	paper	A Critique of ESP	Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/Feitelson00.html
+2000	paper	Resource Allocation Schemes for Gang Scheduling	Bing Bing Zhou#60/6545;David Walsh#86/4050-6;Richard P. Brent#b/RichardPBrent	https://dblp.org/rec/conf/jsspp/ZhouWB00.html
+2000	paper	A Tool to Schedule Parallel Applications on Multiprocessors: The NANOS CPU Manager	Xavier Martorell#04/3016;Julita Corbalán#55/6520;Dimitrios S. Nikolopoulos#50/1235;Nacho Navarro#88/6620;Eleftherios D. Polychronopoulos#44/6998;Theodore S. Papatheodorou#65/3903;Jesús Labarta#87/4934	https://dblp.org/rec/conf/jsspp/MartorellCNNPPL00.html
+2000	paper	Time-Sharing Parallel Jobs in the Presence of Multiple Resource Requirements	Fabrizio Petrini#81/5123;Wu-chun Feng#82/6853	https://dblp.org/rec/conf/jsspp/PetriniF00.html
+2000	paper	The Performance Impact of Advance Reservation Meta-scheduling	Quinn Snell#94/6315;Mark J. Clement#87/6918;David B. Jackson#69/2034;Chad Gregory#23/1356	https://dblp.org/rec/conf/jsspp/SnellCJG00.html
+2000	paper	The Influence of the Structure and Sizes of Jobs on the Performance of Co-allocation	Anca I. D. Bucur#82/951;Dick H. J. Epema#e/DickHJEpema	https://dblp.org/rec/conf/jsspp/BucurE00.html
+2000	paper	Load Balancing for Minimizing Execution Time of a Target Job on a Network of Heterogeneous Workstations	S.-Y. Lee#63/5770;C.-H. Cho#93/3606	https://dblp.org/rec/conf/jsspp/LeeC00.html
+2000	paper	Adaptive Selection of Partition Size for Supercomputer Requests	Walfredo Cirne#20/2031;Francine Berman#b/FBerman	https://dblp.org/rec/conf/jsspp/CirneB00.html
+2001	session	Organizers		https://doi.org/10.1007/3-540-45540-X
+2001	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748	https://doi.org/10.1007/3-540-45540-X
+2001	session	Papers		https://doi.org/10.1007/3-540-45540-X
+2001	paper	Performance Evaluation with Heavy Tailed Distributions	Mark Crovella#c/MarkCrovella	https://dblp.org/rec/conf/jsspp/Crovella01.html
+2001	paper	SRPT Scheduling for Web Servers	Mor Harchol-Balter#01/3967;Nikhil Bansal#69/5601;Bianca Schroeder#s/BiancaSchroeder;Mukesh Agrawal#98/664-2	https://dblp.org/rec/conf/jsspp/Harchol-BalterBSA01.html
+2001	paper	An Efficient and Scalable Coscheduling Technique for Large Symmetric Multiprocessor Clusters	Andy B. Yoo#05/1212;Morris A. Jette#64/5228	https://dblp.org/rec/conf/jsspp/YooJ01.html
+2001	paper	Coscheduling under Memory Constraints in a NOW Environment	Francesc Giné#49/3854;Francesc Solsona#63/5990;Porfidio Hernández#80/759;Emilio Luque#92/4942	https://dblp.org/rec/conf/jsspp/GineSHL01.html
+2001	paper	The Influence of Communication on the Performance of Co-allocation	Anca I. D. Bucur#82/951;Dick H. J. Epema#e/DickHJEpema	https://dblp.org/rec/conf/jsspp/BucurE01.html
+2001	paper	Core Algorithms of the Maui Scheduler	David B. Jackson#69/2034;Quinn Snell#94/6315;Mark J. Clement#87/6918	https://dblp.org/rec/conf/jsspp/JacksonSC01.html
+2001	paper	On the Development of an Efficient Coscheduling System	Bing Bing Zhou#60/6545;Richard P. Brent#b/RichardPBrent	https://dblp.org/rec/conf/jsspp/ZhouB01.html
+2001	paper	Effects of Memory Performance on Parallel Job Scheduling	G. Edward Suh#09/5657;Larry Rudolph#56/3748;Srinivas Devadas#14/3973	https://dblp.org/rec/conf/jsspp/SuhRD01.html
+2001	paper	An Integrated Approach to Parallel Scheduling Using Gang-Scheduling, Backfilling, and Migration	Yanyong Zhang#44/2799;Hubertus Franke#17/3453;José E. Moreira#12/1593;Anand Sivasubramaniam#72/3356	https://dblp.org/rec/conf/jsspp/ZhangFMS01.html
+2001	paper	Characteristics of a Large Shared Memory Production Workload	Su-Hui Chiang#78/4383;Mary K. Vernon#v/MaryKVernon	https://dblp.org/rec/conf/jsspp/ChiangV01.html
+2001	paper	Metrics for Parallel Job Scheduling and Their Convergence	Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/Feitelson01.html
+2002	session	Organizers		https://doi.org/10.1007/3-540-36180-4
+2002	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/3-540-36180-4
+2002	session	Papers		https://doi.org/10.1007/3-540-36180-4
+2002	paper	A Self-Tuning Job Scheduler Family with Dynamic Policy Switching	Achim Streit#s/AchimStreit	https://dblp.org/rec/conf/jsspp/Streit02.html
+2002	paper	Preemption Based Backfill	Quinn Snell#94/6315;Mark J. Clement#87/6918;David B. Jackson#69/2034	https://dblp.org/rec/conf/jsspp/SnellCJ02.html
+2002	paper	Job Scheduling for the BlueGene/L System	Elie Krevat#50/4099;José G. Castaños#74/2394;José E. Moreira#12/1593	https://dblp.org/rec/conf/jsspp/KrevatCM02.html
+2002	paper	Selective Reservation Strategies for Backfill Job Scheduling	Srividya Srinivasan#61/4739;Rajkumar Kettimuthu#93/756;Vijay Subramani#64/1497;P. Sadayappan#s/PSadayappan	https://dblp.org/rec/conf/jsspp/SrinivasanKSS02.html
+2002	paper	Multiple-Queue Backfilling Scheduling with Priorities and Reservations for Parallel Systems	Barry G. Lawson#l/BarryLawson;Evgenia Smirni#s/EvgeniaSmirni	https://dblp.org/rec/conf/jsspp/LawsonS02.html
+2002	paper	Scheduling Jobs on Parallel Systems Using a Relaxed Backfill Strategy	William A. Ward Jr.#89/6001;Carrie L. Mahood#92/3988;John E. West#66/3145-1	https://dblp.org/rec/conf/jsspp/WardMW02.html
+2002	paper	The Impact of More Accurate Requested Runtimes on Production Job Scheduling Performance	Su-Hui Chiang#78/4383;Andrea C. Arpaci-Dusseau#a/AndreaCArpaciDusseau;Mary K. Vernon#v/MaryKVernon	https://dblp.org/rec/conf/jsspp/ChiangAV02.html
+2002	paper	Economic Scheduling in Grid Computing	Carsten Ernemann#62/5157;Volker Hamscher#89/4635;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/jsspp/ErnemannHY02.html
+2002	paper	SNAP: A Protocol for Negotiating Service Level Agreements and Coordinating Resource Management in Distributed Systems	Karl Czajkowski#62/5912;Ian T. Foster#f/IanTFoster;Carl Kesselman#06/4477;Volker Sander#85/1816;Steven Tuecke#63/5605	https://dblp.org/rec/conf/jsspp/CzajkowskiFKST02.html
+2002	paper	Local versus Global Schedulers with Processor Co-allocation in Multicluster Systems	Anca I. D. Bucur#82/951;Dick H. J. Epema#e/DickHJEpema	https://dblp.org/rec/conf/jsspp/BucurE02.html
+2002	paper	Practical Heterogeneous Placeholder Scheduling in Overlay Metacomputers: Early Experiences	Christopher Pinchak#60/1887;Paul Lu#87/289;Mark Goldenberg#94/9797	https://dblp.org/rec/conf/jsspp/PinchakLG02.html
+2002	paper	Current Activities in the Scheduling and Resource Management Area of the Global Grid Forum	Bill Nitzberg#39/5452;Jennifer M. Schopf#01/6038	https://dblp.org/rec/conf/jsspp/NitzbergS02.html
+2003	session	Organizers		https://doi.org/10.1007/10968987
+2003	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/10968987
+2003	session	Papers		https://doi.org/10.1007/10968987
+2003	paper	Scheduling in HPC Resource Management Systems: Queuing vs. Planning	Matthias Hovestadt#47/6729;Odej Kao#24/2656;Axel Keller#27/7001;Achim Streit#s/AchimStreit	https://dblp.org/rec/conf/jsspp/HovestadtKKS03.html
+2003	paper	TrellisDAG: A System for Structured DAG Scheduling	Mark Goldenberg#94/9797;Paul Lu#87/289;Jonathan Schaeffer#s/JonathanSchaeffer	https://dblp.org/rec/conf/jsspp/GoldenbergLS03.html
+2003	paper	SLURM: Simple Linux Utility for Resource Management	Andy B. Yoo#05/1212;Morris A. Jette#64/5228;Mark Grondona#03/691	https://dblp.org/rec/conf/jsspp/YooJG03.html
+2003	paper	OurGrid: An Approach to Easily Assemble Grids with Equitable Resource Sharing	Nazareno Andrade#14/1054;Walfredo Cirne#20/2031;Francisco Vilar Brasileiro#b/FranciscoVilarBrasileiro;Paulo Roisenberg#05/5197	https://dblp.org/rec/conf/jsspp/AndradeCBR03.html
+2003	paper	Scheduling of Parallel Jobs in a Heterogeneous Multi-site Environment	Gerald Sabin#88/1520;Rajkumar Kettimuthu#93/756;Arun Rajan#61/542;P. Sadayappan#s/PSadayappan	https://dblp.org/rec/conf/jsspp/SabinKRS03.html
+2003	paper	A Measurement-Based Simulation Study of Processor Co-allocation in Multicluster Systems	S. Banen#03/1083;Anca I. D. Bucur#82/951;Dick H. J. Epema#e/DickHJEpema	https://dblp.org/rec/conf/jsspp/BanenBE03.html
+2003	paper	Grids for Enterprise Applications	Jerry Rolia#r/JerryRolia;Jim Pruyne#28/74;Xiaoyun Zhu#00/6373;Martin F. Arlitt#76/6339	https://dblp.org/rec/conf/jsspp/RoliaPZA03.html
+2003	paper	Performance Estimation for Scheduling on Shared Networks	Jaspal Subhlok#65/1789;Shreenivasa Venkataramaiah#82/2985	https://dblp.org/rec/conf/jsspp/SubhlokV03.html
+2003	paper	Scaling of Workload Traces	Carsten Ernemann#62/5157;Baiyi Song#06/1412;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/jsspp/ErnemannSY03.html
+2003	paper	Gang Scheduling Extensions for I/O Intensive Workloads	Yanyong Zhang#44/2799;Antony Yang#56/87;Anand Sivasubramaniam#72/3356;José E. Moreira#12/1593	https://dblp.org/rec/conf/jsspp/ZhangYSM03.html
+2003	paper	Parallel Job Scheduling under Dynamic Workloads	Eitan Frachtenberg#90/939;Dror G. Feitelson#f/DGFeitelson;Juan Fernández#f/JuanFernandezPeinador;Fabrizio Petrini#81/5123	https://dblp.org/rec/conf/jsspp/FrachtenbergFFP03.html
+2003	paper	Backfilling with Lookahead to Optimize the Performance of Parallel Job Scheduling	Edi Shmueli#76/5458;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/ShmueliF03.html
+2003	paper	QoPS: A QoS Based Scheme for Parallel Job Scheduling	Mohammad Islam#93/1275;Pavan Balaji#70/2491;P. Sadayappan#s/PSadayappan;Dhabaleswar K. Panda#p/DhabaleswarKPanda	https://dblp.org/rec/conf/jsspp/IslamBSP03.html
+2004	session	Organizers		https://doi.org/10.1007/b107134
+2004	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Larry Rudolph [organizer]#56/3748;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/b107134
+2004	session	Papers		https://doi.org/10.1007/b107134
+2004	paper	Parallel Job Scheduling — A Status Report	Dror G. Feitelson#f/DGFeitelson;Larry Rudolph#56/3748;Uwe Schwiegelshohn#10/489	https://dblp.org/rec/conf/jsspp/FeitelsonRS04.html
+2004	paper	Scheduling on the Top 50 Machines	Carsten Ernemann#62/5157;Martin Krogmann#10/2100;Joachim Lepping#15/2829;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/jsspp/ErnemannKLY04.html
+2004	paper	Parallel Computer Workload Modeling with Markov Chains	Baiyi Song#06/1412;Carsten Ernemann#62/5157;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/jsspp/SongEY04.html
+2004	paper	Enhancements to the Decision Process of the Self-Tuning dynP Scheduler	Achim Streit#s/AchimStreit	https://dblp.org/rec/conf/jsspp/Streit04.html
+2004	paper	Reconfigurable Gang Scheduling Algorithm	Luís Fabrício Wanderley Góes#49/3151;Carlos Augusto Paiva da Silva Martins#00/5521	https://dblp.org/rec/conf/jsspp/GoesM04.html
+2004	paper	Time-Critical Scheduling on a Well Utilised HPC System at ECMWF Using Loadleveler with Resource Reservation	Graham Holt#80/5640	https://dblp.org/rec/conf/jsspp/Holt04.html
+2004	paper	Inferring the Topology and Traffic Load of Parallel Programs Running in a Virtual Machine Environment	Ashish Gupta#27/4744-3;Peter A. Dinda#95/2040	https://dblp.org/rec/conf/jsspp/GuptaD04.html
+2004	paper	Multi-toroidal Interconnects: Using Additional Communication Links to Improve Utilization of Parallel Computers	Yariv Aridor#74/5689;Tamar Domany#47/132;Oleg Goldshmidt#25/1297;Edi Shmueli#76/5458;José E. Moreira#12/1593;Larry Stockmeier#96/4756	https://dblp.org/rec/conf/jsspp/AridorDGSMS04.html
+2004	paper	Costs and Benefits of Load Sharing in the Computational Grid	Darin England#21/892;Jon B. Weissman#52/4225	https://dblp.org/rec/conf/jsspp/EnglandW04.html
+2004	paper	Workload Characteristics of a Multi-cluster Supercomputer	Hui Li#66/3387-25;David L. Groep#g/DavidLGroep;Lex Wolters#48/3204	https://dblp.org/rec/conf/jsspp/LiGW04.html
+2004	paper	A Dynamic Co-allocation Service in Multicluster Systems	Jove M. P. Sinaga#90/3705;Hashim H. Mohamed#56/2026;Dick H. J. Epema#e/DickHJEpema	https://dblp.org/rec/conf/jsspp/SinagaME04.html
+2004	paper	Exploiting Replication and Data Reuse to Efficiently Schedule Data-Intensive Applications on Grids	Elizeu Santos-Neto#06/1823;Walfredo Cirne#20/2031;Francisco Vilar Brasileiro#b/FranciscoVilarBrasileiro;Aliandro Lima#66/6150	https://dblp.org/rec/conf/jsspp/Santos-NetoCBL04.html
+2004	paper	Performance Implications of Failures in Large-Scale Cluster Scheduling	Yanyong Zhang#44/2799;Mark S. Squillante#67/3865;Anand Sivasubramaniam#72/3356;Ramendra K. Sahoo#99/4767	https://dblp.org/rec/conf/jsspp/ZhangSSS04.html
+2004	paper	Are User Runtime Estimates Inherently Inaccurate?	Cynthia Bailey Lee#15/1462;Yael Schwartzman#22/6851;Jennifer Hardy#93/5295;Allan Snavely#55/1134	https://dblp.org/rec/conf/jsspp/LeeSHS04.html
+2004	paper	Improving Speedup and Response Times by Replicating Parallel Programs on a SNOW	Gaurav D. Ghare#78/2651;Scott T. Leutenegger#l/STLeutenegger	https://dblp.org/rec/conf/jsspp/GhareL04.html
+2004	paper	LOMARC — Lookahead Matchmaking for Multi-resource Coscheduling	Angela C. Sodan#s/AngelaCSodan;Lei Lan#49/3267	https://dblp.org/rec/conf/jsspp/SodanL04.html
+2005	session	Organizers		https://doi.org/10.1007/11605300
+2005	talk	Organizing committee	Dror G. Feitelson [organizer]#f/DGFeitelson;Eitan Frachtenberg [organizer]#90/939;Larry Rudolph [organizer]#56/3748;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/11605300
+2005	session	Papers		https://doi.org/10.1007/11605300
+2005	paper	Modeling User Runtime Estimates	Dan Tsafrir#26/914;Yoav Etsion#89/6105;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/TsafrirEF05.html
+2005	paper	Workload Analysis of a Cluster in a Grid Environment	Emmanuel Medernach#60/2889	https://dblp.org/rec/conf/jsspp/Medernach05.html
+2005	paper	ScoPred–Scalable User-Directed Performance Prediction Using Complexity Modeling and Historical Data	Benjamin J. Lafreniere#64/5496;Angela C. Sodan#s/AngelaCSodan	https://dblp.org/rec/conf/jsspp/LafreniereS05.html
+2005	paper	Open Job Management Architecture for the Blue Gene/L Supercomputer	Yariv Aridor#74/5689;Tamar Domany#47/132;Oleg Goldshmidt#25/1297;Yevgeny Kliteynik#66/4567;José E. Moreira#12/1593;Edi Shmueli#76/5458	https://dblp.org/rec/conf/jsspp/AridorDGKMS05.html
+2005	paper	AnthillSched: A Scheduling Strategy for Irregular and Iterative I/O-Intensive Parallel Jobs	Luís Fabrício Wanderley Góes#49/3151;Pedro Henrique Calais Guerra#21/9989;Bruno Coutinho#16/1230;Leonardo Rocha#89/1792;Wagner Meira Jr.#m/WagnerMeiraJr;Renato Ferreira#f/RACFerreira;Dorgival Olavo Guedes Neto#n/DorgivalOlavoGuedesNeto;Walfredo Cirne#20/2031	https://dblp.org/rec/conf/jsspp/GoesGCRMFNC05.html
+2005	paper	An Extended Evaluation of Two-Phase Scheduling Methods for Animation Rendering	Yunhong Zhou#85/4567;Terence Kelly#64/5765;Janet L. Wiener#w/JanetLWiener;Eric Anderson#38/4483-3	https://dblp.org/rec/conf/jsspp/ZhouKWA05.html
+2005	paper	Co-scheduling with User-Settable Reservations	Kenneth Yoshimoto#75/6471;Patricia A. Kovatch#20/5276;Phil Andrews#25/2266	https://dblp.org/rec/conf/jsspp/YoshimotoKA05.html
+2005	paper	Scheduling Moldable BSP Tasks	Pierre-François Dutot#63/5885;Marco Aurélio Stelmar Netto#n/MarcoASNetto;Alfredo Goldman#g/AlfredoGoldman;Fabio Kon#k/FabioKon	https://dblp.org/rec/conf/jsspp/DutotNGK05.html
+2005	paper	Evolving Toward the Perfect Schedule: Co-scheduling Job Assignments and Data Replication in Wide-Area Systems Using a Genetic Algorithm	Thomas Phan#74/5955;Kavitha Ranganathan#45/5493;Radu Sion#s/RaduSion	https://dblp.org/rec/conf/jsspp/PhanRS05.html
+2005	paper	Wave Scheduler: Scheduling for Faster Turnaround Time in Peer-Based Desktop Grid Systems	Dayi Zhou#14/4503;Virginia Mary Lo#l/VMLo	https://dblp.org/rec/conf/jsspp/ZhouL05.html
+2005	paper	Enhancing Security of Real-Time Applications on Grids Through Dynamic Scheduling	Tao Xie#x/TaoXie4;Xiao Qin#q/XiaoQin	https://dblp.org/rec/conf/jsspp/XieQ05.html
+2005	paper	Unfairness Metrics for Space-Sharing Parallel Job Schedulers	Gerald Sabin#88/1520;P. Sadayappan#s/PSadayappan	https://dblp.org/rec/conf/jsspp/SabinS05.html
+2005	paper	Pitfalls in Parallel Job Scheduling Evaluation	Eitan Frachtenberg#90/939;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/FrachtenbergF05.html
+2006	session	Organizers		https://doi.org/10.1007/978-3-540-71035-6
+2006	talk	Organizing committee	Eitan Frachtenberg [organizer]#90/939;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/978-3-540-71035-6
+2006	session	Papers		https://doi.org/10.1007/978-3-540-71035-6
+2006	paper	Provably Efficient Two-Level Adaptive Scheduling	Yuxiong He#50/174;Wen-Jing Hsu#26/4850;Charles E. Leiserson#l/CELeiserson	https://dblp.org/rec/conf/jsspp/HeHL06.html
+2006	paper	Scheduling Dynamically Spawned Processes in MPI-2	Márcia C. Cera#35/2207;Guilherme P. Pezzi#22/1603;Maurício L. Pilla#06/5321;Nicolas Maillard#58/1754;Philippe Olivier Alexandre Navaux#74/1262	https://dblp.org/rec/conf/jsspp/CeraPPMN06.html
+2006	paper	Advance Reservation Policies for Workflows	Henan Zhao#87/5076;Rizos Sakellariou#48/2	https://dblp.org/rec/conf/jsspp/ZhaoS06.html
+2006	paper	On Advantages of Scheduling Using Genetic Fuzzy Systems	Carsten Franke#62/5157;Joachim Lepping#15/2829;Uwe Schwiegelshohn#10/489	https://dblp.org/rec/conf/jsspp/FrankeLS06.html
+2006	paper	Moldable Parallel Job Scheduling Using Job Efficiency: An Iterative Approach	Gerald Sabin#88/1520;Matthew Lang#48/6837;P. Sadayappan#s/PSadayappan	https://dblp.org/rec/conf/jsspp/SabinLS06.html
+2006	paper	Adaptive Job Scheduling Via Predictive Job Resource Allocation	Lawrence Barsanti#38/240;Angela C. Sodan#s/AngelaCSodan	https://dblp.org/rec/conf/jsspp/BarsantiS06.html
+2006	paper	A Data Locality Aware Online Scheduling Approach for I/O-Intensive Jobs with File Sharing	Gaurav Khanna#k/GauravKhanna2;Ümit V. Çatalyürek#c/UmitVCatalyurek;Tahsin M. Kurç#26/6088;P. Sadayappan#s/PSadayappan;Joel H. Saltz#s/JoelHSaltz	https://dblp.org/rec/conf/jsspp/0002CKSS06.html
+2006	paper	Volunteer Computing on Clusters	Deepti Vyas#03/1288;Jaspal Subhlok#65/1789	https://dblp.org/rec/conf/jsspp/VyasS06.html
+2006	paper	Load Balancing: Toward the Infinite Network and Beyond	Javier Bustos-Jiménez#26/1093;Denis Caromel#86/2647;José M. Piquer#51/2027	https://dblp.org/rec/conf/jsspp/Bustos-JimenezCP06.html
+2006	paper	Symbiotic Space-Sharing on SDSC’s DataStar System	Jonathan Weinberg#66/2670;Allan Snavely#55/1134	https://dblp.org/rec/conf/jsspp/WeinbergS06.html
+2006	paper	Modeling Job Arrivals in a Data-Intensive Grid	Hui Li#66/3387-25;Michael Muskulus#51/5050;Lex Wolters#48/3204	https://dblp.org/rec/conf/jsspp/LiMW06.html
+2006	paper	On Grid Performance Evaluation Using Synthetic Workloads	Alexandru Iosup#85/2489;Dick H. J. Epema#e/DickHJEpema;Carsten Franke#62/5157;Alexander Papaspyrou#42/4955;Lars Schley#86/3521;Baiyi Song#06/1412;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/jsspp/IosupEFPSSY06.html
+2007	session	Organizers		https://doi.org/10.1007/978-3-540-78699-3
+2007	talk	Organizing committee	Eitan Frachtenberg [organizer]#90/939;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/978-3-540-78699-3
+2007	session	Papers		https://doi.org/10.1007/978-3-540-78699-3
+2007	paper	New Challenges of Parallel Job Scheduling	Eitan Frachtenberg#90/939;Uwe Schwiegelshohn#10/489	https://dblp.org/rec/conf/jsspp/FrachtenbergS07.html
+2007	paper	Group-Wise Performance Evaluation of Processor Co-allocation in Multi-cluster Systems	John Ngubiri#44/4913;Mario van Vliet#38/3166	https://dblp.org/rec/conf/jsspp/NgubiriV07.html
+2007	paper	Enhancing an Open Source Resource Manager with Multi-core/Multi-threaded Support	Susanne M. Balle#92/6835;Daniel J. Palermo#21/6525	https://dblp.org/rec/conf/jsspp/BalleP07.html
+2007	paper	A Job Self-scheduling Policy for HPC Infrastructures	Francesc Guim#08/2452;Julita Corbalán#55/6520	https://dblp.org/rec/conf/jsspp/GuimC07.html
+2007	paper	QBETS: Queue Bounds Estimation from Time Series	Daniel Nurmi#14/1489;John Brevik#89/4534;Richard Wolski#w/RichardWolski	https://dblp.org/rec/conf/jsspp/NurmiBW07.html
+2007	paper	Probabilistic Backfilling	Avi Nissimov#21/6589;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/NissimovF07.html
+2007	paper	Impact of Reservations on Production Job Scheduling	Martin Margo#61/2714;Kenneth Yoshimoto#75/6471;Patricia A. Kovatch#20/5276;Phil Andrews#25/2266	https://dblp.org/rec/conf/jsspp/MargoYKA07.html
+2007	paper	Prospects of Collaboration between Compute Providers by Means of Job Interchange	Christian Grimme#94/3183;Joachim Lepping#15/2829;Alexander Papaspyrou#42/4955	https://dblp.org/rec/conf/jsspp/GrimmeLP07.html
+2007	paper	GridARS: An Advance Reservation-Based Grid Co-allocation Framework for Distributed Computing and Network Resources	Atsuko Takefusa#78/3554;Hidemoto Nakada#24/6843;Tomohiro Kudoh#02/6204;Yoshio Tanaka#17/7033;Satoshi Sekiguchi#41/5055	https://dblp.org/rec/conf/jsspp/TakefusaNKTS07.html
+2007	paper	A Self-optimized Job Scheduler for Heterogeneous Server Clusters	Elad Yom-Tov#47/4458;Yariv Aridor#74/5689	https://dblp.org/rec/conf/jsspp/Yom-TovA07.html
+2009	session	Organizers		https://doi.org/10.1007/978-3-642-04633-9
+2009	talk	Organizing committee	Eitan Frachtenberg [organizer]#90/939;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/978-3-642-04633-9
+2009	session	Papers		https://doi.org/10.1007/978-3-642-04633-9
+2009	paper	Dynamic Resource-Critical Workflow Scheduling in Heterogeneous Environments	Yili Gong#99/338;Marlon E. Pierce#72/883;Geoffrey Charles Fox#f/GeoffreyFox	https://dblp.org/rec/conf/jsspp/GongPF09.html
+2009	paper	Decentralized Grid Scheduling with Evolutionary Fuzzy Systems	Alexander Fölling#31/7447;Christian Grimme#94/3183;Joachim Lepping#15/2829;Alexander Papaspyrou#42/4955	https://dblp.org/rec/conf/jsspp/FollingGLP09.html
+2009	paper	Analyzing the EGEE Production Grid Workload: Application to Jobs Submission Optimization	Diane Lingrand#21/7030;Johan Montagnat#64/5595;Janusz Martyniak#47/2030;Dave Colling#c/DaveColling	https://dblp.org/rec/conf/jsspp/LingrandMMC09.html
+2009	paper	The Resource Usage Aware Backfilling	Francesc Guim#08/2452;Ivan Rodero#85/1328;Julita Corbalán#55/6520	https://dblp.org/rec/conf/jsspp/GuimRC09.html
+2009	paper	The Gain of Overbooking	Georg Birkenheuer#75/2705;André Brinkmann#84/2504;Holger Karl#k/HolgerKarl	https://dblp.org/rec/conf/jsspp/BirkenheuerBK09.html
+2009	paper	Modeling Parallel System Workloads with Temporal Locality	Tran Ngoc Minh#26/7447;Lex Wolters#48/3204	https://dblp.org/rec/conf/jsspp/MinhW09.html
+2009	paper	Scheduling Restartable Jobs with Short Test Runs	Ojaswirajanya Thebe#27/7447;David P. Bunde#30/2591;Vitus J. Leung#77/6594	https://dblp.org/rec/conf/jsspp/ThebeBL09.html
+2009	paper	Effects of Topology-Aware Allocation Policies on Scheduling Performance	Jose Antonio Pascual#77/6767;Javier Navaridas#66/5660;José Miguel-Alonso#53/6857	https://dblp.org/rec/conf/jsspp/PascualNM09.html
+2009	paper	Contention-Aware Scheduling with Task Duplication	Oliver Sinnen#06/6045;Andrea To#98/7447;Manpreet Kaur#03/540	https://dblp.org/rec/conf/jsspp/SinnenTK09.html
+2009	paper	Job Admission and Resource Allocation in Distributed Streaming Systems	Joel L. Wolf#32/3383;Nikhil Bansal#69/5601;Kirsten Hildrum#h/KirstenHildrum;Sujay S. Parekh#78/5410;Deepak Rajan#05/2397;Rohit Wagle#40/1228;Kun-Lung Wu#85/3566	https://dblp.org/rec/conf/jsspp/WolfBHPRWW09.html
+2009	paper	Scalability Analysis of Job Scheduling Using Virtual Nodes	Norman Bobroff#43/3687;Richard Coppinger#72/7447;Liana Fong#83/4382;Seetharami R. Seelam#31/6720;Jing Xu#07/1951-12	https://dblp.org/rec/conf/jsspp/BobroffCFSX09.html
+2009	paper	Competitive Two-Level Adaptive Scheduling Using Resource Augmentation	Hongyang Sun#00/2118;Yangjie Cao#66/950;Wen-Jing Hsu#26/4850	https://dblp.org/rec/conf/jsspp/SunCH09.html
+2009	paper	Job Scheduling with Lookahead Group Matchmaking for Time/Space Sharing on Multi-core Parallel Machines	Xijie Zeng#77/7447;Angela C. Sodan#s/AngelaCSodan	https://dblp.org/rec/conf/jsspp/ZengS09.html
+2009	paper	Adaptive Scheduling for QoS Virtual Machines under Different Resource Allocation – Performance Effects and Predictability	Angela C. Sodan#s/AngelaCSodan	https://dblp.org/rec/conf/jsspp/Sodan09.html
+2009	paper	Limits of Work-Stealing Scheduling	Zeljko Vrba#63/4179;Håvard Espeland#53/1221;Pål Halvorsen#56/4802;Carsten Griwodz#17/5731	https://dblp.org/rec/conf/jsspp/VrbaEHG09.html
+2010	session	Organizers		https://doi.org/10.1007/978-3-642-16505-4
+2010	talk	Organizing committee	Eitan Frachtenberg [organizer]#90/939;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/978-3-642-16505-4
+2010	session	Papers		https://doi.org/10.1007/978-3-642-16505-4
+2010	paper	Resource Provisioning in SLA-Based Cluster Computing	Kaiqi Xiong#27/5547;Sang C. Suh#37/6575	https://dblp.org/rec/conf/jsspp/XiongS10.html
+2010	paper	An Advance Reservation-Based Co-allocation Algorithm for Distributed Computers and Network Bandwidth on QoS-Guaranteed Grids	Atsuko Takefusa#78/3554;Hidemoto Nakada#24/6843;Tomohiro Kudoh#02/6204;Yoshio Tanaka#17/7033	https://dblp.org/rec/conf/jsspp/TakefusaNKT10.html
+2010	paper	A Greedy Double Auction Mechanism for Grid Resource Allocation	Ding Ding#99/1757;Siwei Luo#57/4003;Zhan Gao#41/3917	https://dblp.org/rec/conf/jsspp/DingLG10.html
+2010	paper	Risk Aware Overbooking for Commercial Grids	Georg Birkenheuer#75/2705;André Brinkmann#84/2504;Holger Karl#k/HolgerKarl	https://dblp.org/rec/conf/jsspp/BirkenheuerBK10.html
+2010	paper	The Gain of Resource Delegation in Distributed Computing Environments	Alexander Fölling#31/7447;Christian Grimme#94/3183;Joachim Lepping#15/2829;Alexander Papaspyrou#42/4955	https://dblp.org/rec/conf/jsspp/FollingGLP10.html
+2010	paper	A Moldable Online Scheduling Algorithm and Its Application to Parallel Short Sequence Mapping	Erik Saule#84/5849;Doruk Bozdag#48/4731;Ümit V. Çatalyürek#c/UmitVCatalyurek	https://dblp.org/rec/conf/jsspp/SauleBC10.html
+2010	paper	Dynamic Proportional Share Scheduling in Hadoop	Thomas Sandholm#18/1681;Kevin Lai#83/713	https://dblp.org/rec/conf/jsspp/SandholmL10.html
+2010	paper	The Importance of Complete Data Sets for Job Scheduling Simulations	Dalibor Klusácek#90/5373;Hana Rudová#07/4902	https://dblp.org/rec/conf/jsspp/KlusacekR10.html
+2010	paper	Hierarchical Scheduling of DAG Structured Computations on Manycore Processors with Dynamic Thread Grouping	Yinglong Xia#61/3251;Viktor K. Prasanna#p/ViktorKPrasanna;James Li#60/2333	https://dblp.org/rec/conf/jsspp/XiaPL10.html
+2010	paper	Multiplexing Low and High QoS Workloads in Virtual Environments	Sam Verboven#71/1498;Kurt Vanmechelen#49/6770;Jan Broeckhove#79/626	https://dblp.org/rec/conf/jsspp/VerbovenVB10.html
+2010	paper	Proposal and Evaluation of APIs for Utilizing Inter-Core Time Aggregation Scheduler	Satoshi Yamada#52/2842;Shigeru Kusakabe#07/2274	https://dblp.org/rec/conf/jsspp/YamadaK10.html
+2010	paper	Using Inaccurate Estimates Accurately	Dan Tsafrir#26/914	https://dblp.org/rec/conf/jsspp/Tsafrir10.html
+2012	session	Organizers		https://doi.org/10.1007/978-3-642-35867-8
+2012	talk	Organizing committee	Walfredo Cirne [organizer]#20/2031;Narayan Desai [organizer]#01/6327;Eitan Frachtenberg [organizer]#90/939;Uwe Schwiegelshohn [organizer]#10/489	https://doi.org/10.1007/978-3-642-35867-8
+2012	session	Papers		https://doi.org/10.1007/978-3-642-35867-8
+2012	paper	Web-Scale Job Scheduling	Walfredo Cirne#20/2031;Eitan Frachtenberg#90/939	https://dblp.org/rec/conf/jsspp/CirneF12.html
+2012	paper	DEMB: Cache-Aware Scheduling for Distributed Query Processing	Junyong Lee#125/6057;Youngmoon Eom#125/6051;Alan Sussman#s/AlanSussman;Beomseok Nam#39/6491	https://dblp.org/rec/conf/jsspp/LeeESN12.html
+2012	paper	Employing Checkpoint to Improve Job Scheduling in Large-Scale Systems	Shuangcheng Niu#125/6065;Jidong Zhai#72/7413;Xiaosong Ma#m/XiaosongMa;Mingliang Liu#64/8209;Yan Zhai#44/6741;Wenguang Chen#60/810;Weimin Zheng#45/6990	https://dblp.org/rec/conf/jsspp/NiuZMLZCZ12.html
+2012	paper	Multi-objective Processor-Set Selection for Computational Cluster-Systems	N. Peter Drakenberg#35/3996	https://dblp.org/rec/conf/jsspp/Drakenberg12.html
+2012	paper	On Workflow Scheduling for End-to-End Performance Optimization in Distributed Network Environments	Qishi Wu#76/2904;Daqing Yun#124/2230;Xiangyu Lin#120/9092;Yi Gu#83/5894;Wuyin Lin#118/5869;Yangang Liu#118/5870	https://dblp.org/rec/conf/jsspp/WuYLGLL12.html
+2012	paper	Dynamic Kernel/Device Mapping Strategies for GPU-Assisted HPC Systems	Jiadong Wu#63/10101;Weiming Shi#33/5881;Bo Hong#30/6939	https://dblp.org/rec/conf/jsspp/WuSH12.html
+2012	paper	Optimal Co-Scheduling to Minimize Makespan on Chip Multiprocessors	Kai Tian#32/2509;Yunlian Jiang#41/6781;Xipeng Shen#36/4172;Weizhen Mao#30/3409	https://dblp.org/rec/conf/jsspp/TianJSM12.html
+2012	paper	Evaluating Scalability and Efficiency of the Resource and Job Management System on Large HPC Clusters	Yiannis Georgiou#09/306-2;Matthieu Hautreux#125/6068	https://dblp.org/rec/conf/jsspp/GeorgiouH12.html
+2012	paper	Partitioned Parallel Job Scheduling for Extreme Scale Computing	David Brelsford#125/6069;George Chochia#51/1241;Nathan Falk#125/6060;Kailash Marthi#125/6058;Ravindra Sure#125/6072;Norman Bobroff#43/3687;Liana Fong#83/4382;Seetharami Seelam#19/1624	https://dblp.org/rec/conf/jsspp/BrelsfordCFMSBFS12.html
+2012	paper	High-Resolution Analysis of Parallel Job Workloads	David Krakov#125/6055;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/KrakovF12.html
+2012	paper	Identifying Quick Starters: Towards an Integrated Framework for Efficient Predictions of Queue Waiting Times of Batch Parallel Jobs	Rajath Kumar#125/6064;Sathish Vadhiyar#v/SathishSVadhiyar	https://dblp.org/rec/conf/jsspp/KumarV12.html
+2012	paper	On Identifying User Session Boundaries in Parallel Workload Logs	Netanel Zakay#125/6050;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/ZakayF12.html
+2012	paper	Performance and Fairness for Users in Parallel Job Scheduling	Dalibor Klusácek#90/5373;Hana Rudová#07/4902	https://dblp.org/rec/conf/jsspp/KlusacekR12.html
+2012	paper	Comprehensive Workload Analysis and Modeling of a Petascale Supercomputer	Haihang You#89/4494;Hao Zhang#55/2270	https://dblp.org/rec/conf/jsspp/YouZ12.html
+2013	session	Organizers		https://doi.org/10.1007/978-3-662-43779-7
+2013	talk	Organizing committee	Narayan Desai [organizer]#01/6327;Walfredo Cirne [organizer]#20/2031	https://doi.org/10.1007/978-3-662-43779-7
+2013	session	Papers		https://doi.org/10.1007/978-3-662-43779-7
+2013	paper	Analysis of the Jobs Resource Utilization on a Production System	Joseph Emeras#145/1001;Cristian Ruiz#146/6461;Jean-Marc Vincent#17/341;Olivier Richard#81/1910	https://dblp.org/rec/conf/jsspp/EmerasRVR13.html
+2013	paper	Decentralized Preemptive Scheduling Across Heterogeneous Multi-core Grid Resources	Arun Balasubramanian#39/6678;Alan Sussman#s/AlanSussman;Norman M. Sadeh#18/5502	https://dblp.org/rec/conf/jsspp/BalasubramanianSS13.html
+2013	paper	Comparing Performance Heatmaps	David Krakov#125/6055;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/KrakovF13.html
+2013	paper	Distributed Workflow Scheduling Under Throughput and Budget Constraints in Grid Environments	Fei Cao#96/2821;Mengxia Michelle Zhu#z/MengxiaZhu;Dabin Ding#69/8408	https://dblp.org/rec/conf/jsspp/CaoZD13.html
+2013	paper	Multi Resource Fairness: Problems and Challenges	Dalibor Klusácek#90/5373;Hana Rudová#07/4902;Michal Jaros#146/6440	https://dblp.org/rec/conf/jsspp/KlusacekRJ13.html
+2013	paper	Reducing Energy Costs for IBM Blue Gene/P via Power-Aware Job Scheduling	Zhou Zhou#67/2535-6;Zhiling Lan#07/2007;Wei Tang#58/1874-1;Narayan Desai#01/6327	https://dblp.org/rec/conf/jsspp/ZhouLTD13.html
+2013	paper	Heuristics for Resource Matching in Intel’s Compute Farm	Ohad Shai#146/6564;Edi Shmueli#76/5458;Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/ShaiSF13.html
+2013	paper	On Task Assignment in Data Intensive Scalable Computing	Giovanni Agosta#a/GiovanniAgosta;Gerardo Pelosi#80/1811;Ettore Speziale#40/9970	https://dblp.org/rec/conf/jsspp/AgostaPS13.html
+2013	paper	A Periodic Portfolio Scheduler for Scientific Computing in the Data Center	Kefeng Deng#56/1222;Ruben Verboon#146/6476;Kaijun Ren#19/1151;Alexandru Iosup#85/2489	https://dblp.org/rec/conf/jsspp/DengVRI13.html
+2013	paper	Variations of Conservative Backfilling to Improve Fairness	Avinab Rajbhandary#146/6481;David P. Bunde#30/2591;Vitus J. Leung#77/6594	https://dblp.org/rec/conf/jsspp/RajbhandaryBL13.html
+2014	session	Organizers		https://doi.org/10.1007/978-3-319-15789-4
+2014	talk	Organizing committee	Walfredo Cirne [organizer]#20/2031;Narayan Desai [organizer]#01/6327	https://doi.org/10.1007/978-3-319-15789-4
+2014	session	Papers		https://doi.org/10.1007/978-3-319-15789-4
+2014	paper	Bubble Task: A Dynamic Execution Throttling Method for Multi-core Resource Management	Dongyou Seo#137/7228;Myungsun Kim#31/3709-2;Hyeonsang Eom#54/1476;Heon Y. Yeom#58/4211	https://dblp.org/rec/conf/jsspp/SeoKEY14.html
+2014	paper	Real-World Clustering for Task Graphs on Shared Memory Systems	Alexander Herz#27/11140;Chris Pinkau#158/8816	https://dblp.org/rec/conf/jsspp/HerzP14.html
+2014	paper	Experimental Analysis of the Tardiness of Parallel Tasks in Soft Real-Time Systems	Manar Qamhieh#117/0005;Serge Midonnet#46/1575	https://dblp.org/rec/conf/jsspp/QamhiehM14.html
+2014	paper	Multi-resource Aware Fairsharing for Heterogeneous Systems	Dalibor Klusácek#90/5373;Hana Rudová#07/4902	https://dblp.org/rec/conf/jsspp/KlusacekR14.html
+2014	paper	Priority Operators for Fairshare Scheduling	Gonzalo P. Rodrigo#163/5538;Per-Olov Östberg#25/6448;Erik Elmroth#36/2690	https://dblp.org/rec/conf/jsspp/RodrigoOE14.html
+2014	paper	User-Aware Metrics for Measuring Quality of Parallel Job Schedules	Simon Tóth#149/8108;Dalibor Klusácek#90/5373	https://dblp.org/rec/conf/jsspp/TothK14.html
+2014	paper	Prediction of Queue Waiting Times for Metascheduling on Parallel Batch Systems	Rajath Kumar#125/6064;Sathish Vadhiyar#v/SathishSVadhiyar	https://dblp.org/rec/conf/jsspp/KumarV14.html
+2014	paper	Dynamically Scheduling a Component-Based Framework in Clusters	Aleksandra Kuzmanovska#158/8906;Rudolf H. Mak#10/2655;Dick H. J. Epema#e/DickHJEpema	https://dblp.org/rec/conf/jsspp/KuzmanovskaME14.html
+2014	paper	How to Design a Job Scheduling Algorithm	Uwe Schwiegelshohn#10/489	https://dblp.org/rec/conf/jsspp/Schwiegelshohn14.html
+2015	session	Organizers		https://doi.org/10.1007/978-3-319-61756-5
+2015	talk	Organizing committee	Narayan Desai [organizer]#01/6327;Walfredo Cirne [organizer]#20/2031	https://doi.org/10.1007/978-3-319-61756-5
+2015	session	Papers		https://doi.org/10.1007/978-3-319-61756-5
+2015	paper	Controlled Duplication Scheduling of Real-Time Precedence Tasks on Heterogeneous Multiprocessors	Jagpreet Singh#52/8395;Nitin Auluck#86/5420	https://dblp.org/rec/conf/jsspp/SinghA15.html
+2015	paper	On the Design and Implementation of an Efficient Lock-Free Scheduler	Florian Negele#203/0161;Felix Friedrich#18/4626;Suwon Oh#203/0080;Bernhard Egger#40/2471-2	https://dblp.org/rec/conf/jsspp/NegeleFOE15.html
+2015	paper	Scheduling for Better Energy Efficiency on Many-Core Chips	Chanseok Kang#203/0062;Seungyul Lee#203/0094;Yong-Jun Lee#138/8955;Jaejin Lee#30/880;Bernhard Egger#40/2471-2	https://dblp.org/rec/conf/jsspp/KangLLLE15.html
+2015	paper	Data Driven Scheduling Approach for the Multi-node Multi-GPU Cholesky Decomposition	Yuki Tsujita#174/6692;Toshio Endo#56/1120	https://dblp.org/rec/conf/jsspp/TsujitaE15.html
+2015	paper	Real-Life Experience with Major Reconfiguration of Job Scheduling System	Dalibor Klusácek#90/5373;Simon Tóth#149/8108;Gabriela Podolníková#195/7977	https://dblp.org/rec/conf/jsspp/KlusacekTP15.html
+2015	paper	Evalix: Classification and Prediction of Job Resource Consumption on HPC Platforms	Joseph Emeras#145/1001;Sébastien Varrette#84/4601;Mateusz Guzek#84/8360;Pascal Bouvry#b/PascalBouvry	https://dblp.org/rec/conf/jsspp/EmerasVGB15.html
+2015	paper	Influence of Dynamic Think Times on Parallel Job Scheduler Performances in Generative Simulations	Stephan Schlagkamp#165/5194	https://dblp.org/rec/conf/jsspp/Schlagkamp15.html
+2016	session	Organizers		https://doi.org/10.1007/978-3-319-61756-5
+2016	talk	Organizing committee	Narayan Desai [organizer]#01/6327;Walfredo Cirne [organizer]#20/2031	https://doi.org/10.1007/978-3-319-61756-5
+2016	session	Papers		https://doi.org/10.1007/978-3-319-61756-5
+2016	paper	Automatic Co-scheduling Based on Main Memory Bandwidth Usage	Jens Breitbart#39/7436;Josef Weidendorfer#10/1152;Carsten Trinitis#45/1242	https://dblp.org/rec/conf/jsspp/BreitbartWT16.html
+2016	paper	Adaptive Space-Shared Scheduling for Shared-Memory Parallel Programs	Younghyun Cho#185/0226;Surim Oh#185/0253;Bernhard Egger#40/2471-2	https://dblp.org/rec/conf/jsspp/ChoOE16.html
+2016	paper	Batsim: A Realistic Language-Independent Resources and Jobs Management Systems Simulator	Pierre-François Dutot#63/5885;Michael Mercier#157/3856;Millian Poquet#147/6890;Olivier Richard#81/1910	https://dblp.org/rec/conf/jsspp/DutotMPR16.html
+2016	paper	Planning and Metaheuristic Optimization in Production Job Scheduler	Dalibor Klusácek#90/5373;Vaclav Chlumsky#152/7768	https://dblp.org/rec/conf/jsspp/KlusacekC16.html
+2016	paper	Topology-Aware Scheduling on Blue Waters with Proactive Queue Scanning and Migration-Based Job Placement	Kangkang Li#137/8863-2;Maciej Malawski#70/4032;Jarek Nabrzyski#n/JarekNabrzyski	https://dblp.org/rec/conf/jsspp/LiMN16.html
+2016	paper	Analyzing the Performance of Allocation Strategies Based on Space-Filling Curves	Jose Antonio Pascual#77/6767;José Antonio Lozano#l/JoseAntonioLozano;José Miguel-Alonso#53/6857	https://dblp.org/rec/conf/jsspp/PascualLM16.html
+2016	paper	Choosing Optimal Maintenance Time for Stateless Data-Processing Clusters	Zhenyun Zhuang#83/1116;Min Shen#09/5499;Haricharan Ramachandra#155/7059;Suja Viswesan#68/6095	https://dblp.org/rec/conf/jsspp/ZhuangSRV16.html
+2016	paper	Open Issues in Cloud Resource Management	Narayan Desai#01/6327;Walfredo Cirne#20/2031	https://dblp.org/rec/conf/jsspp/DesaiC16.html
+2017	session	Organizers		https://doi.org/10.1007/978-3-319-77398-8
+2017	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Walfredo Cirne [organizer]#20/2031;Narayan Desai [organizer]#01/6327	https://doi.org/10.1007/978-3-319-77398-8
+2017	session	Papers		https://doi.org/10.1007/978-3-319-77398-8
+2017	paper	Experience and Practice of Batch Scheduling on Leadership Supercomputers at Argonne	William E. Allcock#a/WilliamEAllcock;Paul Rich#06/798;Yuping Fan#206/4015;Zhiling Lan#07/2007	https://dblp.org/rec/conf/jsspp/AllcockRFL17.html
+2017	paper	Analysis of Mixed Workloads from Shared Cloud Infrastructure	Dalibor Klusácek#90/5373;Boris Parák#167/8094	https://dblp.org/rec/conf/jsspp/KlusacekP17.html
+2017	paper	Tuning EASY-Backfilling Queues	Jérôme Lelong#47/7434;Valentin Reis#169/1727;Denis Trystram#15/6997	https://dblp.org/rec/conf/jsspp/LelongRT17.html
+2017	paper	Don’t Hurry Be Happy: A Deadline-Based Backfilling Approach	Tchimou N'Takpé#88/1691;Frédéric Suter#66/3341	https://dblp.org/rec/conf/jsspp/NTakpeS17.html
+2017	paper	Supporting Real-Time Jobs on the IBM Blue Gene/Q: Simulation-Based Study	Daihou Wang#150/1252;Eun-Sung Jung#90/3978;Rajkumar Kettimuthu#93/756;Ian T. Foster#f/IanTFoster;David J. Foran#32/5582;Manish Parashar#p/ManishParashar	https://dblp.org/rec/conf/jsspp/WangJKFFP17.html
+2017	paper	Towards Efficient Resource Allocation for Distributed Workflows Under Demand Uncertainties	Ryan D. Friese#202/6653;Mahantesh Halappanavar#41/3413;Arun V. Sathanur#50/6108;Malachi Schram#174/4166;Darren J. Kerbyson#61/4750;Luis de la Torre#56/7449	https://dblp.org/rec/conf/jsspp/FrieseHSSKT17.html
+2017	paper	Programmable In Situ System for Iterative Workflows	Erich Lohrmann#206/4013;Zarija Lukic#42/9918;Dmitriy Morozov#80/5570;Juliane Müller#34/944-2	https://dblp.org/rec/conf/jsspp/LohrmannLMM17.html
+2017	paper	A Data Structure for Planning Based Workload Management of Heterogeneous HPC Systems	Axel Keller#27/7001	https://dblp.org/rec/conf/jsspp/Keller17.html
+2017	paper	ScSF: A Scheduling Simulation Framework	Gonzalo P. Rodrigo#163/5538;Erik Elmroth#36/2690;Per-Olov Östberg#25/6448;Lavanya Ramakrishnan#80/1690	https://dblp.org/rec/conf/jsspp/RodrigoEOR17.html
+2017	paper	DJSB: Dynamic Job Scheduling Benchmark	Víctor López#93/6627-3;Ana Jokanovic#06/11145;Marco D'Amico#216/7054;Marta Garcia#40/7785;Raül Sirvent#99/7018;Julita Corbalán#55/6520	https://dblp.org/rec/conf/jsspp/LopezJDGSC17.html
+2018	session	Organizers		https://doi.org/10.1007/978-3-030-10632-4
+2018	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Walfredo Cirne [organizer]#20/2031;Narayan Desai [organizer]#01/6327	https://doi.org/10.1007/978-3-030-10632-4
+2018	session	Papers		https://doi.org/10.1007/978-3-030-10632-4
+2018	paper	Analysis of Job Metadata for Enhanced Wall Time Prediction	Mehmet Soysal#206/2808;Marco Berghoff#142/2089;Achim Streit#s/AchimStreit	https://dblp.org/rec/conf/jsspp/SoysalBS18.html
+2018	paper	Evaluating the Impact of Soft Walltimes on Job Scheduling Performance	Dalibor Klusácek#90/5373;Václav Chlumský#152/7768	https://dblp.org/rec/conf/jsspp/KlusacekC18.html
+2018	paper	Reducing the Human-in-the-Loop Component of the Scheduling of Large HTC Workloads	Frédéric Azevedo#233/4207;Luc Gombert#233/4182;Frédéric Suter#66/3341	https://dblp.org/rec/conf/jsspp/AzevedoGS18.html
+2018	paper	Using Pilot Systems to Execute Many Task Workloads on Supercomputers	André Merzky#58/3981;Matteo Turilli#71/5627;Manuel Maldonado#213/7584;Mark Santcroos#41/7587;Shantenu Jha#52/4407	https://dblp.org/rec/conf/jsspp/MerzkyTMSJ18.html
+2018	paper	Adaptive Simultaneous Multi-tenancy for GPUs	Ramin Bashizade#163/9459;Yuxuan Li#17/7624;Alvin R. Lebeck#l/ARLebeck	https://dblp.org/rec/conf/jsspp/BashizadeLL18.html
+2018	paper	Stochastic Programming Approach for Resource Selection Under Demand Uncertainty	Tanveer Hossain Bhuiyan#217/8694;Mahantesh Halappanavar#41/3413;Ryan D. Friese#202/6653;Hugh R. Medal#144/8776;Luis de la Torre#56/7449;Arun V. Sathanur#50/6108;Nathan R. Tallent#54/5039	https://dblp.org/rec/conf/jsspp/BhuiyanHFMTST18.html
+2018	paper	Approaching Actor-Level Resource Control for Akka	Ahmed Abdelmoamen#153/0137;Dezhong Wang#01/8119;Nadeem Jamali#93/2966	https://dblp.org/rec/conf/jsspp/AbdelmoamenWJ18.html
+2020	session	Organizers		https://doi.org/10.1007/978-3-030-63171-0
+2020	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Walfredo Cirne [organizer]#20/2031;Narayan Desai [organizer]#01/6327	https://doi.org/10.1007/978-3-030-63171-0
+2020	session	Papers		https://doi.org/10.1007/978-3-030-63171-0
+2020	paper	Towards Interference-Aware Dynamic Scheduling in Virtualized Environments	Vinícius Meyer#242/3197;Uillian L. Ludwig#248/5276;Miguel G. Xavier#128/5295;Dionatra F. Kirchoff#237/8278;César A. F. De Rose#95/5199	https://dblp.org/rec/conf/jsspp/MeyerLXKR20.html
+2020	paper	Towards Hybrid Isolation for Shared Multicore Systems	Yoonsung Nam#72/5671;Byeonghun Yoo#270/3899;Yongjun Choi#231/1030;Yongseok Son#137/0873;Hyeonsang Eom#54/1476	https://dblp.org/rec/conf/jsspp/NamYCSE20.html
+2020	paper	Improving Resource Isolation of Critical Tasks in a Workload	Meghana Thiyyakat#278/9305;Subramaniam Kalambur#168/7203;Dinkar Sitaram#01/3531	https://dblp.org/rec/conf/jsspp/ThiyyakatKS20.html
+2020	paper	Optimizing Biomedical Ultrasound Workflow Scheduling Using Cluster Simulations	Marta Jaros#262/5159;Dalibor Klusácek#90/5373;Jirí Jaros#13/2290	https://dblp.org/rec/conf/jsspp/JarosKJ20.html
+2020	paper	Evaluating Controlled Memory Request Injection to Counter PREM Memory Underutilization	Roberto Cavicchioli#136/4964;Nicola Capodieci#117/8242;Marco Solieri#159/2007;Marko Bertogna#31/4402;Paolo Valente#93/2381;Andrea Marongiu#58/5611	https://dblp.org/rec/conf/jsspp/CavicchioliCSBV20.html
+2020	paper	Accelerating 3-Way Epistasis Detection with CPU+GPU Processing	Ricardo Nobre#91/11134;Sergio Santander-Jiménez#56/11116;Leonel Sousa#s/LeonelSousa;Aleksandar Ilic#83/1727	https://dblp.org/rec/conf/jsspp/NobreSSI20.html
+2020	paper	Walltime Prediction and Its Impact on Job Scheduling Performance and Predictability	Dalibor Klusácek#90/5373;Mehmet Soysal#206/2808	https://dblp.org/rec/conf/jsspp/KlusacekS20.html
+2020	paper	PDAWL: Profile-Based Iterative Dynamic Adaptive WorkLoad Balance on Heterogeneous Architectures	Tongsheng Geng#02/8975;Marcos Amaris#175/5752;Stéphane Zuckerman#81/2622;Alfredo Goldman#g/AlfredoGoldman;Guang R. Gao#g/GuangRGao;Jean-Luc Gaudiot#g/JeanLucGaudiot	https://dblp.org/rec/conf/jsspp/GengAZGGG20.html
+2021	session	Organizers		https://doi.org/10.1007/978-3-030-88224-2
+2021	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Walfredo Cirne [organizer]#20/2031;Gonzalo P. Rodrigo [organizer]#163/5538	https://doi.org/10.1007/978-3-030-88224-2
+2021	session	Papers		https://doi.org/10.1007/978-3-030-88224-2
+2021	paper	Resampling with Feedback: A New Paradigm of Using Workload Data for Performance Evaluation	Dror G. Feitelson#f/DGFeitelson	https://dblp.org/rec/conf/jsspp/Feitelson21.html
+2021	paper	Collection of Job Scheduling Prediction Methods	Mehmet Soysal#206/2808;Achim Streit#s/AchimStreit	https://dblp.org/rec/conf/jsspp/SoysalS21.html
+2021	paper	Modular Workload Format: Extending SWF for Modular Systems	Julita Corbalán#55/6520;Marco D'Amico#216/7054	https://dblp.org/rec/conf/jsspp/CorbalanD21.html
+2021	paper	Measurement and Modeling of Performance of HPC Applications Towards Overcommitting Scheduling Systems	Shohei Minami#283/3028;Toshio Endo#56/1120;Akihiro Nomura#74/4260-2	https://dblp.org/rec/conf/jsspp/MinamiEN21.html
+2021	paper	Scheduling Microservice Containers on Large Core Machines Through Placement and Coalescing	Vishal Rao#303/4121;Vishnu Singh#44/2762;K. S. Goutham#303/4066;Bharani Ujjaini Kempaiah#303/4102;Ruben John Mampilli#303/4067;Subramaniam Kalambur#168/7203;Dinkar Sitaram#01/3531	https://dblp.org/rec/conf/jsspp/RaoSGKMKS21.html
+2021	paper	Learning-Based Approaches to Estimate Job Wait Time in HTC Datacenters	Luc Gombert#233/4182;Frédéric Suter#66/3341	https://dblp.org/rec/conf/jsspp/GombertS21.html
+2021	paper	A HPC Co-scheduler with Reinforcement Learning	Abel Souza#215/2394;Kristiaan Pelckmans#56/2511;Johan Tordsson#03/2542	https://dblp.org/rec/conf/jsspp/SouzaPT21.html
+2021	paper	Performance-Cost Optimization of Moldable Scientific Workflows	Marta Jaros#262/5159;Jirí Jaros#13/2290	https://dblp.org/rec/conf/jsspp/JarosJ21.html
+2021	paper	Temperature-Aware Energy-Optimal Scheduling of Moldable Streaming Tasks onto 2D-Mesh-Based Many-Core CPUs with DVFS	Christoph W. Kessler#k/ChristophWKessler;Jörg Keller#k/JorgKeller1;Sebastian Litzinger#238/5907	https://dblp.org/rec/conf/jsspp/KesslerKL21.html
+2021	paper	Scheduling Challenges for Variable Capacity Resources	Chaojie Zhang#166/7381-1;Andrew A. Chien#c/AAChien	https://dblp.org/rec/conf/jsspp/ZhangC21.html
+2021	paper	GLUME: A Strategy for Reducing Workflow Execution Times on Batch-Scheduled Platforms	Evan Hataishi#303/4049;Pierre-François Dutot#63/5885;Rafael Ferreira da Silva#08/10040;Henri Casanova#25/6606	https://dblp.org/rec/conf/jsspp/HataishiDSC21.html
+2022	session	Organizers		https://doi.org/10.1007/978-3-031-22698-4
+2022	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Julita Corbalán [organizer]#55/6520;Gonzalo P. Rodrigo [organizer]#163/5538	https://doi.org/10.1007/978-3-031-22698-4
+2022	session	Papers		https://doi.org/10.1007/978-3-031-22698-4
+2022	paper	On the Feasibility of Simulation-Driven Portfolio Scheduling for Cyberinfrastructure Runtime Systems	Henri Casanova#25/6606;Yick Ching Wong#324/1935;Loïc Pottier#27/6364;Rafael Ferreira da Silva#08/10040	https://dblp.org/rec/conf/jsspp/CasanovaWPS22.html
+2022	paper	AI-Job Scheduling on Systems with Renewable Power Sources	Ganesh Kamath Nileshwar#337/9207;Uwe Schwiegelshohn#10/489	https://dblp.org/rec/conf/jsspp/NileshwarS22.html
+2022	paper	Toward Building a Digital Twin of Job Scheduling and Power Management on an HPC System	Tatsuyoshi Ohmura#337/9170;Yoichi Shimomura#266/2443;Ryusuke Egawa#98/6102;Hiroyuki Takizawa#80/5444	https://dblp.org/rec/conf/jsspp/OhmuraSET22.html
+2022	paper	Encoding for Reinforcement Learning Driven Scheduling	Boyang Li#70/1211-18;Yuping Fan#206/4015;Michael E. Papka#21/5623;Zhiling Lan#07/2007	https://dblp.org/rec/conf/jsspp/LiFPL22.html
+2022	paper	RADICAL-Pilot and PMIx/PRRTE: Executing Heterogeneous Workloads at Large Scale on Partitioned HPC Resources	Mikhail Titov#43/5083;Matteo Turilli#71/5627;André Merzky#58/3981;Thomas J. Naughton#04/1344;Wael R. Elwasif#09/4194;Shantenu Jha#52/4407	https://dblp.org/rec/conf/jsspp/TitovTMNEJ22.html
+2022	paper	RARE: Renewable Energy Aware Resource Management in Datacenters	Vanamala Venkataswamy#333/0513;Jake Grigsby#276/6109;Andrew Grimshaw#333/0564;Yanjun Qi#81/3848	https://dblp.org/rec/conf/jsspp/VenkataswamyGGQ22.html
+2022	paper	Dynamic Management of CPU Resources Towards Energy Efficient and Profitable Datacentre Operation	Christos Kalogirou#179/7954;Christos D. Antonopoulos#91/1800;Spyros Lalis#95/4898;Nikolaos Bellas#01/5833	https://dblp.org/rec/conf/jsspp/KalogirouALB22.html
+2022	paper	Optimization of Execution Parameters of Moldable Ultrasound Workflows Under Incomplete Performance Data	Marta Jaros#262/5159;Jirí Jaros#13/2290	https://dblp.org/rec/conf/jsspp/JarosJ22.html
+2022	paper	Scheduling of Elastic Message Passing Applications on HPC Systems	Debolina Halder Lina#337/9085;Sheikh Ghafoor#205/4703;Thomas M. Hines#234/2853	https://dblp.org/rec/conf/jsspp/LinaGH22.html
+2022	paper	Improving Accuracy of Walltime Estimates in PBS Professional Using Soft Walltimes	Václav Chlumský#152/7768;Dalibor Klusácek#90/5373	https://dblp.org/rec/conf/jsspp/ChlumskyK22.html
+2022	paper	Re-making the Movie-Making Machine	James Vanns#337/9289;David Galeano#337/8978	https://dblp.org/rec/conf/jsspp/VannsG22.html
+2022	paper	Using Kubernetes in Academic Environment: Problems and Approaches	Viktória Spisaková#324/2068;Dalibor Klusácek#90/5373;Lukás Hejtmánek#29/6015	https://dblp.org/rec/conf/jsspp/SpisakovaKH22.html
+2023	session	Organizers		https://doi.org/10.1007/978-3-031-43943-8
+2023	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Julita Corbalán [organizer]#55/6520;Gonzalo P. Rodrigo [organizer]#163/5538	https://doi.org/10.1007/978-3-031-43943-8
+2023	session	Papers		https://doi.org/10.1007/978-3-031-43943-8
+2023	paper	Architecture of the Slurm Workload Manager	Morris A. Jette#64/5228;Tim Wickberg#310/5487	https://dblp.org/rec/conf/jsspp/JetteW23.html
+2023	paper	Asynchronous Execution of Heterogeneous Tasks in ML-Driven HPC Workflows	Vincent R. Pascuzzi#289/1747;Ozgur O. Kilic#252/7149;Matteo Turilli#71/5627;Shantenu Jha#52/4407	https://dblp.org/rec/conf/jsspp/PascuzziKTJ23.html
+2023	paper	Memory-Aware Latency Prediction Model for Concurrent Kernels in Partitionable GPUs: Simulations and Experiments	Alessio Masola#274/3307;Nicola Capodieci#117/8242;Roberto Cavicchioli#136/4964;Ignacio Sanudo Olmedo#187/2777;Benjamin Rouxel#168/9566	https://dblp.org/rec/conf/jsspp/MasolaCCOR23.html
+2023	paper	Stragglers in Distributed Matrix Multiplication	Roy Nissim#248/5338;Oded Schwartz#18/6449	https://dblp.org/rec/conf/jsspp/NissimS23.html
+2023	paper	Optimization Metrics for the Evaluation of Batch Schedulers in HPC	Robin Boëzennec#357/1093;Fanny Dufossé#35/7215;Guillaume Pallez#72/9357	https://dblp.org/rec/conf/jsspp/BoezennecDP23.html
+2023	paper	An Experimental Analysis of Regression-Obtained HPC Scheduling Heuristics	Lucas Rosa#13/7787;Danilo Carastan-Santos#165/2057;Alfredo Goldman#g/AlfredoGoldman	https://dblp.org/rec/conf/jsspp/RosaCG23.html
+2023	paper	An Efficient Approach Based on Graph Neural Networks for Predicting Wait Time in Job Schedulers	Tomoe Kishimoto#283/6265;Tomoaki Nakamura#63/4486	https://dblp.org/rec/conf/jsspp/KishimotoN23.html
+2023	paper	Evaluating the Potential of Coscheduling on High-Performance Computing Systems	Jason Hall#138/3152;Arjun Lathi#357/1029;David K. Lowenthal#l/DavidKLowenthal;Tapasya Patki#20/1263	https://dblp.org/rec/conf/jsspp/HallLLP23.html
+2023	paper	Scaling Optimal Allocation of Cloud Resources Using Lagrange Relaxation	Luis de la Torre#56/7449;Mahantesh Halappanavar#41/3413	https://dblp.org/rec/conf/jsspp/TorreH23.html
+2024	session	Organizers		https://doi.org/10.1007/978-3-031-74430-3
+2024	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Julita Corbalán [organizer]#55/6520;Gonzalo P. Rodrigo [organizer]#163/5538	https://doi.org/10.1007/978-3-031-74430-3
+2024	session	Papers		https://doi.org/10.1007/978-3-031-74430-3
+2024	paper	Real-Life HPC Workload Trace Featuring Refined Job Runtime Estimates	Dalibor Klusácek#90/5373;Václav Chlumský#152/7768	https://dblp.org/rec/conf/jsspp/KlusacekC24.html
+2024	paper	An Empirical Study of Machine Learning-Based Synthetic Job Trace Generation Methods	Monish Soundar Raj#380/6748;Thomas MacDougall#394/3150;Di Zhang#80/3482-15;Dong Dai#55/6260-1	https://dblp.org/rec/conf/jsspp/RajMZD24.html
+2024	paper	Clustering Based Job Runtime Prediction for Backfilling Using Classification	Hang Cui#93/2906-5;Keichi Takahashi#151/8272;Yoichi Shimomura#266/2443;Hiroyuki Takizawa#80/5444	https://dblp.org/rec/conf/jsspp/CuiTST24.html
+2024	paper	Launchpad: Learning to Schedule Using Offline and Online RL Methods	Vanamala Venkataswamy#333/0513;Jake Grigsby#276/6109;Andrew Grimshaw#333/0564;Yanjun Qi#81/3848	https://dblp.org/rec/conf/jsspp/VenkataswamyGGQ24.html
+2024	paper	Radical-Cylon: A Heterogeneous Data Pipeline for Scientific Computing	Arup Kumar Sarker#315/2105;Aymen Alsaadi#276/5775;Niranda Perera#259/6088;Mills Staylor#338/6609;Gregor von Laszewski#25/1180;Matteo Turilli#71/5627;Ozgur Ozan Kilic#252/7149;Mikhail Titov#43/5083;André Merzky#58/3981;Shantenu Jha#52/4407;Geoffrey C. Fox#f/GeoffreyFox	https://dblp.org/rec/conf/jsspp/SarkerAPSLTKTMJF24.html
+2024	paper	Evaluation of Heuristic Task-to-Thread Mapping Using Static and Dynamic Approaches	Mohammad Samadi#140/1044;Tiago Carvalho#07/10699-1;Luís Miguel Pinho#86/5196;Sara Royuela#55/11418	https://dblp.org/rec/conf/jsspp/SamadiCPR24.html
+2024	paper	Challenges in Parallel Matrix Chain Multiplication	Roy Nissim#248/5338;Oded Schwartz#18/6449;Reut Shabo#394/2053	https://dblp.org/rec/conf/jsspp/NissimSS24.html
+2024	paper	A Node Selection Method for on-Demand Job Execution with Considering Deadline Constraints	Daiki Nakai#394/2636;Keichi Takahashi#151/8272;Yoichi Shimomura#266/2443;Hiroyuki Takizawa#80/5444	https://dblp.org/rec/conf/jsspp/NakaiTST24.html
+2024	paper	Maximizing Energy Budget Utilization Using Dynamic Power Cap Control	Sho Ishii#394/2861;Keichi Takahashi#151/8272;Yoichi Shimomura#266/2443;Hiroyuki Takizawa#80/5444	https://dblp.org/rec/conf/jsspp/IshiiTST24.html
+2024	paper	Run Your HPC Jobs in Eco-Mode: Revealing the Potential of User-Assisted Power Capping in Supercomputing Systems	Luc Angelelli#352/2091;Danilo Carastan-Santos#165/2057;Pierre-François Dutot#63/5885	https://dblp.org/rec/conf/jsspp/AngelelliCD24.html
+2025	session	Organizers		https://doi.org/10.1007/978-3-032-10507-3
+2025	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Julita Corbalán [organizer]#55/6520;Gonzalo P. Rodrigo [organizer]#163/5538	https://doi.org/10.1007/978-3-032-10507-3
+2025	session	Papers		https://doi.org/10.1007/978-3-032-10507-3
+2025	paper	Power-Aware Scheduling for Multi-center HPC Electricity Cost Optimization	Abrar Hossain#156/5364;Abubeker Abdurahman#398/2141;Mohammad A. Islam#48/3904;Kishwar Ahmed#143/0754	https://dblp.org/rec/conf/jsspp/HossainAIA25.html
+2025	paper	Job Grouping Based Intelligent Resource Prediction Framework	Beste Oztop#425/3905;Benjamin Schwaller#208/0763;Vitus J. Leung#77/6594;Jim M. Brandt#10/2130;Brian Kulis#43/3732;Manuel Egele#27/3108;Ayse K. Coskun#79/3945	https://dblp.org/rec/conf/jsspp/OztopSLBKEC25.html
+2025	paper	Kubernetes Scheduling with Checkpoint/Restore: Challenges and Open Problems	Viktória Spisaková#324/2068;Radostin Stoyanov#234/4002;Lukás Hejtmánek#29/6015;Dalibor Klusácek#90/5373;Adrian Reber#189/1365;Rodrigo Bruno#161/9002	https://dblp.org/rec/conf/jsspp/SpisakovaSHKRB25.html
+2025	paper	Adaptive Carbon-Aware Scheduling Policies for HPC Systems	Abdessalam Benhari#372/7481;Denis Trystram#15/6997	https://dblp.org/rec/conf/jsspp/BenhariT25.html
+2025	paper	Resource Elasticity for Scientific Platforms on HPC Infrastructure	Maxime Martinasso#32/4774;Thomas C. Schulthess#98/2642	https://dblp.org/rec/conf/jsspp/MartinassoS25.html
+2025	paper	More for Less: Integrating Capability-Predominant and Capacity-Predominant Computing	Zhong Zheng#95/7469;Michael E. Papka#21/5623;Zhiling Lan#07/2007	https://dblp.org/rec/conf/jsspp/ZhengPL25.html
+2025	paper	Workflow Batch Job Scheduling with Considering Task Dependencies	Kaito Yanai#425/4193;Keichi Takahashi#151/8272;Yoichi Shimomura#266/2443;Hiroyuki Takizawa#80/5444	https://dblp.org/rec/conf/jsspp/YanaiTST25.html
+2025	paper	Quality-Aware Energy-Efficient Scheduling of Moldable-Parallel Streaming Computations on Heterogeneous Multicore CPUs with DVFS	Sajad Khosravi#388/3803;Sebastian Litzinger#238/5907;Christoph W. Kessler#k/ChristophWKessler;Jörg Keller#k/JorgKeller1	https://dblp.org/rec/conf/jsspp/KhosraviLKK25.html
+2025	paper	Optimizing Energy Efficiency in Heterogeneous Computing via Multi-objective Scheduling with Reinforcement Learning	Ezgi Nur Alisan#417/9307;Ismail Akturk#76/7892	https://dblp.org/rec/conf/jsspp/AlisanA25.html
+2025	paper	Static Powercap vs. EAR Hard-Powercap: Performance Evaluation	Julita Corbalán#55/6520;Lluis Alonso#278/0423;Luigi Brochard#44/7031;Jordi Aneas#278/0603;Oriol Vidal#225/7209	https://dblp.org/rec/conf/jsspp/CorbalanABAV25.html
+2025	paper	Deep RC: A Scalable Data Engineering and Deep Learning Pipeline	Arup Kumar Sarker#315/2105;Aymen Alsaadi#276/5775;Alexander James Halpern#400/7606;Prabhath Tangella#400/8003;Mikhail Titov#43/5083;Niranda Perera#259/6088;Mills Staylor#338/6609;Gregor von Laszewski#25/1180;Shantenu Jha#52/4407;Geoffrey C. Fox#f/GeoffreyFox	https://dblp.org/rec/conf/jsspp/SarkerAHTTPSLJF25.html
+2025	paper	Fedsort: An Optimized Federated Scheduling Strategy for Cloud Workloads with Inter-task Dependencies	Suhas Gowda Harish#425/3816;Shresht Veeraswamy Gunashekar#425/3817;Sparsh Balnad kattemane#425/3640;Meghana Thiyyakat#278/9305;Prafullata K. Auradkar#425/3852	https://dblp.org/rec/conf/jsspp/HarishGkTA25.html
+2025	paper	Evaluating the Impact of Algorithmic Components on Task Graph Scheduling	Jared Ray Coleman#346/2665;Ravi Vivek Agrawal#372/1586;Ebrahim Hirani#372/1414;Bhaskar Krishnamachari#87/2250	https://dblp.org/rec/conf/jsspp/ColemanAHK25.html
+2025	paper	Communication-Balanced Job Allocation Using SLURM	Gagandeep Mangat#425/4075;Preeti Malakar#05/9135	https://dblp.org/rec/conf/jsspp/MangatM25.html
+2025	paper	Performance Models to Support HPC Co-scheduling	Athanasios Tsoukleidis-Karydakis#425/3657;Efstratios Karapanagiotis#425/3990;Nikolaos Triantafyllis#425/3958;Nectarios Koziris#24/4627;Georgios I. Goumas#74/3246	https://dblp.org/rec/conf/jsspp/TsoukleidisKarydakisKTK25.html
+2025	paper	ELiSE: A Tool to Support Algorithmic Design for HPC Co-scheduling	Efstratios Karapanagiotis#425/3990;Nikolaos Triantafyllis#425/3958;Athanasios Tsoukleidis-Karydakis#425/3657;Georgios I. Goumas#74/3246;Nectarios Koziris#24/4627	https://dblp.org/rec/conf/jsspp/KarapanagiotisTTGK25.html
+2025	paper	Deadline Miss Minimization Scheduling for License-Constrained CAE Jobs in Hybrid Cloud Infrastructure	Mohamed Noaman#425/3932;Srishti Dasgupta#386/6382;Michael Gerndt#g/MichaelGerndt	https://dblp.org/rec/conf/jsspp/NoamanDG25.html

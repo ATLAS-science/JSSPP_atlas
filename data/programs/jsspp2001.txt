@@ -1,0 +1,17 @@
+# JSSPP 2001 (7th JSSPP), held with SIGMETRICS 2001
+# source: https://doi.org/10.1007/3-540-45540-X; https://dblp.org/rec/conf/jsspp/Crovella01.html; https://dblp.org/rec/conf/jsspp/Harchol-BalterBSA01.html; https://dblp.org/rec/conf/jsspp/YooJ01.html; https://dblp.org/rec/conf/jsspp/GineSHL01.html; https://dblp.org/rec/conf/jsspp/BucurE01.html; https://dblp.org/rec/conf/jsspp/JacksonSC01.html; https://dblp.org/rec/conf/jsspp/ZhouB01.html; https://dblp.org/rec/conf/jsspp/SuhRD01.html; https://dblp.org/rec/conf/jsspp/ZhangFMS01.html; https://dblp.org/rec/conf/jsspp/ChiangV01.html; https://dblp.org/rec/conf/jsspp/Feitelson01.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]
+@session Papers | 
+Performance Evaluation with Heavy Tailed Distributions | Mark Crovella {Mark Crovella Dblpcxmarkcrovella}
+SRPT Scheduling for Web Servers | Mor Harchol-Balter {Mor Harchol-Balter Dblpabxdjgh}; Nikhil Bansal {Nikhil Bansal Dblpgjxfgab}; Bianca Schroeder {Bianca Schroeder Dblpsxbiancaschroeder}; Mukesh Agrawal {Mukesh Agrawal Dblpjixggeyc}
+An Efficient and Scalable Coscheduling Technique for Large Symmetric Multiprocessor Clusters | Andy B. Yoo {Andy B. Yoo Dblpafxbcbc}; Morris A. Jette {Morris A. Jette Dblpgexfcci}
+Coscheduling under Memory Constraints in a NOW Environment | Francesc Giné {Francesc Giné Dblpejxdife}; Francesc Solsona {Francesc Solsona Dblpgdxfjja}; Porfidio Hernández {Porfidio Hernández Dblpiaxhfj}; Emilio Luque {Emilio Luque Dblpjcxejec}
+The Influence of Communication on the Performance of Co-allocation | Anca I. D. Bucur {Anca I. D. Bucur Dblpicxjfb}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+Core Algorithms of the Maui Scheduler | David B. Jackson {David B. Jackson Dblpgjxcade}; Quinn Snell {Quinn Snell Dblpjexgdbf}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}
+On the Development of an Efficient Coscheduling System | Bing Bing Zhou {Bing Bing Zhou Dblpgaxgfef}; Richard P. Brent {Richard P. Brent Dblpbxrichardpbrent}
+Effects of Memory Performance on Parallel Job Scheduling | G. Edward Suh {G. Edward Suh Dblpajxfgfh}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Srinivas Devadas {Srinivas Devadas Dblpbexdjhd}
+An Integrated Approach to Parallel Scheduling Using Gang-Scheduling, Backfilling, and Migration | Yanyong Zhang {Yanyong Zhang Dblpeexchjj}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; José E. Moreira {José E. Moreira Dblpbcxbfjd}; Anand Sivasubramaniam {Anand Sivasubramaniam Dblphcxddfg}
+Characteristics of a Large Shared Memory Production Workload | Su-Hui Chiang {Su-Hui Chiang Dblphixedid}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Metrics for Parallel Job Scheduling and Their Convergence | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}

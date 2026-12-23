@@ -1,0 +1,14 @@
+# JSSPP 2016 (20th JSSPP), held with IPDPS 2016
+# source: https://doi.org/10.1007/978-3-319-61756-5; https://dblp.org/rec/conf/jsspp/BreitbartWT16.html; https://dblp.org/rec/conf/jsspp/ChoOE16.html; https://dblp.org/rec/conf/jsspp/DutotMPR16.html; https://dblp.org/rec/conf/jsspp/KlusacekC16.html; https://dblp.org/rec/conf/jsspp/LiMN16.html; https://dblp.org/rec/conf/jsspp/PascualLM16.html; https://dblp.org/rec/conf/jsspp/ZhuangSRV16.html; https://dblp.org/rec/conf/jsspp/DesaiC16.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Narayan Desai {Narayan Desai Dblpabxgdch} [organizer]; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]
+@session Papers | 
+Automatic Co-scheduling Based on Main Memory Bandwidth Usage | Jens Breitbart {Jens Breitbart Dblpdjxhedg}; Josef Weidendorfer {Josef Weidendorfer Dblpbaxbbfc}; Carsten Trinitis {Carsten Trinitis Dblpefxbcec}
+Adaptive Space-Shared Scheduling for Shared-Memory Parallel Programs | Younghyun Cho {Younghyun Cho Dblpbifxaccg}; Surim Oh {Surim Oh Dblpbifxacfd}; Bernhard Egger {Bernhard Egger Dblpeaxcehbyc}
+Batsim: A Realistic Language-Independent Resources and Jobs Management Systems Simulator | Pierre-François Dutot {Pierre-François Dutot Dblpgdxfiif}; Michael Mercier {Michael Mercier Dblpbfhxdifg}; Millian Poquet {Millian Poquet Dblpbehxgija}; Olivier Richard {Olivier Richard Dblpibxbjba}
+Planning and Metaheuristic Optimization in Production Job Scheduler | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Vaclav Chlumsky {Václav Chlumský Dblpbfcxhhgi}
+Topology-Aware Scheduling on Blue Waters with Proactive Queue Scanning and Migration-Based Job Placement | Kangkang Li {Kangkang Li Dblpbdhxiigdyc}; Maciej Malawski {Maciej Malawski Dblphaxeadc}; Jarek Nabrzyski {Jarek Nabrzyski Dblpnxjareknabrzyski}
+Analyzing the Performance of Allocation Strategies Based on Space-Filling Curves | Jose Antonio Pascual {Jose Antonio Pascual Dblphhxghgh}; José Antonio Lozano {José Antonio Lozano Dblplxjoseantoniolozano}; José Miguel-Alonso {José Miguel-Alonso Dblpfdxgifh}
+Choosing Optimal Maintenance Time for Stateless Data-Processing Clusters | Zhenyun Zhuang {Zhenyun Zhuang Dblpidxbbbg}; Min Shen {Min Shen Dblpajxfejj}; Haricharan Ramachandra {Haricharan Ramachandra Dblpbffxhafj}; Suja Viswesan {Suja Viswesan Dblpgixgajf}
+Open Issues in Cloud Resource Management | Narayan Desai {Narayan Desai Dblpabxgdch}; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb}

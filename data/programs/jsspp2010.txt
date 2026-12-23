@@ -1,0 +1,18 @@
+# JSSPP 2010 (15th JSSPP), held with IPDPS 2010
+# source: https://doi.org/10.1007/978-3-642-16505-4; https://dblp.org/rec/conf/jsspp/XiongS10.html; https://dblp.org/rec/conf/jsspp/TakefusaNKT10.html; https://dblp.org/rec/conf/jsspp/DingLG10.html; https://dblp.org/rec/conf/jsspp/BirkenheuerBK10.html; https://dblp.org/rec/conf/jsspp/FollingGLP10.html; https://dblp.org/rec/conf/jsspp/SauleBC10.html; https://dblp.org/rec/conf/jsspp/SandholmL10.html; https://dblp.org/rec/conf/jsspp/KlusacekR10.html; https://dblp.org/rec/conf/jsspp/XiaPL10.html; https://dblp.org/rec/conf/jsspp/VerbovenVB10.html; https://dblp.org/rec/conf/jsspp/YamadaK10.html; https://dblp.org/rec/conf/jsspp/Tsafrir10.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj} [organizer]; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij} [organizer]
+@session Papers | 
+Resource Provisioning in SLA-Based Cluster Computing | Kaiqi Xiong {Kaiqi Xiong Dblpchxffeh}; Sang C. Suh {Sang C. Suh Dblpdhxgfhf}
+An Advance Reservation-Based Co-allocation Algorithm for Distributed Computers and Network Bandwidth on QoS-Guaranteed Grids | Atsuko Takefusa {Atsuko Takefusa Dblphixdffe}; Hidemoto Nakada {Hidemoto Nakada Dblpcexgied}; Tomohiro Kudoh {Tomohiro Kudoh Dblpacxgcae}; Yoshio Tanaka {Yoshio Tanaka Dblpbhxhadd}
+A Greedy Double Auction Mechanism for Grid Resource Allocation | Ding Ding {Ding Ding Dblpjjxbhfh}; Siwei Luo {Siwei Luo Dblpfhxeaad}; Zhan Gao {Zhan Gao Dblpebxdjbh}
+Risk Aware Overbooking for Commercial Grids | Georg Birkenheuer {Georg Birkenheuer Dblphfxchaf}; André Brinkmann {André Brinkmann Dblpiexcfae}; Holger Karl {Holger Karl Dblpkxholgerkarl}
+The Gain of Resource Delegation in Distributed Computing Environments | Alexander Fölling {Alexander Fölling Dblpdbxheeh}; Christian Grimme {Christian Grimme Dblpjexdbid}; Joachim Lepping {Joachim Lepping Dblpbfxcicj}; Alexander Papaspyrou {Alexander Papaspyrou Dblpecxejff}
+A Moldable Online Scheduling Algorithm and Its Application to Parallel Short Sequence Mapping | Erik Saule {Erik Saule Dblpiexfiej}; Doruk Bozdag {Doruk Bozdag Dblpeixehdb}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}
+Dynamic Proportional Share Scheduling in Hadoop | Thomas Sandholm {Thomas Sandholm Dblpbixbgib}; Kevin Lai {Kevin Lai Dblpidxhbd}
+The Importance of Complete Data Sets for Job Scheduling Simulations | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Hana Rudová {Hana Rudová Dblpahxejac}
+Hierarchical Scheduling of DAG Structured Computations on Manycore Processors with Dynamic Thread Grouping | Yinglong Xia {Yinglong Xia Dblpgbxdcfb}; Viktor K. Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}; James Li {James Li Dblpgaxcddd}
+Multiplexing Low and High QoS Workloads in Virtual Environments | Sam Verboven {Sam Verboven Dblphbxbeji}; Kurt Vanmechelen {Kurt Vanmechelen Dblpejxghha}; Jan Broeckhove {Jan Broeckhove Dblphjxgcg}
+Proposal and Evaluation of APIs for Utilizing Inter-Core Time Aggregation Scheduler | Satoshi Yamada {Satoshi Yamada Dblpfcxciec}; Shigeru Kusakabe {Shigeru Kusakabe Dblpahxcche}
+Using Inaccurate Estimates Accurately | Dan Tsafrir {Dan Tsafrir Dblpcgxjbe}

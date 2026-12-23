@@ -1,0 +1,15 @@
+# JSSPP 2023 (26th JSSPP), held with IPDPS 2023
+# source: https://doi.org/10.1007/978-3-031-43943-8; https://dblp.org/rec/conf/jsspp/JetteW23.html; https://dblp.org/rec/conf/jsspp/PascuzziKTJ23.html; https://dblp.org/rec/conf/jsspp/MasolaCCOR23.html; https://dblp.org/rec/conf/jsspp/NissimS23.html; https://dblp.org/rec/conf/jsspp/BoezennecDP23.html; https://dblp.org/rec/conf/jsspp/RosaCG23.html; https://dblp.org/rec/conf/jsspp/KishimotoN23.html; https://dblp.org/rec/conf/jsspp/HallLLP23.html; https://dblp.org/rec/conf/jsspp/TorreH23.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd} [organizer]; Julita Corbalán {Julita Corbalán Dblpffxgfca} [organizer]; Gonzalo P. Rodrigo {Gonzalo P. Rodrigo Dblpbgdxffdi} [organizer]
+@session Papers | 
+Architecture of the Slurm Workload Manager | Morris A. Jette {Morris A. Jette Dblpgexfcci}; Tim Wickberg {Tim Wickberg Dblpdbaxfeih}
+Asynchronous Execution of Heterogeneous Tasks in ML-Driven HPC Workflows | Vincent R. Pascuzzi {Vincent R. Pascuzzi Dblpcijxbheh}; Ozgur O. Kilic {Ozgur O. Kilic Dblpcfcxhbej}; Matteo Turilli {Matteo Turilli Dblphbxfgch}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+Memory-Aware Latency Prediction Model for Concurrent Kernels in Partitionable GPUs: Simulations and Experiments | Alessio Masola {Alessio Masola Dblpchexddah}; Nicola Capodieci {Nicola Capodieci Dblpbbhxicec}; Roberto Cavicchioli {Roberto Cavicchioli Dblpbdgxejge}; Ignacio Sanudo Olmedo {Ignacio Sanudo Olmedo Dblpbihxchhh}; Benjamin Rouxel {Benjamin Rouxel Dblpbgixjfgg}
+Stragglers in Distributed Matrix Multiplication | Roy Nissim {Roy Nissim Dblpceixfddi}; Oded Schwartz {Oded Schwartz Dblpbixgeej}
+Optimization Metrics for the Evaluation of Batch Schedulers in HPC | Robin Boëzennec {Robin Boëzennec Dblpdfhxbajd}; Fanny Dufossé {Fanny Dufossé Dblpdfxhcbf}; Guillaume Pallez {Guillaume Pallez Dblphcxjdfh}
+An Experimental Analysis of Regression-Obtained HPC Scheduling Heuristics | Lucas Rosa {Lucas Rosa Dblpbdxhhih}; Danilo Carastan-Santos {Danilo Carastan-Santos Dblpbgfxcafh}; Alfredo Goldman {Alfredo Goldman Dblpgxalfredogoldman}
+An Efficient Approach Based on Graph Neural Networks for Predicting Wait Time in Job Schedulers | Tomoe Kishimoto {Tomoe Kishimoto Dblpcidxgcgf}; Tomoaki Nakamura {Tomoaki Nakamura Dblpgdxeeig}
+Evaluating the Potential of Coscheduling on High-Performance Computing Systems | Jason Hall {Jason Hall Dblpbdixdbfc}; Arjun Lathi {Arjun Lathi Dblpdfhxbacj}; David K. Lowenthal {David K. Lowenthal Dblplxdavidklowenthal}; Tapasya Patki {Tapasya Patki Dblpcaxbcgd}
+Scaling Optimal Allocation of Cloud Resources Using Lagrange Relaxation | Luis de la Torre {Luis de la Torre Dblpfgxheej}; Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}

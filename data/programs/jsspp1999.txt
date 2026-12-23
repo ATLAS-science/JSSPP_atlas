@@ -1,0 +1,18 @@
+# JSSPP 1999 (5th JSSPP), held with IPDPS 1999
+# source: https://doi.org/10.1007/3-540-47954-6; https://dblp.org/rec/conf/ipps/JonesN99.html; https://dblp.org/rec/conf/ipps/KrallmannSY99.html; https://dblp.org/rec/conf/ipps/TalbyFR99.html; https://dblp.org/rec/conf/ipps/ChapinCFJLSST99.html; https://dblp.org/rec/conf/ipps/GhareL99.html; https://dblp.org/rec/conf/ipps/SuzakiW99.html; https://dblp.org/rec/conf/ipps/ZhouBJW99.html; https://dblp.org/rec/conf/ipps/FrankeMP99.html; https://dblp.org/rec/conf/ipps/ChapinKKG99.html; https://dblp.org/rec/conf/ipps/GehringP99.html; https://dblp.org/rec/conf/ipps/SmithTF99.html; https://dblp.org/rec/conf/ipps/RoussosBE99.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]
+@session Papers | 
+Scheduling for Parallel Supercomputing: A Historical Perspective of Achievable Utilization | James Patton Jones {James Patton Jones Dblpcbxdech}; Bill Nitzberg {Bill Nitzberg Dblpdjxfefc}
+On the Design and Evaluation of Job Scheduling Algorithms | Jochen Krallmann {Jochen Krallmann Dblpifxeai}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Ramin Yahyapour {Ramin Yahyapour Dblpafxdice}
+Comparing Logs and Models of Parallel Workloads Using the Co-plot Method | David Talby {David Talby Dblphgxbgee}; Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}; Adi Raveh {Adi Raveh Dblpiexeabi}
+Benchmarks and Standards for the Evaluation of Parallel Job Schedulers | Steve J. Chapin {Steve J. Chapin Dblpcxsjchapin}; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb}; Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}; James Patton Jones {James Patton Jones Dblpcbxdech}; Scott T. Leutenegger {Scott T. Leutenegger Dblplxstleutenegger}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Warren Smith {Warren Smith Dblpbbxfaic}; David Talby {David Talby Dblphgxbgee}
+The Effect of Correlating Quantum Allocation and Job Size for Gang Scheduling | Gaurav D. Ghare {Gaurav D. Ghare Dblphixcgfb}; Scott T. Leutenegger {Scott T. Leutenegger Dblplxstleutenegger}
+Scheduling on AP/Linux for Fine and Coarse Grain Parallel Processes | Kuniyasu Suzaki {Kuniyasu Suzaki Dblpccxchie}; David Walsh {David Walsh Dblpigxeafayg}
+Job Re-packing for Enhancing the Performance of Gang Scheduling | Bing Bing Zhou {Bing Bing Zhou Dblpgaxgfef}; Richard P. Brent {Richard P. Brent Dblpbxrichardpbrent}; Chris W. Johnson {Chris W. Johnson Dblpeaxiddjyc}; David Walsh {David Walsh Dblpigxeafayg}
+Process Tracking for Parallel Job Control | Hubertus Franke {Hubertus Franke Dblpbhxdefd}; José E. Moreira {José E. Moreira Dblpbcxbfjd}; Pratap Pattnaik {Pratap Pattnaik Dblpehxgcfi}
+The Legion Resource Management System | Steve J. Chapin {Steve J. Chapin Dblpcxsjchapin}; Dimitrios Katramatos {Dimitrios Katramatos Dblpghxdjhd}; John F. Karpovich {John F. Karpovich Dblpcixggd}; Andrew S. Grimshaw {Andrew S. Grimshaw Dblpgxandrewsgrimshaw}
+Scheduling a Metacomputer with Uncooperative Sub-schedulers | Jörn Gehring {Jörn Gehring Dblpbaxdbga}; Thomas Preiss {Thomas Preiss Dblpjgxbeaj}
+Using Run-Time Predictions to Estimate Queue Wait Times and Improve Scheduler Performance | Warren Smith {Warren Smith Dblpbbxfaic}; Valerie E. Taylor {Valerie E. Taylor Dblpfaxbdia}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}
+Deterministic Batch Scheduling without Static Partitioning | Kostadis Roussos {Kostadis Roussos Dblpaixbdde}; Nawaf Bitar {Nawaf Bitar Dblpgfxdifb}; Robert English {Robert English Dblpecxdcbc}

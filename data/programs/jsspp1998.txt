@@ -1,0 +1,19 @@
+# JSSPP 1998 (4th JSSPP), held with IPDPS 1998
+# source: https://doi.org/10.1007/BFb0053977; https://dblp.org/rec/conf/jsspp/FeitelsonR98.html; https://dblp.org/rec/conf/jsspp/LoMW98.html; https://dblp.org/rec/conf/jsspp/Downey98.html; https://dblp.org/rec/conf/jsspp/CzajkowskiFKKMST98.html; https://dblp.org/rec/conf/jsspp/SuzakiW98.html; https://dblp.org/rec/conf/jsspp/AidaKN98.html; https://dblp.org/rec/conf/jsspp/SmithFT98.html; https://dblp.org/rec/conf/jsspp/ZhouBWS98.html; https://dblp.org/rec/conf/jsspp/TongsimaCS98.html; https://dblp.org/rec/conf/jsspp/SchwiegelshohnY98.html; https://dblp.org/rec/conf/jsspp/Jette98.html; https://dblp.org/rec/conf/jsspp/HoriTI98.html; https://dblp.org/rec/conf/jsspp/SobalvarroPWC98.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]
+@session Papers | 
+Metrics and benchmarking for parallel job scheduling | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}
+A comparative study of real workload traces and synthetic workload models for parallel job scheduling | Virginia Mary Lo {Virginia Mary Lo Dblplxvmlo}; Jens Mache {Jens Mache Dblpmxjensmache}; Kurt J. Windisch {Kurt J. Windisch Dblpeaxdah}
+Lachesis: A job scheduler for the cray T3E | Allen B. Downey {Allen B. Downey Dblpgcxghdf}
+A resource management architecture for metacomputing systems | Karl Czajkowski {Karl Czajkowski Dblpgcxfjbc}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Nicholas T. Karonis {Nicholas T. Karonis Dblpjhxfjcj}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Stuart Martin {Stuart Martin Dblpcixjjh}; Warren Smith {Warren Smith Dblpbbxfaic}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+Implementing the combination of time sharing and space sharing on AP/Linux | Kuniyasu Suzaki {Kuniyasu Suzaki Dblpccxchie}; David Walsh {David Walsh Dblpigxeafayg}
+Job scheduling scheme for pure space sharing among rigid jobs | Kento Aida {Kento Aida Dblphaxejbc}; Hironori Kasahara {Hironori Kasahara Dblphbxicf}; Seinosuke Narita {Seinosuke Narita Dblpebxbdc}
+Predicting application run times using historical information | Warren Smith {Warren Smith Dblpbbxfaic}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Valerie E. Taylor {Valerie E. Taylor Dblpfaxbdia}
+Job scheduling strategies for networks of workstations | Bing Bing Zhou {Bing Bing Zhou Dblpgaxgfef}; Richard P. Brent {Richard P. Brent Dblpbxrichardpbrent}; David Walsh {David Walsh Dblpigxeafayg}; Kuniyasu Suzaki {Kuniyasu Suzaki Dblpccxchie}
+Probabilistic loop scheduling considering communication overhead | Sissades Tongsima {Sissades Tongsima Dblpcjxbcge}; Chantana Chantrapornchai {Chantana Chantrapornchai Dblpcxcchantrapornchai}; Edwin Hsing-Mean Sha {Edwin Hsing-Mean Sha Dblpchxcdhg}
+Improving first-come-first-serve job scheduling by gang scheduling | Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Ramin Yahyapour {Ramin Yahyapour Dblpafxdice}
+Expanding symmetric multiprocessor capability through gang scheduling | Morris A. Jette {Morris A. Jette Dblpgexfcci}
+Overhead analysis of preemptive gang scheduling | Atsushi Hori {Atsushi Hori Dblpibxhabh}; Hiroshi Tezuka {Hiroshi Tezuka Dblpaixeebd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+Dynamic coscheduling on workstation clusters | Patrick Sobalvarro {Patrick Sobalvarro Dblpbhxbji}; Scott Pakin {Scott Pakin Dblpabxdjh}; William E. Weihl {William E. Weihl Dblpbgxgcdh}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}

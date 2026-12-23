@@ -1,0 +1,19 @@
+# JSSPP 1997 (3rd JSSPP), held with IPDPS 1997
+# source: https://doi.org/10.1007/3-540-63574-2; https://dblp.org/rec/conf/jsspp/FeitelsonRSSW97.html; https://dblp.org/rec/conf/jsspp/Downey97.html; https://dblp.org/rec/conf/jsspp/Gibbons97.html; https://dblp.org/rec/conf/jsspp/Feitelson97.html; https://dblp.org/rec/conf/jsspp/JannPFWSR97.html; https://dblp.org/rec/conf/jsspp/LagerstromG97.html; https://dblp.org/rec/conf/jsspp/Brecht97.html; https://dblp.org/rec/conf/jsspp/ParsonsS97.html; https://dblp.org/rec/conf/jsspp/HanhS97.html; https://dblp.org/rec/conf/jsspp/LeeFLMR97.html; https://dblp.org/rec/conf/jsspp/FeitelsonJ97.html; https://dblp.org/rec/conf/jsspp/HoriTI97.html; https://dblp.org/rec/conf/jsspp/WangPS97.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]
+@session Papers | 
+Theory and practice in parallel job scheduling | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}; Parkson Wong {Parkson Wong Dblpddxgecb}
+Using queue time predictions for processor allocation | Allen B. Downey {Allen B. Downey Dblpgcxghdf}
+A historical application profiler for use by parallel schedulers | Richard Gibbons {Richard Gibbons Dblpbjxfjac}
+Memory usage in the LANL CM-5 workload | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+Modeling of workload in MPPs | Joefon Jann {Joefon Jann Dblpacxgihj}; Pratap Pattnaik {Pratap Pattnaik Dblpehxgcfi}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; Fang Wang {Fang Wang Dblpdfxfgcf}; Joseph Skovira {Joseph Skovira Dblpgaxddhc}; Joseph Riordan {Joseph Riordan Dblpefxfech}
+PScheD Political scheduling on the CRAY T3E | Richard N. Lagerstrom {Richard N. Lagerstrom Dblphjxbccd}; Stephan K. Gipp {Stephan K. Gipp Dblpfhxidh}
+An experimental evaluation of processor pool-based scheduling for shared-memory NUMA multiprocessors | Tim Brecht {Tim Brecht Dblpbxtimbrecht}
+Implementing multiprocessor scheduling disciplines | Eric W. Parsons {Eric W. Parsons Dblpeexfhii}; Kenneth C. Sevcik {Kenneth C. Sevcik Dblpsxkennethcsevcik}
+Objective-oriented algorithm for job scheduling in parallel heterogeneous systems | Pham Hong Hanh {Pham Hong Hanh Dblphhxeefb}; Valery Simonenko {Valery Simonenko Dblpghxdgig}
+Implications of I/O for gang scheduled workloads | Walter Lee {Walter Lee Dblpgexhjh}; Matthew I. Frank {Matthew I. Frank Dblpbaxfgfh}; Victor Lee {Victor Lee Dblpijxccg}; Kenneth Mackenzie {Kenneth Mackenzie Dblpcixdbe}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}
+Improved utilization and responsiveness with gang scheduling | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}; Morris A. Jette {Morris A. Jette Dblpgexfcci}
+Global state detection using network preemption | Atsushi Hori {Atsushi Hori Dblpibxhabh}; Hiroshi Tezuka {Hiroshi Tezuka Dblpaixeebd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}
+Performance evaluation of gang scheduling for parallel and distributed multiprogramming | Fang Wang {Fang Wang Dblpdfxfgcf}; Marios C. Papaefthymiou {Marios C. Papaefthymiou Dblphdxbjh}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}

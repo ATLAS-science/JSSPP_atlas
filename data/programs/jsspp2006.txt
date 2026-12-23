@@ -1,0 +1,18 @@
+# JSSPP 2006 (12th JSSPP), held with SIGMETRICS 2006
+# source: https://doi.org/10.1007/978-3-540-71035-6; https://dblp.org/rec/conf/jsspp/HeHL06.html; https://dblp.org/rec/conf/jsspp/CeraPPMN06.html; https://dblp.org/rec/conf/jsspp/ZhaoS06.html; https://dblp.org/rec/conf/jsspp/FrankeLS06.html; https://dblp.org/rec/conf/jsspp/SabinLS06.html; https://dblp.org/rec/conf/jsspp/BarsantiS06.html; https://dblp.org/rec/conf/jsspp/0002CKSS06.html; https://dblp.org/rec/conf/jsspp/VyasS06.html; https://dblp.org/rec/conf/jsspp/Bustos-JimenezCP06.html; https://dblp.org/rec/conf/jsspp/WeinbergS06.html; https://dblp.org/rec/conf/jsspp/LiMW06.html; https://dblp.org/rec/conf/jsspp/IosupEFPSSY06.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj} [organizer]; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij} [organizer]
+@session Papers | 
+Provably Efficient Two-Level Adaptive Scheduling | Yuxiong He {Yuxiong He Dblpfaxbhe}; Wen-Jing Hsu {Wen-Jing Hsu Dblpcgxeifa}; Charles E. Leiserson {Charles E. Leiserson Dblplxceleiserson}
+Scheduling Dynamically Spawned Processes in MPI-2 | Márcia C. Cera {Márcia C. Cera Dblpdfxccah}; Guilherme P. Pezzi {Guilherme P. Pezzi Dblpccxbgad}; Maurício L. Pilla {Maurício L. Pilla Dblpagxfdcb}; Nicolas Maillard {Nicolas Maillard Dblpfixbhfe}; Philippe Olivier Alexandre Navaux {Philippe Olivier Alexandre Navaux Dblphexbcgc}
+Advance Reservation Policies for Workflows | Henan Zhao {Henan Zhao Dblpihxfahg}; Rizos Sakellariou {Rizos Sakellariou Dblpeixc}
+On Advantages of Scheduling Using Genetic Fuzzy Systems | Carsten Franke {Carsten Ernemann Dblpgcxfbfh}; Joachim Lepping {Joachim Lepping Dblpbfxcicj}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}
+Moldable Parallel Job Scheduling Using Job Efficiency: An Iterative Approach | Gerald Sabin {Gerald Sabin Dblpiixbfca}; Matthew Lang {Matthew Lang Dblpeixgidh}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Adaptive Job Scheduling Via Predictive Job Resource Allocation | Lawrence Barsanti {Lawrence Barsanti Dblpdixcea}; Angela C. Sodan {Angela C. Sodan Dblpsxangelacsodan}
+A Data Locality Aware Online Scheduling Approach for I/O-Intensive Jobs with File Sharing | Gaurav Khanna {Gaurav Khanna Dblpkxgauravkhannac}; Ümit V. Çatalyürek {Ümit V. Çatalyürek Dblpcxumitvcatalyurek}; Tahsin M. Kurç {Tahsin M. Kurç Dblpcgxgaii}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}; Joel H. Saltz {Joel H. Saltz Dblpsxjoelhsaltz}
+Volunteer Computing on Clusters | Deepti Vyas {Deepti Vyas Dblpadxbcii}; Jaspal Subhlok {Jaspal Subhlok Dblpgfxbhij}
+Load Balancing: Toward the Infinite Network and Beyond | Javier Bustos-Jiménez {Javier Bustos-Jiménez Dblpcgxbajd}; Denis Caromel {Denis Caromel Dblpigxcgeh}; José M. Piquer {José M. Piquer Dblpfbxcach}
+Symbiotic Space-Sharing on SDSC’s DataStar System | Jonathan Weinberg {Jonathan Weinberg Dblpggxcgha}; Allan Snavely {Allan Snavely Dblpffxbbde}
+Modeling Job Arrivals in a Data-Intensive Grid | Hui Li {Hui Li Dblpggxddihycf}; Michael Muskulus {Michael Muskulus Dblpfbxfafa}; Lex Wolters {Lex Wolters Dblpeixdcae}
+On Grid Performance Evaluation Using Synthetic Workloads | Alexandru Iosup {Alexandru Iosup Dblpifxceij}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}; Carsten Franke {Carsten Ernemann Dblpgcxfbfh}; Alexander Papaspyrou {Alexander Papaspyrou Dblpecxejff}; Lars Schley {Lars Schley Dblpigxdfcb}; Baiyi Song {Baiyi Song Dblpagxbebc}; Ramin Yahyapour {Ramin Yahyapour Dblpafxdice}

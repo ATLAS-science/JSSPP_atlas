@@ -1,0 +1,13 @@
+# JSSPP 2015 (19th JSSPP), held with IPDPS 2015
+# source: https://doi.org/10.1007/978-3-319-61756-5; https://dblp.org/rec/conf/jsspp/SinghA15.html; https://dblp.org/rec/conf/jsspp/NegeleFOE15.html; https://dblp.org/rec/conf/jsspp/KangLLLE15.html; https://dblp.org/rec/conf/jsspp/TsujitaE15.html; https://dblp.org/rec/conf/jsspp/KlusacekTP15.html; https://dblp.org/rec/conf/jsspp/EmerasVGB15.html; https://dblp.org/rec/conf/jsspp/Schlagkamp15.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Narayan Desai {Narayan Desai Dblpabxgdch} [organizer]; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]
+@session Papers | 
+Controlled Duplication Scheduling of Real-Time Precedence Tasks on Heterogeneous Multiprocessors | Jagpreet Singh {Jagpreet Singh Dblpfcxidjf}; Nitin Auluck {Nitin Auluck Dblpigxfeca}
+On the Design and Implementation of an Efficient Lock-Free Scheduler | Florian Negele {Florian Negele Dblpcadxabgb}; Felix Friedrich {Felix Friedrich Dblpbixegcg}; Suwon Oh {Suwon Oh Dblpcadxaaia}; Bernhard Egger {Bernhard Egger Dblpeaxcehbyc}
+Scheduling for Better Energy Efficiency on Many-Core Chips | Chanseok Kang {Chanseok Kang Dblpcadxaagc}; Seungyul Lee {Seungyul Lee Dblpcadxaaje}; Yong-Jun Lee {Yong-Jun Lee Dblpbdixijff}; Jaejin Lee {Jaejin Lee Dblpdaxiia}; Bernhard Egger {Bernhard Egger Dblpeaxcehbyc}
+Data Driven Scheduling Approach for the Multi-node Multi-GPU Cholesky Decomposition | Yuki Tsujita {Yuki Tsujita Dblpbhexggjc}; Toshio Endo {Toshio Endo Dblpfgxbbca}
+Real-Life Experience with Major Reconfiguration of Job Scheduling System | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Simon Tóth {Simon Tóth Dblpbejxibai}; Gabriela Podolníková {Gabriela Podolníková Dblpbjfxhjhh}
+Evalix: Classification and Prediction of Job Resource Consumption on HPC Platforms | Joseph Emeras {Joseph Emeras Dblpbefxbaab}; Sébastien Varrette {Sébastien Varrette Dblpiexegab}; Mateusz Guzek {Mateusz Guzek Dblpiexidga}; Pascal Bouvry {Pascal Bouvry Dblpbxpascalbouvry}
+Influence of Dynamic Think Times on Parallel Job Scheduler Performances in Generative Simulations | Stephan Schlagkamp {Stephan Schlagkamp Dblpbgfxfbje}
