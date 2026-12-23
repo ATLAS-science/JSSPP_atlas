@@ -1,0 +1,15 @@
+# JSSPP 2014 (18th JSSPP), held with IPDPS 2014
+# source: https://doi.org/10.1007/978-3-319-15789-4; https://dblp.org/rec/conf/jsspp/SeoKEY14.html; https://dblp.org/rec/conf/jsspp/HerzP14.html; https://dblp.org/rec/conf/jsspp/QamhiehM14.html; https://dblp.org/rec/conf/jsspp/KlusacekR14.html; https://dblp.org/rec/conf/jsspp/RodrigoOE14.html; https://dblp.org/rec/conf/jsspp/TothK14.html; https://dblp.org/rec/conf/jsspp/KumarV14.html; https://dblp.org/rec/conf/jsspp/KuzmanovskaME14.html; https://dblp.org/rec/conf/jsspp/Schwiegelshohn14.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]; Narayan Desai {Narayan Desai Dblpabxgdch} [organizer]
+@session Papers | 
+Bubble Task: A Dynamic Execution Throttling Method for Multi-core Resource Management | Dongyou Seo {Dongyou Seo Dblpbdhxhcci}; Myungsun Kim {Myungsun Kim Dblpdbxdhajyc}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}; Heon Y. Yeom {Heon Y. Yeom Dblpfixecbb}
+Real-World Clustering for Task Graphs on Shared Memory Systems | Alexander Herz {Alexander Herz Dblpchxbbbea}; Chris Pinkau {Chris Pinkau Dblpbfixiibg}
+Experimental Analysis of the Tardiness of Parallel Tasks in Soft Real-Time Systems | Manar Qamhieh {Manar Qamhieh Dblpbbhxaaaf}; Serge Midonnet {Serge Midonnet Dblpegxbfhf}
+Multi-resource Aware Fairsharing for Heterogeneous Systems | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Hana Rudová {Hana Rudová Dblpahxejac}
+Priority Operators for Fairshare Scheduling | Gonzalo P. Rodrigo {Gonzalo P. Rodrigo Dblpbgdxffdi}; Per-Olov Östberg {Per-Olov Östberg Dblpcfxgeei}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}
+User-Aware Metrics for Measuring Quality of Parallel Job Schedules | Simon Tóth {Simon Tóth Dblpbejxibai}; Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}
+Prediction of Queue Waiting Times for Metascheduling on Parallel Batch Systems | Rajath Kumar {Rajath Kumar Dblpbcfxgage}; Sathish Vadhiyar {Sathish Vadhiyar Dblpvxsathishsvadhiyar}
+Dynamically Scheduling a Component-Based Framework in Clusters | Aleksandra Kuzmanovska {Aleksandra Kuzmanovska Dblpbfixijag}; Rudolf H. Mak {Rudolf H. Mak Dblpbaxcgff}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+How to Design a Job Scheduling Algorithm | Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}

@@ -1,0 +1,17 @@
+# JSSPP 2021 (24th JSSPP), held with IPDPS 2021
+# source: https://doi.org/10.1007/978-3-030-88224-2; https://dblp.org/rec/conf/jsspp/Feitelson21.html; https://dblp.org/rec/conf/jsspp/SoysalS21.html; https://dblp.org/rec/conf/jsspp/CorbalanD21.html; https://dblp.org/rec/conf/jsspp/MinamiEN21.html; https://dblp.org/rec/conf/jsspp/RaoSGKMKS21.html; https://dblp.org/rec/conf/jsspp/GombertS21.html; https://dblp.org/rec/conf/jsspp/SouzaPT21.html; https://dblp.org/rec/conf/jsspp/JarosJ21.html; https://dblp.org/rec/conf/jsspp/KesslerKL21.html; https://dblp.org/rec/conf/jsspp/ZhangC21.html; https://dblp.org/rec/conf/jsspp/HataishiDSC21.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd} [organizer]; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]; Gonzalo P. Rodrigo {Gonzalo P. Rodrigo Dblpbgdxffdi} [organizer]
+@session Papers | 
+Resampling with Feedback: A New Paradigm of Using Workload Data for Performance Evaluation | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+Collection of Job Scheduling Prediction Methods | Mehmet Soysal {Mehmet Soysal Dblpcagxciai}; Achim Streit {Achim Streit Dblpsxachimstreit}
+Modular Workload Format: Extending SWF for Modular Systems | Julita Corbalán {Julita Corbalán Dblpffxgfca}; Marco D'Amico {Marco D'Amico Dblpcbgxhafe}
+Measurement and Modeling of Performance of HPC Applications Towards Overcommitting Scheduling Systems | Shohei Minami {Shohei Minami Dblpcidxdaci}; Toshio Endo {Toshio Endo Dblpfgxbbca}; Akihiro Nomura {Akihiro Nomura Dblphexecgayc}
+Scheduling Microservice Containers on Large Core Machines Through Placement and Coalescing | Vishal Rao {Vishal Rao Dblpdadxebcb}; Vishnu Singh {Vishnu Singh Dblpeexchgc}; K. S. Goutham {K. S. Goutham Dblpdadxeagg}; Bharani Ujjaini Kempaiah {Bharani Ujjaini Kempaiah Dblpdadxebac}; Ruben John Mampilli {Ruben John Mampilli Dblpdadxeagh}; Subramaniam Kalambur {Subramaniam Kalambur Dblpbgixhcad}; Dinkar Sitaram {Dinkar Sitaram Dblpabxdfdb}
+Learning-Based Approaches to Estimate Job Wait Time in HTC Datacenters | Luc Gombert {Luc Gombert Dblpcddxebic}; Frédéric Suter {Frédéric Suter Dblpggxddeb}
+A HPC Co-scheduler with Reinforcement Learning | Abel Souza {Abel Souza Dblpcbfxcdje}; Kristiaan Pelckmans {Kristiaan Pelckmans Dblpfgxcfbb}; Johan Tordsson {Johan Tordsson Dblpadxcfec}
+Performance-Cost Optimization of Moldable Scientific Workflows | Marta Jaros {Marta Jaros Dblpcgcxfbfj}; Jirí Jaros {Jirí Jaros Dblpbdxccja}
+Temperature-Aware Energy-Optimal Scheduling of Moldable Streaming Tasks onto 2D-Mesh-Based Many-Core CPUs with DVFS | Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}; Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Sebastian Litzinger {Sebastian Litzinger Dblpcdixfjah}
+Scheduling Challenges for Variable Capacity Resources | Chaojie Zhang {Chaojie Zhang Dblpbggxhdibyb}; Andrew A. Chien {Andrew A. Chien Dblpcxaachien}
+GLUME: A Strategy for Reducing Workflow Execution Times on Batch-Scheduled Platforms | Evan Hataishi {Evan Hataishi Dblpdadxeaej}; Pierre-François Dutot {Pierre-François Dutot Dblpgdxfiif}; Rafael Ferreira da Silva {Rafael Ferreira da Silva Dblpaixbaaea}; Henri Casanova {Henri Casanova Dblpcfxggag}

@@ -1,0 +1,16 @@
+# JSSPP 2017 (21st JSSPP), held with IPDPS 2017
+# source: https://doi.org/10.1007/978-3-319-77398-8; https://dblp.org/rec/conf/jsspp/AllcockRFL17.html; https://dblp.org/rec/conf/jsspp/KlusacekP17.html; https://dblp.org/rec/conf/jsspp/LelongRT17.html; https://dblp.org/rec/conf/jsspp/NTakpeS17.html; https://dblp.org/rec/conf/jsspp/WangJKFFP17.html; https://dblp.org/rec/conf/jsspp/FrieseHSSKT17.html; https://dblp.org/rec/conf/jsspp/LohrmannLMM17.html; https://dblp.org/rec/conf/jsspp/Keller17.html; https://dblp.org/rec/conf/jsspp/RodrigoEOR17.html; https://dblp.org/rec/conf/jsspp/LopezJDGSC17.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd} [organizer]; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]; Narayan Desai {Narayan Desai Dblpabxgdch} [organizer]
+@session Papers | 
+Experience and Practice of Batch Scheduling on Leadership Supercomputers at Argonne | William E. Allcock {William E. Allcock Dblpaxwilliameallcock}; Paul Rich {Paul Rich Dblpagxhji}; Yuping Fan {Yuping Fan Dblpcagxeabf}; Zhiling Lan {Zhiling Lan Dblpahxcaah}
+Analysis of Mixed Workloads from Shared Cloud Infrastructure | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Boris Parák {Boris Parák Dblpbghxiaje}
+Tuning EASY-Backfilling Queues | Jérôme Lelong {Jérôme Lelong Dblpehxhede}; Valentin Reis {Valentin Reis Dblpbgjxbhch}; Denis Trystram {Denis Trystram Dblpbfxgjjh}
+Don’t Hurry Be Happy: A Deadline-Based Backfilling Approach | Tchimou N'Takpé {Tchimou N'Takpé Dblpiixbgjb}; Frédéric Suter {Frédéric Suter Dblpggxddeb}
+Supporting Real-Time Jobs on the IBM Blue Gene/Q: Simulation-Based Study | Daihou Wang {Daihou Wang Dblpbfaxbcfc}; Eun-Sung Jung {Eun-Sung Jung Dblpjaxdjhi}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; David J. Foran {David J. Foran Dblpdcxffic}; Manish Parashar {Manish Parashar Dblppxmanishparashar}
+Towards Efficient Resource Allocation for Distributed Workflows Under Demand Uncertainties | Ryan D. Friese {Ryan D. Friese Dblpcacxggfd}; Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Arun V. Sathanur {Arun V. Sathanur Dblpfaxgbai}; Malachi Schram {Malachi Schram Dblpbhexebgg}; Darren J. Kerbyson {Darren J. Kerbyson Dblpgbxehfa}; Luis de la Torre {Luis de la Torre Dblpfgxheej}
+Programmable In Situ System for Iterative Workflows | Erich Lohrmann {Erich Lohrmann Dblpcagxeabd}; Zarija Lukic {Zarija Lukic Dblpecxjjbi}; Dmitriy Morozov {Dmitriy Morozov Dblpiaxffha}; Juliane Müller {Juliane Müller Dblpdexjeeyc}
+A Data Structure for Planning Based Workload Management of Heterogeneous HPC Systems | Axel Keller {Axel Keller Dblpchxhaab}
+ScSF: A Scheduling Simulation Framework | Gonzalo P. Rodrigo {Gonzalo P. Rodrigo Dblpbgdxffdi}; Erik Elmroth {Erik Elmroth Dblpdgxcgja}; Per-Olov Östberg {Per-Olov Östberg Dblpcfxgeei}; Lavanya Ramakrishnan {Lavanya Ramakrishnan Dblpiaxbgja}
+DJSB: Dynamic Job Scheduling Benchmark | Víctor López {Víctor López Dblpjdxggchyd}; Ana Jokanovic {Ana Jokanovic Dblpagxbbbef}; Marco D'Amico {Marco D'Amico Dblpcbgxhafe}; Marta Garcia {Marta Garcia Dblpeaxhhif}; Raül Sirvent {Raül Sirvent Dblpjjxhabi}; Julita Corbalán {Julita Corbalán Dblpffxgfca}

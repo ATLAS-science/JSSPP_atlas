@@ -1,0 +1,415 @@
+edition,year,kind,title,people,session,track,programme
+1,1995,session,Organizers,,,,jsspp1995.txt
+1,1995,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp1995.txt
+1,1995,session,Papers,,,,jsspp1995.txt
+1,1995,paper,Parallel job scheduling: Issues and approaches,Dror G. Feitelson; Larry Rudolph,Papers,,jsspp1995.txt
+1,1995,paper,Scheduling on the Tera MTA,Gail A. Alverson; Simon Kahan; Richard Korry; Cathy McCann; Burton J. Smith,Papers,,jsspp1995.txt
+1,1995,paper,"A scalable multi-discipline, multiple-processor scheduling framework for IRIX",James M. Barton; Nawaf Bitar,Papers,,jsspp1995.txt
+1,1995,paper,Scheduling to reduce memory coherence overhead on coarse-grain multiprocessors,Christopher Connelly; Carla Schlatter Ellis,Papers,,jsspp1995.txt
+1,1995,paper,Time Space Sharing Scheduling and architectural support,Atsushi Hori; Takashi Yokota; Yutaka Ishikawa; Shuichi Sakai; Hiroki Konaka; Munenori Maeda; Takashi Tomokiyo; Jörg Nolte; Hiroshi Matsuoka; Kazuaki Okamoto; Hideo Hirono,Papers,,jsspp1995.txt
+1,1995,paper,Demand-based coscheduling of parallel jobs on multiprogrammed multiprocessors,Patrick Sobalvarro; William E. Weihl,Papers,,jsspp1995.txt
+1,1995,paper,Multiprocessor scheduling for high-variability service time distributions,Eric W. Parsons; Kenneth C. Sevcik,Papers,,jsspp1995.txt
+1,1995,paper,The interaction between memory allocation and adaptive partitioning in message-passing multicomputers,Sanjeev Setia,Papers,,jsspp1995.txt
+1,1995,paper,Analysis of non-work-conserving processor partitioning policies,Emilia Rosti; Evgenia Smirni; Giuseppe Serazzi; Lawrence W. Dowdy,Papers,,jsspp1995.txt
+1,1995,paper,Loop-Level Process Control: An effective processor allocation policy for multiprogrammed shared-memory multiprocessors,Kelvin K. Yue; David J. Lilja,Papers,,jsspp1995.txt
+1,1995,paper,A microeconomic scheduler for parallel computers,Ion Stoica; Hussein M. Abdel-Wahab; Alex Pothen,Papers,,jsspp1995.txt
+1,1995,paper,On the benefits and limitations of dynamic partitioning in parallel computer systems,Mark S. Squillante,Papers,,jsspp1995.txt
+1,1995,paper,Intelligent fuzzy control to augment scheduling capabilities of network queuing systems,Oscar Kipersztok; James C. Patterson,Papers,,jsspp1995.txt
+1,1995,paper,Parallel processing on dynamic resources with CARMI,Jim Pruyne; Miron Livny,Papers,,jsspp1995.txt
+1,1995,paper,Job scheduling under the Portable Batch System,Robert L. Henderson,Papers,,jsspp1995.txt
+1,1995,paper,The ANL/IBM SP scheduling system,David A. Lifka,Papers,,jsspp1995.txt
+1,1995,paper,Requirements of the Cornell Theory Center for resource management and process scheduling,Marcy E. Rosenkrantz; David J. Schneider; Roslyn Leibensperger; Melinda Shore; John Zollweg,Papers,,jsspp1995.txt
+1,1995,paper,Job management requirements for nas parallel systems and clusters,William Saphir; Leigh Ann Tanner; Bernard Traversat,Papers,,jsspp1995.txt
+1,1995,paper,Job characteristics of a production parallel scientific workload on the NASA Ames iPSC/860,Dror G. Feitelson; Bill Nitzberg,Papers,,jsspp1995.txt
+2,1996,session,Organizers,,,,jsspp1996.txt
+2,1996,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp1996.txt
+2,1996,session,Papers,,,,jsspp1996.txt
+2,1996,paper,Toward convergence in job schedulers for parallel supercomputers,Dror G. Feitelson; Larry Rudolph,Papers,,jsspp1996.txt
+2,1996,paper,Workload evolution on the Cornell Theory Center IBM SP2,Steven Hotovy,Papers,,jsspp1996.txt
+2,1996,paper,The EASY — LoadLeveler API project,Joseph Skovira; Waiman Chan; Honbo Zhou; David A. Lifka,Papers,,jsspp1996.txt
+2,1996,paper,A batch scheduler for the Intel Paragon with a non-contiguous node allocation algorithm,Michael Wan; Reagan W. Moore; George Kremenek; Ken Steube,Papers,,jsspp1996.txt
+2,1996,paper,Architecture-independent request-scheduling with tight waiting-time estimations,Jörn Gehring; Friedhelm Ramme,Papers,,jsspp1996.txt
+2,1996,paper,Packing schemes for gang scheduling,Dror G. Feitelson,Papers,,jsspp1996.txt
+2,1996,paper,A gang scheduling design for multiprogrammed parallel computing environments,Fang Wang; Hubertus Franke; Marios C. Papaefthymiou; Pratap Pattnaik; Larry Rudolph; Mark S. Squillante,Papers,,jsspp1996.txt
+2,1996,paper,Implementation of gang-scheduling on workstation cluster,Atsushi Hori; Hiroshi Tezuka; Yutaka Ishikawa; Noriyuki Soda; Hiroki Konaka; Munenori Maeda,Papers,,jsspp1996.txt
+2,1996,paper,Managing checkpoints for parallel programs,Jim Pruyne; Miron Livny,Papers,,jsspp1996.txt
+2,1996,paper,Using runtime measured workload characteristics in parallel processor scheduling,Thu D. Nguyen; Raj Vaswani; John Zahorjan,Papers,,jsspp1996.txt
+2,1996,paper,Parallel application characterization for multiprocessor scheduling policy design,Thu D. Nguyen; Raj Vaswani; John Zahorjan,Papers,,jsspp1996.txt
+2,1996,paper,Dynamic vs. static quantum-based parallel processor allocation,Su-Hui Chiang; Mary K. Vernon,Papers,,jsspp1996.txt
+2,1996,paper,Dynamic versus adaptive processor allocation policies for message passing parallel computers: An empirical comparison,Jitendra Padhye; Lawrence W. Dowdy,Papers,,jsspp1996.txt
+2,1996,paper,Dynamic partitioning in different distributed-memory environments,Nayeem Islam; Andreas L. Prodromidis; Mark S. Squillante,Papers,,jsspp1996.txt
+2,1996,paper,Locality-information-based scheduling in shared-memory multiprocessors,Frank Bellosa,Papers,,jsspp1996.txt
+3,1997,session,Organizers,,,,jsspp1997.txt
+3,1997,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp1997.txt
+3,1997,session,Papers,,,,jsspp1997.txt
+3,1997,paper,Theory and practice in parallel job scheduling,Dror G. Feitelson; Larry Rudolph; Uwe Schwiegelshohn; Kenneth C. Sevcik; Parkson Wong,Papers,,jsspp1997.txt
+3,1997,paper,Using queue time predictions for processor allocation,Allen B. Downey,Papers,,jsspp1997.txt
+3,1997,paper,A historical application profiler for use by parallel schedulers,Richard Gibbons,Papers,,jsspp1997.txt
+3,1997,paper,Memory usage in the LANL CM-5 workload,Dror G. Feitelson,Papers,,jsspp1997.txt
+3,1997,paper,Modeling of workload in MPPs,Joefon Jann; Pratap Pattnaik; Hubertus Franke; Fang Wang; Joseph Skovira; Joseph Riordan,Papers,,jsspp1997.txt
+3,1997,paper,PScheD Political scheduling on the CRAY T3E,Richard N. Lagerstrom; Stephan K. Gipp,Papers,,jsspp1997.txt
+3,1997,paper,An experimental evaluation of processor pool-based scheduling for shared-memory NUMA multiprocessors,Tim Brecht,Papers,,jsspp1997.txt
+3,1997,paper,Implementing multiprocessor scheduling disciplines,Eric W. Parsons; Kenneth C. Sevcik,Papers,,jsspp1997.txt
+3,1997,paper,Objective-oriented algorithm for job scheduling in parallel heterogeneous systems,Pham Hong Hanh; Valery Simonenko,Papers,,jsspp1997.txt
+3,1997,paper,Implications of I/O for gang scheduled workloads,Walter Lee; Matthew I. Frank; Victor Lee; Kenneth Mackenzie; Larry Rudolph,Papers,,jsspp1997.txt
+3,1997,paper,Improved utilization and responsiveness with gang scheduling,Dror G. Feitelson; Morris A. Jette,Papers,,jsspp1997.txt
+3,1997,paper,Global state detection using network preemption,Atsushi Hori; Hiroshi Tezuka; Yutaka Ishikawa,Papers,,jsspp1997.txt
+3,1997,paper,Performance evaluation of gang scheduling for parallel and distributed multiprogramming,Fang Wang; Marios C. Papaefthymiou; Mark S. Squillante,Papers,,jsspp1997.txt
+4,1998,session,Organizers,,,,jsspp1998.txt
+4,1998,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp1998.txt
+4,1998,session,Papers,,,,jsspp1998.txt
+4,1998,paper,Metrics and benchmarking for parallel job scheduling,Dror G. Feitelson; Larry Rudolph,Papers,,jsspp1998.txt
+4,1998,paper,A comparative study of real workload traces and synthetic workload models for parallel job scheduling,Virginia Mary Lo; Jens Mache; Kurt J. Windisch,Papers,,jsspp1998.txt
+4,1998,paper,Lachesis: A job scheduler for the cray T3E,Allen B. Downey,Papers,,jsspp1998.txt
+4,1998,paper,A resource management architecture for metacomputing systems,Karl Czajkowski; Ian T. Foster; Nicholas T. Karonis; Carl Kesselman; Stuart Martin; Warren Smith; Steven Tuecke,Papers,,jsspp1998.txt
+4,1998,paper,Implementing the combination of time sharing and space sharing on AP/Linux,Kuniyasu Suzaki; David Walsh,Papers,,jsspp1998.txt
+4,1998,paper,Job scheduling scheme for pure space sharing among rigid jobs,Kento Aida; Hironori Kasahara; Seinosuke Narita,Papers,,jsspp1998.txt
+4,1998,paper,Predicting application run times using historical information,Warren Smith; Ian T. Foster; Valerie E. Taylor,Papers,,jsspp1998.txt
+4,1998,paper,Job scheduling strategies for networks of workstations,Bing Bing Zhou; Richard P. Brent; David Walsh; Kuniyasu Suzaki,Papers,,jsspp1998.txt
+4,1998,paper,Probabilistic loop scheduling considering communication overhead,Sissades Tongsima; Chantana Chantrapornchai; Edwin Hsing-Mean Sha,Papers,,jsspp1998.txt
+4,1998,paper,Improving first-come-first-serve job scheduling by gang scheduling,Uwe Schwiegelshohn; Ramin Yahyapour,Papers,,jsspp1998.txt
+4,1998,paper,Expanding symmetric multiprocessor capability through gang scheduling,Morris A. Jette,Papers,,jsspp1998.txt
+4,1998,paper,Overhead analysis of preemptive gang scheduling,Atsushi Hori; Hiroshi Tezuka; Yutaka Ishikawa,Papers,,jsspp1998.txt
+4,1998,paper,Dynamic coscheduling on workstation clusters,Patrick Sobalvarro; Scott Pakin; William E. Weihl; Andrew A. Chien,Papers,,jsspp1998.txt
+5,1999,session,Organizers,,,,jsspp1999.txt
+5,1999,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp1999.txt
+5,1999,session,Papers,,,,jsspp1999.txt
+5,1999,paper,Scheduling for Parallel Supercomputing: A Historical Perspective of Achievable Utilization,James Patton Jones; Bill Nitzberg,Papers,,jsspp1999.txt
+5,1999,paper,On the Design and Evaluation of Job Scheduling Algorithms,Jochen Krallmann; Uwe Schwiegelshohn; Ramin Yahyapour,Papers,,jsspp1999.txt
+5,1999,paper,Comparing Logs and Models of Parallel Workloads Using the Co-plot Method,David Talby; Dror G. Feitelson; Adi Raveh,Papers,,jsspp1999.txt
+5,1999,paper,Benchmarks and Standards for the Evaluation of Parallel Job Schedulers,Steve J. Chapin; Walfredo Cirne; Dror G. Feitelson; James Patton Jones; Scott T. Leutenegger; Uwe Schwiegelshohn; Warren Smith; David Talby,Papers,,jsspp1999.txt
+5,1999,paper,The Effect of Correlating Quantum Allocation and Job Size for Gang Scheduling,Gaurav D. Ghare; Scott T. Leutenegger,Papers,,jsspp1999.txt
+5,1999,paper,Scheduling on AP/Linux for Fine and Coarse Grain Parallel Processes,Kuniyasu Suzaki; David Walsh,Papers,,jsspp1999.txt
+5,1999,paper,Job Re-packing for Enhancing the Performance of Gang Scheduling,Bing Bing Zhou; Richard P. Brent; Chris W. Johnson; David Walsh,Papers,,jsspp1999.txt
+5,1999,paper,Process Tracking for Parallel Job Control,Hubertus Franke; José E. Moreira; Pratap Pattnaik,Papers,,jsspp1999.txt
+5,1999,paper,The Legion Resource Management System,Steve J. Chapin; Dimitrios Katramatos; John F. Karpovich; Andrew S. Grimshaw,Papers,,jsspp1999.txt
+5,1999,paper,Scheduling a Metacomputer with Uncooperative Sub-schedulers,Jörn Gehring; Thomas Preiss,Papers,,jsspp1999.txt
+5,1999,paper,Using Run-Time Predictions to Estimate Queue Wait Times and Improve Scheduler Performance,Warren Smith; Valerie E. Taylor; Ian T. Foster,Papers,,jsspp1999.txt
+5,1999,paper,Deterministic Batch Scheduling without Static Partitioning,Kostadis Roussos; Nawaf Bitar; Robert English,Papers,,jsspp1999.txt
+6,2000,session,Organizers,,,,jsspp2000.txt
+6,2000,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp2000.txt
+6,2000,session,Papers,,,,jsspp2000.txt
+6,2000,paper,Effect of Job Size Characteristics on Job Scheduling Performance,Kento Aida,Papers,,jsspp2000.txt
+6,2000,paper,Improving Parallel Job Scheduling Using Runtime Measurements,Fabrício Alves Barbosa da Silva; Isaac D. Scherson,Papers,,jsspp2000.txt
+6,2000,paper,Valuation of Ultra-scale Computing Systems,Larry Rudolph; Paul H. Smith,Papers,,jsspp2000.txt
+6,2000,paper,System Utilization Benchmark on the Cray T3E and IBM SP,Adrian T. Wong; Leonid Oliker; William T. C. Kramer; Teresa L. Kaltz; David H. Bailey,Papers,,jsspp2000.txt
+6,2000,paper,A Critique of ESP,Dror G. Feitelson,Papers,,jsspp2000.txt
+6,2000,paper,Resource Allocation Schemes for Gang Scheduling,Bing Bing Zhou; David Walsh; Richard P. Brent,Papers,,jsspp2000.txt
+6,2000,paper,A Tool to Schedule Parallel Applications on Multiprocessors: The NANOS CPU Manager,Xavier Martorell; Julita Corbalán; Dimitrios S. Nikolopoulos; Nacho Navarro; Eleftherios D. Polychronopoulos; Theodore S. Papatheodorou; Jesús Labarta,Papers,,jsspp2000.txt
+6,2000,paper,Time-Sharing Parallel Jobs in the Presence of Multiple Resource Requirements,Fabrizio Petrini; Wu-chun Feng,Papers,,jsspp2000.txt
+6,2000,paper,The Performance Impact of Advance Reservation Meta-scheduling,Quinn Snell; Mark J. Clement; David B. Jackson; Chad Gregory,Papers,,jsspp2000.txt
+6,2000,paper,The Influence of the Structure and Sizes of Jobs on the Performance of Co-allocation,Anca I. D. Bucur; Dick H. J. Epema,Papers,,jsspp2000.txt
+6,2000,paper,Load Balancing for Minimizing Execution Time of a Target Job on a Network of Heterogeneous Workstations,S.-Y. Lee; C.-H. Cho,Papers,,jsspp2000.txt
+6,2000,paper,Adaptive Selection of Partition Size for Supercomputer Requests,Walfredo Cirne; Francine Berman,Papers,,jsspp2000.txt
+7,2001,session,Organizers,,,,jsspp2001.txt
+7,2001,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer),Organizers,,jsspp2001.txt
+7,2001,session,Papers,,,,jsspp2001.txt
+7,2001,paper,Performance Evaluation with Heavy Tailed Distributions,Mark Crovella,Papers,,jsspp2001.txt
+7,2001,paper,SRPT Scheduling for Web Servers,Mor Harchol-Balter; Nikhil Bansal; Bianca Schroeder; Mukesh Agrawal,Papers,,jsspp2001.txt
+7,2001,paper,An Efficient and Scalable Coscheduling Technique for Large Symmetric Multiprocessor Clusters,Andy B. Yoo; Morris A. Jette,Papers,,jsspp2001.txt
+7,2001,paper,Coscheduling under Memory Constraints in a NOW Environment,Francesc Giné; Francesc Solsona; Porfidio Hernández; Emilio Luque,Papers,,jsspp2001.txt
+7,2001,paper,The Influence of Communication on the Performance of Co-allocation,Anca I. D. Bucur; Dick H. J. Epema,Papers,,jsspp2001.txt
+7,2001,paper,Core Algorithms of the Maui Scheduler,David B. Jackson; Quinn Snell; Mark J. Clement,Papers,,jsspp2001.txt
+7,2001,paper,On the Development of an Efficient Coscheduling System,Bing Bing Zhou; Richard P. Brent,Papers,,jsspp2001.txt
+7,2001,paper,Effects of Memory Performance on Parallel Job Scheduling,G. Edward Suh; Larry Rudolph; Srinivas Devadas,Papers,,jsspp2001.txt
+7,2001,paper,"An Integrated Approach to Parallel Scheduling Using Gang-Scheduling, Backfilling, and Migration",Yanyong Zhang; Hubertus Franke; José E. Moreira; Anand Sivasubramaniam,Papers,,jsspp2001.txt
+7,2001,paper,Characteristics of a Large Shared Memory Production Workload,Su-Hui Chiang; Mary K. Vernon,Papers,,jsspp2001.txt
+7,2001,paper,Metrics for Parallel Job Scheduling and Their Convergence,Dror G. Feitelson,Papers,,jsspp2001.txt
+8,2002,session,Organizers,,,,jsspp2002.txt
+8,2002,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2002.txt
+8,2002,session,Papers,,,,jsspp2002.txt
+8,2002,paper,A Self-Tuning Job Scheduler Family with Dynamic Policy Switching,Achim Streit,Papers,,jsspp2002.txt
+8,2002,paper,Preemption Based Backfill,Quinn Snell; Mark J. Clement; David B. Jackson,Papers,,jsspp2002.txt
+8,2002,paper,Job Scheduling for the BlueGene/L System,Elie Krevat; José G. Castaños; José E. Moreira,Papers,,jsspp2002.txt
+8,2002,paper,Selective Reservation Strategies for Backfill Job Scheduling,Srividya Srinivasan; Rajkumar Kettimuthu; Vijay Subramani; P. Sadayappan,Papers,,jsspp2002.txt
+8,2002,paper,Multiple-Queue Backfilling Scheduling with Priorities and Reservations for Parallel Systems,Barry G. Lawson; Evgenia Smirni,Papers,,jsspp2002.txt
+8,2002,paper,Scheduling Jobs on Parallel Systems Using a Relaxed Backfill Strategy,William A. Ward Jr.; Carrie L. Mahood; John E. West,Papers,,jsspp2002.txt
+8,2002,paper,The Impact of More Accurate Requested Runtimes on Production Job Scheduling Performance,Su-Hui Chiang; Andrea C. Arpaci-Dusseau; Mary K. Vernon,Papers,,jsspp2002.txt
+8,2002,paper,Economic Scheduling in Grid Computing,Carsten Ernemann; Volker Hamscher; Ramin Yahyapour,Papers,,jsspp2002.txt
+8,2002,paper,SNAP: A Protocol for Negotiating Service Level Agreements and Coordinating Resource Management in Distributed Systems,Karl Czajkowski; Ian T. Foster; Carl Kesselman; Volker Sander; Steven Tuecke,Papers,,jsspp2002.txt
+8,2002,paper,Local versus Global Schedulers with Processor Co-allocation in Multicluster Systems,Anca I. D. Bucur; Dick H. J. Epema,Papers,,jsspp2002.txt
+8,2002,paper,Practical Heterogeneous Placeholder Scheduling in Overlay Metacomputers: Early Experiences,Christopher Pinchak; Paul Lu; Mark Goldenberg,Papers,,jsspp2002.txt
+8,2002,paper,Current Activities in the Scheduling and Resource Management Area of the Global Grid Forum,Bill Nitzberg; Jennifer M. Schopf,Papers,,jsspp2002.txt
+9,2003,session,Organizers,,,,jsspp2003.txt
+9,2003,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2003.txt
+9,2003,session,Papers,,,,jsspp2003.txt
+9,2003,paper,Scheduling in HPC Resource Management Systems: Queuing vs. Planning,Matthias Hovestadt; Odej Kao; Axel Keller; Achim Streit,Papers,,jsspp2003.txt
+9,2003,paper,TrellisDAG: A System for Structured DAG Scheduling,Mark Goldenberg; Paul Lu; Jonathan Schaeffer,Papers,,jsspp2003.txt
+9,2003,paper,SLURM: Simple Linux Utility for Resource Management,Andy B. Yoo; Morris A. Jette; Mark Grondona,Papers,,jsspp2003.txt
+9,2003,paper,OurGrid: An Approach to Easily Assemble Grids with Equitable Resource Sharing,Nazareno Andrade; Walfredo Cirne; Francisco Vilar Brasileiro; Paulo Roisenberg,Papers,,jsspp2003.txt
+9,2003,paper,Scheduling of Parallel Jobs in a Heterogeneous Multi-site Environment,Gerald Sabin; Rajkumar Kettimuthu; Arun Rajan; P. Sadayappan,Papers,,jsspp2003.txt
+9,2003,paper,A Measurement-Based Simulation Study of Processor Co-allocation in Multicluster Systems,S. Banen; Anca I. D. Bucur; Dick H. J. Epema,Papers,,jsspp2003.txt
+9,2003,paper,Grids for Enterprise Applications,Jerry Rolia; Jim Pruyne; Xiaoyun Zhu; Martin F. Arlitt,Papers,,jsspp2003.txt
+9,2003,paper,Performance Estimation for Scheduling on Shared Networks,Jaspal Subhlok; Shreenivasa Venkataramaiah,Papers,,jsspp2003.txt
+9,2003,paper,Scaling of Workload Traces,Carsten Ernemann; Baiyi Song; Ramin Yahyapour,Papers,,jsspp2003.txt
+9,2003,paper,Gang Scheduling Extensions for I/O Intensive Workloads,Yanyong Zhang; Antony Yang; Anand Sivasubramaniam; José E. Moreira,Papers,,jsspp2003.txt
+9,2003,paper,Parallel Job Scheduling under Dynamic Workloads,Eitan Frachtenberg; Dror G. Feitelson; Juan Fernández; Fabrizio Petrini,Papers,,jsspp2003.txt
+9,2003,paper,Backfilling with Lookahead to Optimize the Performance of Parallel Job Scheduling,Edi Shmueli; Dror G. Feitelson,Papers,,jsspp2003.txt
+9,2003,paper,QoPS: A QoS Based Scheme for Parallel Job Scheduling,Mohammad Islam; Pavan Balaji; P. Sadayappan; Dhabaleswar K. Panda,Papers,,jsspp2003.txt
+10,2004,session,Organizers,,,,jsspp2004.txt
+10,2004,talk,Organizing committee,Dror G. Feitelson (organizer); Larry Rudolph (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2004.txt
+10,2004,session,Papers,,,,jsspp2004.txt
+10,2004,paper,Parallel Job Scheduling — A Status Report,Dror G. Feitelson; Larry Rudolph; Uwe Schwiegelshohn,Papers,,jsspp2004.txt
+10,2004,paper,Scheduling on the Top 50 Machines,Carsten Ernemann; Martin Krogmann; Joachim Lepping; Ramin Yahyapour,Papers,,jsspp2004.txt
+10,2004,paper,Parallel Computer Workload Modeling with Markov Chains,Baiyi Song; Carsten Ernemann; Ramin Yahyapour,Papers,,jsspp2004.txt
+10,2004,paper,Enhancements to the Decision Process of the Self-Tuning dynP Scheduler,Achim Streit,Papers,,jsspp2004.txt
+10,2004,paper,Reconfigurable Gang Scheduling Algorithm,Luís Fabrício Wanderley Góes; Carlos Augusto Paiva da Silva Martins,Papers,,jsspp2004.txt
+10,2004,paper,Time-Critical Scheduling on a Well Utilised HPC System at ECMWF Using Loadleveler with Resource Reservation,Graham Holt,Papers,,jsspp2004.txt
+10,2004,paper,Inferring the Topology and Traffic Load of Parallel Programs Running in a Virtual Machine Environment,Ashish Gupta; Peter A. Dinda,Papers,,jsspp2004.txt
+10,2004,paper,Multi-toroidal Interconnects: Using Additional Communication Links to Improve Utilization of Parallel Computers,Yariv Aridor; Tamar Domany; Oleg Goldshmidt; Edi Shmueli; José E. Moreira; Larry Stockmeier,Papers,,jsspp2004.txt
+10,2004,paper,Costs and Benefits of Load Sharing in the Computational Grid,Darin England; Jon B. Weissman,Papers,,jsspp2004.txt
+10,2004,paper,Workload Characteristics of a Multi-cluster Supercomputer,Hui Li; David L. Groep; Lex Wolters,Papers,,jsspp2004.txt
+10,2004,paper,A Dynamic Co-allocation Service in Multicluster Systems,Jove M. P. Sinaga; Hashim H. Mohamed; Dick H. J. Epema,Papers,,jsspp2004.txt
+10,2004,paper,Exploiting Replication and Data Reuse to Efficiently Schedule Data-Intensive Applications on Grids,Elizeu Santos-Neto; Walfredo Cirne; Francisco Vilar Brasileiro; Aliandro Lima,Papers,,jsspp2004.txt
+10,2004,paper,Performance Implications of Failures in Large-Scale Cluster Scheduling,Yanyong Zhang; Mark S. Squillante; Anand Sivasubramaniam; Ramendra K. Sahoo,Papers,,jsspp2004.txt
+10,2004,paper,Are User Runtime Estimates Inherently Inaccurate?,Cynthia Bailey Lee; Yael Schwartzman; Jennifer Hardy; Allan Snavely,Papers,,jsspp2004.txt
+10,2004,paper,Improving Speedup and Response Times by Replicating Parallel Programs on a SNOW,Gaurav D. Ghare; Scott T. Leutenegger,Papers,,jsspp2004.txt
+10,2004,paper,LOMARC — Lookahead Matchmaking for Multi-resource Coscheduling,Angela C. Sodan; Lei Lan,Papers,,jsspp2004.txt
+11,2005,session,Organizers,,,,jsspp2005.txt
+11,2005,talk,Organizing committee,Dror G. Feitelson (organizer); Eitan Frachtenberg (organizer); Larry Rudolph (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2005.txt
+11,2005,session,Papers,,,,jsspp2005.txt
+11,2005,paper,Modeling User Runtime Estimates,Dan Tsafrir; Yoav Etsion; Dror G. Feitelson,Papers,,jsspp2005.txt
+11,2005,paper,Workload Analysis of a Cluster in a Grid Environment,Emmanuel Medernach,Papers,,jsspp2005.txt
+11,2005,paper,ScoPred–Scalable User-Directed Performance Prediction Using Complexity Modeling and Historical Data,Benjamin J. Lafreniere; Angela C. Sodan,Papers,,jsspp2005.txt
+11,2005,paper,Open Job Management Architecture for the Blue Gene/L Supercomputer,Yariv Aridor; Tamar Domany; Oleg Goldshmidt; Yevgeny Kliteynik; José E. Moreira; Edi Shmueli,Papers,,jsspp2005.txt
+11,2005,paper,AnthillSched: A Scheduling Strategy for Irregular and Iterative I/O-Intensive Parallel Jobs,Luís Fabrício Wanderley Góes; Pedro Henrique Calais Guerra; Bruno Coutinho; Leonardo Rocha; Wagner Meira Jr.; Renato Ferreira; Dorgival Olavo Guedes Neto; Walfredo Cirne,Papers,,jsspp2005.txt
+11,2005,paper,An Extended Evaluation of Two-Phase Scheduling Methods for Animation Rendering,Yunhong Zhou; Terence Kelly; Janet L. Wiener; Eric Anderson,Papers,,jsspp2005.txt
+11,2005,paper,Co-scheduling with User-Settable Reservations,Kenneth Yoshimoto; Patricia A. Kovatch; Phil Andrews,Papers,,jsspp2005.txt
+11,2005,paper,Scheduling Moldable BSP Tasks,Pierre-François Dutot; Marco Aurélio Stelmar Netto; Alfredo Goldman; Fabio Kon,Papers,,jsspp2005.txt
+11,2005,paper,Evolving Toward the Perfect Schedule: Co-scheduling Job Assignments and Data Replication in Wide-Area Systems Using a Genetic Algorithm,Thomas Phan; Kavitha Ranganathan; Radu Sion,Papers,,jsspp2005.txt
+11,2005,paper,Wave Scheduler: Scheduling for Faster Turnaround Time in Peer-Based Desktop Grid Systems,Dayi Zhou; Virginia Mary Lo,Papers,,jsspp2005.txt
+11,2005,paper,Enhancing Security of Real-Time Applications on Grids Through Dynamic Scheduling,Tao Xie; Xiao Qin,Papers,,jsspp2005.txt
+11,2005,paper,Unfairness Metrics for Space-Sharing Parallel Job Schedulers,Gerald Sabin; P. Sadayappan,Papers,,jsspp2005.txt
+11,2005,paper,Pitfalls in Parallel Job Scheduling Evaluation,Eitan Frachtenberg; Dror G. Feitelson,Papers,,jsspp2005.txt
+12,2006,session,Organizers,,,,jsspp2006.txt
+12,2006,talk,Organizing committee,Eitan Frachtenberg (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2006.txt
+12,2006,session,Papers,,,,jsspp2006.txt
+12,2006,paper,Provably Efficient Two-Level Adaptive Scheduling,Yuxiong He; Wen-Jing Hsu; Charles E. Leiserson,Papers,,jsspp2006.txt
+12,2006,paper,Scheduling Dynamically Spawned Processes in MPI-2,Márcia C. Cera; Guilherme P. Pezzi; Maurício L. Pilla; Nicolas Maillard; Philippe Olivier Alexandre Navaux,Papers,,jsspp2006.txt
+12,2006,paper,Advance Reservation Policies for Workflows,Henan Zhao; Rizos Sakellariou,Papers,,jsspp2006.txt
+12,2006,paper,On Advantages of Scheduling Using Genetic Fuzzy Systems,Carsten Ernemann; Joachim Lepping; Uwe Schwiegelshohn,Papers,,jsspp2006.txt
+12,2006,paper,Moldable Parallel Job Scheduling Using Job Efficiency: An Iterative Approach,Gerald Sabin; Matthew Lang; P. Sadayappan,Papers,,jsspp2006.txt
+12,2006,paper,Adaptive Job Scheduling Via Predictive Job Resource Allocation,Lawrence Barsanti; Angela C. Sodan,Papers,,jsspp2006.txt
+12,2006,paper,A Data Locality Aware Online Scheduling Approach for I/O-Intensive Jobs with File Sharing,Gaurav Khanna; Ümit V. Çatalyürek; Tahsin M. Kurç; P. Sadayappan; Joel H. Saltz,Papers,,jsspp2006.txt
+12,2006,paper,Volunteer Computing on Clusters,Deepti Vyas; Jaspal Subhlok,Papers,,jsspp2006.txt
+12,2006,paper,Load Balancing: Toward the Infinite Network and Beyond,Javier Bustos-Jiménez; Denis Caromel; José M. Piquer,Papers,,jsspp2006.txt
+12,2006,paper,Symbiotic Space-Sharing on SDSC’s DataStar System,Jonathan Weinberg; Allan Snavely,Papers,,jsspp2006.txt
+12,2006,paper,Modeling Job Arrivals in a Data-Intensive Grid,Hui Li; Michael Muskulus; Lex Wolters,Papers,,jsspp2006.txt
+12,2006,paper,On Grid Performance Evaluation Using Synthetic Workloads,Alexandru Iosup; Dick H. J. Epema; Carsten Ernemann; Alexander Papaspyrou; Lars Schley; Baiyi Song; Ramin Yahyapour,Papers,,jsspp2006.txt
+13,2007,session,Organizers,,,,jsspp2007.txt
+13,2007,talk,Organizing committee,Eitan Frachtenberg (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2007.txt
+13,2007,session,Papers,,,,jsspp2007.txt
+13,2007,paper,New Challenges of Parallel Job Scheduling,Eitan Frachtenberg; Uwe Schwiegelshohn,Papers,,jsspp2007.txt
+13,2007,paper,Group-Wise Performance Evaluation of Processor Co-allocation in Multi-cluster Systems,John Ngubiri; Mario van Vliet,Papers,,jsspp2007.txt
+13,2007,paper,Enhancing an Open Source Resource Manager with Multi-core/Multi-threaded Support,Susanne M. Balle; Daniel J. Palermo,Papers,,jsspp2007.txt
+13,2007,paper,A Job Self-scheduling Policy for HPC Infrastructures,Francesc Guim; Julita Corbalán,Papers,,jsspp2007.txt
+13,2007,paper,QBETS: Queue Bounds Estimation from Time Series,Daniel Nurmi; John Brevik; Richard Wolski,Papers,,jsspp2007.txt
+13,2007,paper,Probabilistic Backfilling,Avi Nissimov; Dror G. Feitelson,Papers,,jsspp2007.txt
+13,2007,paper,Impact of Reservations on Production Job Scheduling,Martin Margo; Kenneth Yoshimoto; Patricia A. Kovatch; Phil Andrews,Papers,,jsspp2007.txt
+13,2007,paper,Prospects of Collaboration between Compute Providers by Means of Job Interchange,Christian Grimme; Joachim Lepping; Alexander Papaspyrou,Papers,,jsspp2007.txt
+13,2007,paper,GridARS: An Advance Reservation-Based Grid Co-allocation Framework for Distributed Computing and Network Resources,Atsuko Takefusa; Hidemoto Nakada; Tomohiro Kudoh; Yoshio Tanaka; Satoshi Sekiguchi,Papers,,jsspp2007.txt
+13,2007,paper,A Self-optimized Job Scheduler for Heterogeneous Server Clusters,Elad Yom-Tov; Yariv Aridor,Papers,,jsspp2007.txt
+14,2009,session,Organizers,,,,jsspp2009.txt
+14,2009,talk,Organizing committee,Eitan Frachtenberg (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2009.txt
+14,2009,session,Papers,,,,jsspp2009.txt
+14,2009,paper,Dynamic Resource-Critical Workflow Scheduling in Heterogeneous Environments,Yili Gong; Marlon E. Pierce; Geoffrey C. Fox,Papers,,jsspp2009.txt
+14,2009,paper,Decentralized Grid Scheduling with Evolutionary Fuzzy Systems,Alexander Fölling; Christian Grimme; Joachim Lepping; Alexander Papaspyrou,Papers,,jsspp2009.txt
+14,2009,paper,Analyzing the EGEE Production Grid Workload: Application to Jobs Submission Optimization,Diane Lingrand; Johan Montagnat; Janusz Martyniak; Dave Colling,Papers,,jsspp2009.txt
+14,2009,paper,The Resource Usage Aware Backfilling,Francesc Guim; Ivan Rodero; Julita Corbalán,Papers,,jsspp2009.txt
+14,2009,paper,The Gain of Overbooking,Georg Birkenheuer; André Brinkmann; Holger Karl,Papers,,jsspp2009.txt
+14,2009,paper,Modeling Parallel System Workloads with Temporal Locality,Tran Ngoc Minh; Lex Wolters,Papers,,jsspp2009.txt
+14,2009,paper,Scheduling Restartable Jobs with Short Test Runs,Ojaswirajanya Thebe; David P. Bunde; Vitus J. Leung,Papers,,jsspp2009.txt
+14,2009,paper,Effects of Topology-Aware Allocation Policies on Scheduling Performance,Jose Antonio Pascual; Javier Navaridas; José Miguel-Alonso,Papers,,jsspp2009.txt
+14,2009,paper,Contention-Aware Scheduling with Task Duplication,Oliver Sinnen; Andrea To; Manpreet Kaur,Papers,,jsspp2009.txt
+14,2009,paper,Job Admission and Resource Allocation in Distributed Streaming Systems,Joel L. Wolf; Nikhil Bansal; Kirsten Hildrum; Sujay S. Parekh; Deepak Rajan; Rohit Wagle; Kun-Lung Wu,Papers,,jsspp2009.txt
+14,2009,paper,Scalability Analysis of Job Scheduling Using Virtual Nodes,Norman Bobroff; Richard Coppinger; Liana Fong; Seetharami R. Seelam; Jing Xu,Papers,,jsspp2009.txt
+14,2009,paper,Competitive Two-Level Adaptive Scheduling Using Resource Augmentation,Hongyang Sun; Yangjie Cao; Wen-Jing Hsu,Papers,,jsspp2009.txt
+14,2009,paper,Job Scheduling with Lookahead Group Matchmaking for Time/Space Sharing on Multi-core Parallel Machines,Xijie Zeng; Angela C. Sodan,Papers,,jsspp2009.txt
+14,2009,paper,Adaptive Scheduling for QoS Virtual Machines under Different Resource Allocation – Performance Effects and Predictability,Angela C. Sodan,Papers,,jsspp2009.txt
+14,2009,paper,Limits of Work-Stealing Scheduling,Zeljko Vrba; Håvard Espeland; Pål Halvorsen; Carsten Griwodz,Papers,,jsspp2009.txt
+15,2010,session,Organizers,,,,jsspp2010.txt
+15,2010,talk,Organizing committee,Eitan Frachtenberg (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2010.txt
+15,2010,session,Papers,,,,jsspp2010.txt
+15,2010,paper,Resource Provisioning in SLA-Based Cluster Computing,Kaiqi Xiong; Sang C. Suh,Papers,,jsspp2010.txt
+15,2010,paper,An Advance Reservation-Based Co-allocation Algorithm for Distributed Computers and Network Bandwidth on QoS-Guaranteed Grids,Atsuko Takefusa; Hidemoto Nakada; Tomohiro Kudoh; Yoshio Tanaka,Papers,,jsspp2010.txt
+15,2010,paper,A Greedy Double Auction Mechanism for Grid Resource Allocation,Ding Ding; Siwei Luo; Zhan Gao,Papers,,jsspp2010.txt
+15,2010,paper,Risk Aware Overbooking for Commercial Grids,Georg Birkenheuer; André Brinkmann; Holger Karl,Papers,,jsspp2010.txt
+15,2010,paper,The Gain of Resource Delegation in Distributed Computing Environments,Alexander Fölling; Christian Grimme; Joachim Lepping; Alexander Papaspyrou,Papers,,jsspp2010.txt
+15,2010,paper,A Moldable Online Scheduling Algorithm and Its Application to Parallel Short Sequence Mapping,Erik Saule; Doruk Bozdag; Ümit V. Çatalyürek,Papers,,jsspp2010.txt
+15,2010,paper,Dynamic Proportional Share Scheduling in Hadoop,Thomas Sandholm; Kevin Lai,Papers,,jsspp2010.txt
+15,2010,paper,The Importance of Complete Data Sets for Job Scheduling Simulations,Dalibor Klusácek; Hana Rudová,Papers,,jsspp2010.txt
+15,2010,paper,Hierarchical Scheduling of DAG Structured Computations on Manycore Processors with Dynamic Thread Grouping,Yinglong Xia; Viktor K. Prasanna; James Li,Papers,,jsspp2010.txt
+15,2010,paper,Multiplexing Low and High QoS Workloads in Virtual Environments,Sam Verboven; Kurt Vanmechelen; Jan Broeckhove,Papers,,jsspp2010.txt
+15,2010,paper,Proposal and Evaluation of APIs for Utilizing Inter-Core Time Aggregation Scheduler,Satoshi Yamada; Shigeru Kusakabe,Papers,,jsspp2010.txt
+15,2010,paper,Using Inaccurate Estimates Accurately,Dan Tsafrir,Papers,,jsspp2010.txt
+16,2012,session,Organizers,,,,jsspp2012.txt
+16,2012,talk,Organizing committee,Walfredo Cirne (organizer); Narayan Desai (organizer); Eitan Frachtenberg (organizer); Uwe Schwiegelshohn (organizer),Organizers,,jsspp2012.txt
+16,2012,session,Papers,,,,jsspp2012.txt
+16,2012,paper,Web-Scale Job Scheduling,Walfredo Cirne; Eitan Frachtenberg,Papers,,jsspp2012.txt
+16,2012,paper,DEMB: Cache-Aware Scheduling for Distributed Query Processing,Junyong Lee; Youngmoon Eom; Alan Sussman; Beomseok Nam,Papers,,jsspp2012.txt
+16,2012,paper,Employing Checkpoint to Improve Job Scheduling in Large-Scale Systems,Shuangcheng Niu; Jidong Zhai; Xiaosong Ma; Mingliang Liu; Yan Zhai; Wenguang Chen; Weimin Zheng,Papers,,jsspp2012.txt
+16,2012,paper,Multi-objective Processor-Set Selection for Computational Cluster-Systems,N. Peter Drakenberg,Papers,,jsspp2012.txt
+16,2012,paper,On Workflow Scheduling for End-to-End Performance Optimization in Distributed Network Environments,Qishi Wu; Daqing Yun; Xiangyu Lin; Yi Gu; Wuyin Lin; Yangang Liu,Papers,,jsspp2012.txt
+16,2012,paper,Dynamic Kernel/Device Mapping Strategies for GPU-Assisted HPC Systems,Jiadong Wu; Weiming Shi; Bo Hong,Papers,,jsspp2012.txt
+16,2012,paper,Optimal Co-Scheduling to Minimize Makespan on Chip Multiprocessors,Kai Tian; Yunlian Jiang; Xipeng Shen; Weizhen Mao,Papers,,jsspp2012.txt
+16,2012,paper,Evaluating Scalability and Efficiency of the Resource and Job Management System on Large HPC Clusters,Yiannis Georgiou; Matthieu Hautreux,Papers,,jsspp2012.txt
+16,2012,paper,Partitioned Parallel Job Scheduling for Extreme Scale Computing,David Brelsford; George Chochia; Nathan Falk; Kailash Marthi; Ravindra Sure; Norman Bobroff; Liana Fong; Seetharami Seelam,Papers,,jsspp2012.txt
+16,2012,paper,High-Resolution Analysis of Parallel Job Workloads,David Krakov; Dror G. Feitelson,Papers,,jsspp2012.txt
+16,2012,paper,Identifying Quick Starters: Towards an Integrated Framework for Efficient Predictions of Queue Waiting Times of Batch Parallel Jobs,Rajath Kumar; Sathish Vadhiyar,Papers,,jsspp2012.txt
+16,2012,paper,On Identifying User Session Boundaries in Parallel Workload Logs,Netanel Zakay; Dror G. Feitelson,Papers,,jsspp2012.txt
+16,2012,paper,Performance and Fairness for Users in Parallel Job Scheduling,Dalibor Klusácek; Hana Rudová,Papers,,jsspp2012.txt
+16,2012,paper,Comprehensive Workload Analysis and Modeling of a Petascale Supercomputer,Haihang You; Hao Zhang,Papers,,jsspp2012.txt
+17,2013,session,Organizers,,,,jsspp2013.txt
+17,2013,talk,Organizing committee,Narayan Desai (organizer); Walfredo Cirne (organizer),Organizers,,jsspp2013.txt
+17,2013,session,Papers,,,,jsspp2013.txt
+17,2013,paper,Analysis of the Jobs Resource Utilization on a Production System,Joseph Emeras; Cristian Ruiz; Jean-Marc Vincent; Olivier Richard,Papers,,jsspp2013.txt
+17,2013,paper,Decentralized Preemptive Scheduling Across Heterogeneous Multi-core Grid Resources,Arun Balasubramanian; Alan Sussman; Norman M. Sadeh,Papers,,jsspp2013.txt
+17,2013,paper,Comparing Performance Heatmaps,David Krakov; Dror G. Feitelson,Papers,,jsspp2013.txt
+17,2013,paper,Distributed Workflow Scheduling Under Throughput and Budget Constraints in Grid Environments,Fei Cao; Mengxia Michelle Zhu; Dabin Ding,Papers,,jsspp2013.txt
+17,2013,paper,Multi Resource Fairness: Problems and Challenges,Dalibor Klusácek; Hana Rudová; Michal Jaros,Papers,,jsspp2013.txt
+17,2013,paper,Reducing Energy Costs for IBM Blue Gene/P via Power-Aware Job Scheduling,Zhou Zhou; Zhiling Lan; Wei Tang; Narayan Desai,Papers,,jsspp2013.txt
+17,2013,paper,Heuristics for Resource Matching in Intel’s Compute Farm,Ohad Shai; Edi Shmueli; Dror G. Feitelson,Papers,,jsspp2013.txt
+17,2013,paper,On Task Assignment in Data Intensive Scalable Computing,Giovanni Agosta; Gerardo Pelosi; Ettore Speziale,Papers,,jsspp2013.txt
+17,2013,paper,A Periodic Portfolio Scheduler for Scientific Computing in the Data Center,Kefeng Deng; Ruben Verboon; Kaijun Ren; Alexandru Iosup,Papers,,jsspp2013.txt
+17,2013,paper,Variations of Conservative Backfilling to Improve Fairness,Avinab Rajbhandary; David P. Bunde; Vitus J. Leung,Papers,,jsspp2013.txt
+18,2014,session,Organizers,,,,jsspp2014.txt
+18,2014,talk,Organizing committee,Walfredo Cirne (organizer); Narayan Desai (organizer),Organizers,,jsspp2014.txt
+18,2014,session,Papers,,,,jsspp2014.txt
+18,2014,paper,Bubble Task: A Dynamic Execution Throttling Method for Multi-core Resource Management,Dongyou Seo; Myungsun Kim; Hyeonsang Eom; Heon Y. Yeom,Papers,,jsspp2014.txt
+18,2014,paper,Real-World Clustering for Task Graphs on Shared Memory Systems,Alexander Herz; Chris Pinkau,Papers,,jsspp2014.txt
+18,2014,paper,Experimental Analysis of the Tardiness of Parallel Tasks in Soft Real-Time Systems,Manar Qamhieh; Serge Midonnet,Papers,,jsspp2014.txt
+18,2014,paper,Multi-resource Aware Fairsharing for Heterogeneous Systems,Dalibor Klusácek; Hana Rudová,Papers,,jsspp2014.txt
+18,2014,paper,Priority Operators for Fairshare Scheduling,Gonzalo P. Rodrigo; Per-Olov Östberg; Erik Elmroth,Papers,,jsspp2014.txt
+18,2014,paper,User-Aware Metrics for Measuring Quality of Parallel Job Schedules,Simon Tóth; Dalibor Klusácek,Papers,,jsspp2014.txt
+18,2014,paper,Prediction of Queue Waiting Times for Metascheduling on Parallel Batch Systems,Rajath Kumar; Sathish Vadhiyar,Papers,,jsspp2014.txt
+18,2014,paper,Dynamically Scheduling a Component-Based Framework in Clusters,Aleksandra Kuzmanovska; Rudolf H. Mak; Dick H. J. Epema,Papers,,jsspp2014.txt
+18,2014,paper,How to Design a Job Scheduling Algorithm,Uwe Schwiegelshohn,Papers,,jsspp2014.txt
+19,2015,session,Organizers,,,,jsspp2015.txt
+19,2015,talk,Organizing committee,Narayan Desai (organizer); Walfredo Cirne (organizer),Organizers,,jsspp2015.txt
+19,2015,session,Papers,,,,jsspp2015.txt
+19,2015,paper,Controlled Duplication Scheduling of Real-Time Precedence Tasks on Heterogeneous Multiprocessors,Jagpreet Singh; Nitin Auluck,Papers,,jsspp2015.txt
+19,2015,paper,On the Design and Implementation of an Efficient Lock-Free Scheduler,Florian Negele; Felix Friedrich; Suwon Oh; Bernhard Egger,Papers,,jsspp2015.txt
+19,2015,paper,Scheduling for Better Energy Efficiency on Many-Core Chips,Chanseok Kang; Seungyul Lee; Yong-Jun Lee; Jaejin Lee; Bernhard Egger,Papers,,jsspp2015.txt
+19,2015,paper,Data Driven Scheduling Approach for the Multi-node Multi-GPU Cholesky Decomposition,Yuki Tsujita; Toshio Endo,Papers,,jsspp2015.txt
+19,2015,paper,Real-Life Experience with Major Reconfiguration of Job Scheduling System,Dalibor Klusácek; Simon Tóth; Gabriela Podolníková,Papers,,jsspp2015.txt
+19,2015,paper,Evalix: Classification and Prediction of Job Resource Consumption on HPC Platforms,Joseph Emeras; Sébastien Varrette; Mateusz Guzek; Pascal Bouvry,Papers,,jsspp2015.txt
+19,2015,paper,Influence of Dynamic Think Times on Parallel Job Scheduler Performances in Generative Simulations,Stephan Schlagkamp,Papers,,jsspp2015.txt
+20,2016,session,Organizers,,,,jsspp2016.txt
+20,2016,talk,Organizing committee,Narayan Desai (organizer); Walfredo Cirne (organizer),Organizers,,jsspp2016.txt
+20,2016,session,Papers,,,,jsspp2016.txt
+20,2016,paper,Automatic Co-scheduling Based on Main Memory Bandwidth Usage,Jens Breitbart; Josef Weidendorfer; Carsten Trinitis,Papers,,jsspp2016.txt
+20,2016,paper,Adaptive Space-Shared Scheduling for Shared-Memory Parallel Programs,Younghyun Cho; Surim Oh; Bernhard Egger,Papers,,jsspp2016.txt
+20,2016,paper,Batsim: A Realistic Language-Independent Resources and Jobs Management Systems Simulator,Pierre-François Dutot; Michael Mercier; Millian Poquet; Olivier Richard,Papers,,jsspp2016.txt
+20,2016,paper,Planning and Metaheuristic Optimization in Production Job Scheduler,Dalibor Klusácek; Václav Chlumský,Papers,,jsspp2016.txt
+20,2016,paper,Topology-Aware Scheduling on Blue Waters with Proactive Queue Scanning and Migration-Based Job Placement,Kangkang Li; Maciej Malawski; Jarek Nabrzyski,Papers,,jsspp2016.txt
+20,2016,paper,Analyzing the Performance of Allocation Strategies Based on Space-Filling Curves,Jose Antonio Pascual; José Antonio Lozano; José Miguel-Alonso,Papers,,jsspp2016.txt
+20,2016,paper,Choosing Optimal Maintenance Time for Stateless Data-Processing Clusters,Zhenyun Zhuang; Min Shen; Haricharan Ramachandra; Suja Viswesan,Papers,,jsspp2016.txt
+20,2016,paper,Open Issues in Cloud Resource Management,Narayan Desai; Walfredo Cirne,Papers,,jsspp2016.txt
+21,2017,session,Organizers,,,,jsspp2017.txt
+21,2017,talk,Organizing committee,Dalibor Klusácek (organizer); Walfredo Cirne (organizer); Narayan Desai (organizer),Organizers,,jsspp2017.txt
+21,2017,session,Papers,,,,jsspp2017.txt
+21,2017,paper,Experience and Practice of Batch Scheduling on Leadership Supercomputers at Argonne,William E. Allcock; Paul Rich; Yuping Fan; Zhiling Lan,Papers,,jsspp2017.txt
+21,2017,paper,Analysis of Mixed Workloads from Shared Cloud Infrastructure,Dalibor Klusácek; Boris Parák,Papers,,jsspp2017.txt
+21,2017,paper,Tuning EASY-Backfilling Queues,Jérôme Lelong; Valentin Reis; Denis Trystram,Papers,,jsspp2017.txt
+21,2017,paper,Don’t Hurry Be Happy: A Deadline-Based Backfilling Approach,Tchimou N'Takpé; Frédéric Suter,Papers,,jsspp2017.txt
+21,2017,paper,Supporting Real-Time Jobs on the IBM Blue Gene/Q: Simulation-Based Study,Daihou Wang; Eun-Sung Jung; Rajkumar Kettimuthu; Ian T. Foster; David J. Foran; Manish Parashar,Papers,,jsspp2017.txt
+21,2017,paper,Towards Efficient Resource Allocation for Distributed Workflows Under Demand Uncertainties,Ryan D. Friese; Mahantesh Halappanavar; Arun V. Sathanur; Malachi Schram; Darren J. Kerbyson; Luis de la Torre,Papers,,jsspp2017.txt
+21,2017,paper,Programmable In Situ System for Iterative Workflows,Erich Lohrmann; Zarija Lukic; Dmitriy Morozov; Juliane Müller,Papers,,jsspp2017.txt
+21,2017,paper,A Data Structure for Planning Based Workload Management of Heterogeneous HPC Systems,Axel Keller,Papers,,jsspp2017.txt
+21,2017,paper,ScSF: A Scheduling Simulation Framework,Gonzalo P. Rodrigo; Erik Elmroth; Per-Olov Östberg; Lavanya Ramakrishnan,Papers,,jsspp2017.txt
+21,2017,paper,DJSB: Dynamic Job Scheduling Benchmark,Víctor López; Ana Jokanovic; Marco D'Amico; Marta Garcia; Raül Sirvent; Julita Corbalán,Papers,,jsspp2017.txt
+22,2018,session,Organizers,,,,jsspp2018.txt
+22,2018,talk,Organizing committee,Dalibor Klusácek (organizer); Walfredo Cirne (organizer); Narayan Desai (organizer),Organizers,,jsspp2018.txt
+22,2018,session,Papers,,,,jsspp2018.txt
+22,2018,paper,Analysis of Job Metadata for Enhanced Wall Time Prediction,Mehmet Soysal; Marco Berghoff; Achim Streit,Papers,,jsspp2018.txt
+22,2018,paper,Evaluating the Impact of Soft Walltimes on Job Scheduling Performance,Dalibor Klusácek; Václav Chlumský,Papers,,jsspp2018.txt
+22,2018,paper,Reducing the Human-in-the-Loop Component of the Scheduling of Large HTC Workloads,Frédéric Azevedo; Luc Gombert; Frédéric Suter,Papers,,jsspp2018.txt
+22,2018,paper,Using Pilot Systems to Execute Many Task Workloads on Supercomputers,André Merzky; Matteo Turilli; Manuel Maldonado; Mark Santcroos; Shantenu Jha,Papers,,jsspp2018.txt
+22,2018,paper,Adaptive Simultaneous Multi-tenancy for GPUs,Ramin Bashizade; Yuxuan Li; Alvin R. Lebeck,Papers,,jsspp2018.txt
+22,2018,paper,Stochastic Programming Approach for Resource Selection Under Demand Uncertainty,Tanveer Hossain Bhuiyan; Mahantesh Halappanavar; Ryan D. Friese; Hugh R. Medal; Luis de la Torre; Arun V. Sathanur; Nathan R. Tallent,Papers,,jsspp2018.txt
+22,2018,paper,Approaching Actor-Level Resource Control for Akka,Ahmed Abdelmoamen; Dezhong Wang; Nadeem Jamali,Papers,,jsspp2018.txt
+23,2020,session,Organizers,,,,jsspp2020.txt
+23,2020,talk,Organizing committee,Dalibor Klusácek (organizer); Walfredo Cirne (organizer); Narayan Desai (organizer),Organizers,,jsspp2020.txt
+23,2020,session,Papers,,,,jsspp2020.txt
+23,2020,paper,Towards Interference-Aware Dynamic Scheduling in Virtualized Environments,Vinícius Meyer; Uillian L. Ludwig; Miguel G. Xavier; Dionatra F. Kirchoff; César A. F. De Rose,Papers,,jsspp2020.txt
+23,2020,paper,Towards Hybrid Isolation for Shared Multicore Systems,Yoonsung Nam; Byeonghun Yoo; Yongjun Choi; Yongseok Son; Hyeonsang Eom,Papers,,jsspp2020.txt
+23,2020,paper,Improving Resource Isolation of Critical Tasks in a Workload,Meghana Thiyyakat; Subramaniam Kalambur; Dinkar Sitaram,Papers,,jsspp2020.txt
+23,2020,paper,Optimizing Biomedical Ultrasound Workflow Scheduling Using Cluster Simulations,Marta Jaros; Dalibor Klusácek; Jirí Jaros,Papers,,jsspp2020.txt
+23,2020,paper,Evaluating Controlled Memory Request Injection to Counter PREM Memory Underutilization,Roberto Cavicchioli; Nicola Capodieci; Marco Solieri; Marko Bertogna; Paolo Valente; Andrea Marongiu,Papers,,jsspp2020.txt
+23,2020,paper,Accelerating 3-Way Epistasis Detection with CPU+GPU Processing,Ricardo Nobre; Sergio Santander-Jiménez; Leonel Sousa; Aleksandar Ilic,Papers,,jsspp2020.txt
+23,2020,paper,Walltime Prediction and Its Impact on Job Scheduling Performance and Predictability,Dalibor Klusácek; Mehmet Soysal,Papers,,jsspp2020.txt
+23,2020,paper,PDAWL: Profile-Based Iterative Dynamic Adaptive WorkLoad Balance on Heterogeneous Architectures,Tongsheng Geng; Marcos Amaris; Stéphane Zuckerman; Alfredo Goldman; Guang R. Gao; Jean-Luc Gaudiot,Papers,,jsspp2020.txt
+24,2021,session,Organizers,,,,jsspp2021.txt
+24,2021,talk,Organizing committee,Dalibor Klusácek (organizer); Walfredo Cirne (organizer); Gonzalo P. Rodrigo (organizer),Organizers,,jsspp2021.txt
+24,2021,session,Papers,,,,jsspp2021.txt
+24,2021,paper,Resampling with Feedback: A New Paradigm of Using Workload Data for Performance Evaluation,Dror G. Feitelson,Papers,,jsspp2021.txt
+24,2021,paper,Collection of Job Scheduling Prediction Methods,Mehmet Soysal; Achim Streit,Papers,,jsspp2021.txt
+24,2021,paper,Modular Workload Format: Extending SWF for Modular Systems,Julita Corbalán; Marco D'Amico,Papers,,jsspp2021.txt
+24,2021,paper,Measurement and Modeling of Performance of HPC Applications Towards Overcommitting Scheduling Systems,Shohei Minami; Toshio Endo; Akihiro Nomura,Papers,,jsspp2021.txt
+24,2021,paper,Scheduling Microservice Containers on Large Core Machines Through Placement and Coalescing,Vishal Rao; Vishnu Singh; K. S. Goutham; Bharani Ujjaini Kempaiah; Ruben John Mampilli; Subramaniam Kalambur; Dinkar Sitaram,Papers,,jsspp2021.txt
+24,2021,paper,Learning-Based Approaches to Estimate Job Wait Time in HTC Datacenters,Luc Gombert; Frédéric Suter,Papers,,jsspp2021.txt
+24,2021,paper,A HPC Co-scheduler with Reinforcement Learning,Abel Souza; Kristiaan Pelckmans; Johan Tordsson,Papers,,jsspp2021.txt
+24,2021,paper,Performance-Cost Optimization of Moldable Scientific Workflows,Marta Jaros; Jirí Jaros,Papers,,jsspp2021.txt
+24,2021,paper,Temperature-Aware Energy-Optimal Scheduling of Moldable Streaming Tasks onto 2D-Mesh-Based Many-Core CPUs with DVFS,Christoph W. Kessler; Jörg Keller; Sebastian Litzinger,Papers,,jsspp2021.txt
+24,2021,paper,Scheduling Challenges for Variable Capacity Resources,Chaojie Zhang; Andrew A. Chien,Papers,,jsspp2021.txt
+24,2021,paper,GLUME: A Strategy for Reducing Workflow Execution Times on Batch-Scheduled Platforms,Evan Hataishi; Pierre-François Dutot; Rafael Ferreira da Silva; Henri Casanova,Papers,,jsspp2021.txt
+25,2022,session,Organizers,,,,jsspp2022.txt
+25,2022,talk,Organizing committee,Dalibor Klusácek (organizer); Julita Corbalán (organizer); Gonzalo P. Rodrigo (organizer),Organizers,,jsspp2022.txt
+25,2022,session,Papers,,,,jsspp2022.txt
+25,2022,paper,On the Feasibility of Simulation-Driven Portfolio Scheduling for Cyberinfrastructure Runtime Systems,Henri Casanova; Yick Ching Wong; Loïc Pottier; Rafael Ferreira da Silva,Papers,,jsspp2022.txt
+25,2022,paper,AI-Job Scheduling on Systems with Renewable Power Sources,Ganesh Kamath Nileshwar; Uwe Schwiegelshohn,Papers,,jsspp2022.txt
+25,2022,paper,Toward Building a Digital Twin of Job Scheduling and Power Management on an HPC System,Tatsuyoshi Ohmura; Yoichi Shimomura; Ryusuke Egawa; Hiroyuki Takizawa,Papers,,jsspp2022.txt
+25,2022,paper,Encoding for Reinforcement Learning Driven Scheduling,Boyang Li; Yuping Fan; Michael E. Papka; Zhiling Lan,Papers,,jsspp2022.txt
+25,2022,paper,RADICAL-Pilot and PMIx/PRRTE: Executing Heterogeneous Workloads at Large Scale on Partitioned HPC Resources,Mikhail Titov; Matteo Turilli; André Merzky; Thomas J. Naughton; Wael R. Elwasif; Shantenu Jha,Papers,,jsspp2022.txt
+25,2022,paper,RARE: Renewable Energy Aware Resource Management in Datacenters,Vanamala Venkataswamy; Jake Grigsby; Andrew Grimshaw; Yanjun Qi,Papers,,jsspp2022.txt
+25,2022,paper,Dynamic Management of CPU Resources Towards Energy Efficient and Profitable Datacentre Operation,Christos Kalogirou; Christos D. Antonopoulos; Spyros Lalis; Nikolaos Bellas,Papers,,jsspp2022.txt
+25,2022,paper,Optimization of Execution Parameters of Moldable Ultrasound Workflows Under Incomplete Performance Data,Marta Jaros; Jirí Jaros,Papers,,jsspp2022.txt
+25,2022,paper,Scheduling of Elastic Message Passing Applications on HPC Systems,Debolina Halder Lina; Sheikh Ghafoor; Thomas M. Hines,Papers,,jsspp2022.txt
+25,2022,paper,Improving Accuracy of Walltime Estimates in PBS Professional Using Soft Walltimes,Václav Chlumský; Dalibor Klusácek,Papers,,jsspp2022.txt
+25,2022,paper,Re-making the Movie-Making Machine,James Vanns; David Galeano,Papers,,jsspp2022.txt
+25,2022,paper,Using Kubernetes in Academic Environment: Problems and Approaches,Viktória Spisaková; Dalibor Klusácek; Lukás Hejtmánek,Papers,,jsspp2022.txt
+26,2023,session,Organizers,,,,jsspp2023.txt
+26,2023,talk,Organizing committee,Dalibor Klusácek (organizer); Julita Corbalán (organizer); Gonzalo P. Rodrigo (organizer),Organizers,,jsspp2023.txt
+26,2023,session,Papers,,,,jsspp2023.txt
+26,2023,paper,Architecture of the Slurm Workload Manager,Morris A. Jette; Tim Wickberg,Papers,,jsspp2023.txt
+26,2023,paper,Asynchronous Execution of Heterogeneous Tasks in ML-Driven HPC Workflows,Vincent R. Pascuzzi; Ozgur Ozan Kilic; Matteo Turilli; Shantenu Jha,Papers,,jsspp2023.txt
+26,2023,paper,Memory-Aware Latency Prediction Model for Concurrent Kernels in Partitionable GPUs: Simulations and Experiments,Alessio Masola; Nicola Capodieci; Roberto Cavicchioli; Ignacio Sanudo Olmedo; Benjamin Rouxel,Papers,,jsspp2023.txt
+26,2023,paper,Stragglers in Distributed Matrix Multiplication,Roy Nissim; Oded Schwartz,Papers,,jsspp2023.txt
+26,2023,paper,Optimization Metrics for the Evaluation of Batch Schedulers in HPC,Robin Boëzennec; Fanny Dufossé; Guillaume Pallez,Papers,,jsspp2023.txt
+26,2023,paper,An Experimental Analysis of Regression-Obtained HPC Scheduling Heuristics,Lucas Rosa; Danilo Carastan-Santos; Alfredo Goldman,Papers,,jsspp2023.txt
+26,2023,paper,An Efficient Approach Based on Graph Neural Networks for Predicting Wait Time in Job Schedulers,Tomoe Kishimoto; Tomoaki Nakamura,Papers,,jsspp2023.txt
+26,2023,paper,Evaluating the Potential of Coscheduling on High-Performance Computing Systems,Jason Hall; Arjun Lathi; David K. Lowenthal; Tapasya Patki,Papers,,jsspp2023.txt
+26,2023,paper,Scaling Optimal Allocation of Cloud Resources Using Lagrange Relaxation,Luis de la Torre; Mahantesh Halappanavar,Papers,,jsspp2023.txt
+27,2024,session,Organizers,,,,jsspp2024.txt
+27,2024,talk,Organizing committee,Dalibor Klusácek (organizer); Julita Corbalán (organizer); Gonzalo P. Rodrigo (organizer),Organizers,,jsspp2024.txt
+27,2024,session,Papers,,,,jsspp2024.txt
+27,2024,paper,Real-Life HPC Workload Trace Featuring Refined Job Runtime Estimates,Dalibor Klusácek; Václav Chlumský,Papers,,jsspp2024.txt
+27,2024,paper,An Empirical Study of Machine Learning-Based Synthetic Job Trace Generation Methods,Monish Soundar Raj; Thomas MacDougall; Di Zhang; Dong Dai,Papers,,jsspp2024.txt
+27,2024,paper,Clustering Based Job Runtime Prediction for Backfilling Using Classification,Hang Cui; Keichi Takahashi; Yoichi Shimomura; Hiroyuki Takizawa,Papers,,jsspp2024.txt
+27,2024,paper,Launchpad: Learning to Schedule Using Offline and Online RL Methods,Vanamala Venkataswamy; Jake Grigsby; Andrew Grimshaw; Yanjun Qi,Papers,,jsspp2024.txt
+27,2024,paper,Radical-Cylon: A Heterogeneous Data Pipeline for Scientific Computing,Arup Kumar Sarker; Aymen Alsaadi; Niranda Perera; Mills Staylor; Gregor von Laszewski; Matteo Turilli; Ozgur Ozan Kilic; Mikhail Titov; André Merzky; Shantenu Jha; Geoffrey C. Fox,Papers,,jsspp2024.txt
+27,2024,paper,Evaluation of Heuristic Task-to-Thread Mapping Using Static and Dynamic Approaches,Mohammad Samadi; Tiago Carvalho; Luís Miguel Pinho; Sara Royuela,Papers,,jsspp2024.txt
+27,2024,paper,Challenges in Parallel Matrix Chain Multiplication,Roy Nissim; Oded Schwartz; Reut Shabo,Papers,,jsspp2024.txt
+27,2024,paper,A Node Selection Method for on-Demand Job Execution with Considering Deadline Constraints,Daiki Nakai; Keichi Takahashi; Yoichi Shimomura; Hiroyuki Takizawa,Papers,,jsspp2024.txt
+27,2024,paper,Maximizing Energy Budget Utilization Using Dynamic Power Cap Control,Sho Ishii; Keichi Takahashi; Yoichi Shimomura; Hiroyuki Takizawa,Papers,,jsspp2024.txt
+27,2024,paper,Run Your HPC Jobs in Eco-Mode: Revealing the Potential of User-Assisted Power Capping in Supercomputing Systems,Luc Angelelli; Danilo Carastan-Santos; Pierre-François Dutot,Papers,,jsspp2024.txt
+28,2025,session,Organizers,,,,jsspp2025.txt
+28,2025,talk,Organizing committee,Dalibor Klusácek (organizer); Julita Corbalán (organizer); Gonzalo P. Rodrigo (organizer),Organizers,,jsspp2025.txt
+28,2025,session,Papers,,,,jsspp2025.txt
+28,2025,paper,Power-Aware Scheduling for Multi-center HPC Electricity Cost Optimization,Abrar Hossain; Abubeker Abdurahman; Mohammad A. Islam; Kishwar Ahmed,Papers,,jsspp2025.txt
+28,2025,paper,Job Grouping Based Intelligent Resource Prediction Framework,Beste Oztop; Benjamin Schwaller; Vitus J. Leung; Jim M. Brandt; Brian Kulis; Manuel Egele; Ayse K. Coskun,Papers,,jsspp2025.txt
+28,2025,paper,Kubernetes Scheduling with Checkpoint/Restore: Challenges and Open Problems,Viktória Spisaková; Radostin Stoyanov; Lukás Hejtmánek; Dalibor Klusácek; Adrian Reber; Rodrigo Bruno,Papers,,jsspp2025.txt
+28,2025,paper,Adaptive Carbon-Aware Scheduling Policies for HPC Systems,Abdessalam Benhari; Denis Trystram,Papers,,jsspp2025.txt
+28,2025,paper,Resource Elasticity for Scientific Platforms on HPC Infrastructure,Maxime Martinasso; Thomas C. Schulthess,Papers,,jsspp2025.txt
+28,2025,paper,More for Less: Integrating Capability-Predominant and Capacity-Predominant Computing,Zhong Zheng; Michael E. Papka; Zhiling Lan,Papers,,jsspp2025.txt
+28,2025,paper,Workflow Batch Job Scheduling with Considering Task Dependencies,Kaito Yanai; Keichi Takahashi; Yoichi Shimomura; Hiroyuki Takizawa,Papers,,jsspp2025.txt
+28,2025,paper,Quality-Aware Energy-Efficient Scheduling of Moldable-Parallel Streaming Computations on Heterogeneous Multicore CPUs with DVFS,Sajad Khosravi; Sebastian Litzinger; Christoph W. Kessler; Jörg Keller,Papers,,jsspp2025.txt
+28,2025,paper,Optimizing Energy Efficiency in Heterogeneous Computing via Multi-objective Scheduling with Reinforcement Learning,Ezgi Nur Alisan; Ismail Akturk,Papers,,jsspp2025.txt
+28,2025,paper,Static Powercap vs. EAR Hard-Powercap: Performance Evaluation,Julita Corbalán; Lluis Alonso; Luigi Brochard; Jordi Aneas; Oriol Vidal,Papers,,jsspp2025.txt
+28,2025,paper,Deep RC: A Scalable Data Engineering and Deep Learning Pipeline,Arup Kumar Sarker; Aymen Alsaadi; Alexander James Halpern; Prabhath Tangella; Mikhail Titov; Niranda Perera; Mills Staylor; Gregor von Laszewski; Shantenu Jha; Geoffrey C. Fox,Papers,,jsspp2025.txt
+28,2025,paper,Fedsort: An Optimized Federated Scheduling Strategy for Cloud Workloads with Inter-task Dependencies,Suhas Gowda Harish; Shresht Veeraswamy Gunashekar; Sparsh Balnad kattemane; Meghana Thiyyakat; Prafullata K. Auradkar,Papers,,jsspp2025.txt
+28,2025,paper,Evaluating the Impact of Algorithmic Components on Task Graph Scheduling,Jared Ray Coleman; Ravi Vivek Agrawal; Ebrahim Hirani; Bhaskar Krishnamachari,Papers,,jsspp2025.txt
+28,2025,paper,Communication-Balanced Job Allocation Using SLURM,Gagandeep Mangat; Preeti Malakar,Papers,,jsspp2025.txt
+28,2025,paper,Performance Models to Support HPC Co-scheduling,Athanasios Tsoukleidis-Karydakis; Efstratios Karapanagiotis; Nikolaos Triantafyllis; Nectarios Koziris; Georgios I. Goumas,Papers,,jsspp2025.txt
+28,2025,paper,ELiSE: A Tool to Support Algorithmic Design for HPC Co-scheduling,Efstratios Karapanagiotis; Nikolaos Triantafyllis; Athanasios Tsoukleidis-Karydakis; Georgios I. Goumas; Nectarios Koziris,Papers,,jsspp2025.txt
+28,2025,paper,Deadline Miss Minimization Scheduling for License-Constrained CAE Jobs in Hybrid Cloud Infrastructure,Mohamed Noaman; Srishti Dasgupta; Michael Gerndt,Papers,,jsspp2025.txt

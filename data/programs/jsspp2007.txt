@@ -1,0 +1,16 @@
+# JSSPP 2007 (13th JSSPP), held with ICS 2007
+# source: https://doi.org/10.1007/978-3-540-78699-3; https://dblp.org/rec/conf/jsspp/FrachtenbergS07.html; https://dblp.org/rec/conf/jsspp/NgubiriV07.html; https://dblp.org/rec/conf/jsspp/BalleP07.html; https://dblp.org/rec/conf/jsspp/GuimC07.html; https://dblp.org/rec/conf/jsspp/NurmiBW07.html; https://dblp.org/rec/conf/jsspp/NissimovF07.html; https://dblp.org/rec/conf/jsspp/MargoYKA07.html; https://dblp.org/rec/conf/jsspp/GrimmeLP07.html; https://dblp.org/rec/conf/jsspp/TakefusaNKTS07.html; https://dblp.org/rec/conf/jsspp/Yom-TovA07.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj} [organizer]; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij} [organizer]
+@session Papers | 
+New Challenges of Parallel Job Scheduling | Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj}; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij}
+Group-Wise Performance Evaluation of Processor Co-allocation in Multi-cluster Systems | John Ngubiri {John Ngubiri Dblpeexejbd}; Mario van Vliet {Mario van Vliet Dblpdixdbgg}
+Enhancing an Open Source Resource Manager with Multi-core/Multi-threaded Support | Susanne M. Balle {Susanne M. Balle Dblpjcxgidf}; Daniel J. Palermo {Daniel J. Palermo Dblpcbxgfcf}
+A Job Self-scheduling Policy for HPC Infrastructures | Francesc Guim {Francesc Guim Dblpaixcefc}; Julita Corbalán {Julita Corbalán Dblpffxgfca}
+QBETS: Queue Bounds Estimation from Time Series | Daniel Nurmi {Daniel Nurmi Dblpbexbeij}; John Brevik {John Brevik Dblpijxefde}; Richard Wolski {Richard Wolski Dblpwxrichardwolski}
+Probabilistic Backfilling | Avi Nissimov {Avi Nissimov Dblpcbxgfij}; Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+Impact of Reservations on Production Job Scheduling | Martin Margo {Martin Margo Dblpgbxchbe}; Kenneth Yoshimoto {Kenneth Yoshimoto Dblphfxgehb}; Patricia A. Kovatch {Patricia A. Kovatch Dblpcaxfchg}; Phil Andrews {Phil Andrews Dblpcfxccgg}
+Prospects of Collaboration between Compute Providers by Means of Job Interchange | Christian Grimme {Christian Grimme Dblpjexdbid}; Joachim Lepping {Joachim Lepping Dblpbfxcicj}; Alexander Papaspyrou {Alexander Papaspyrou Dblpecxejff}
+GridARS: An Advance Reservation-Based Grid Co-allocation Framework for Distributed Computing and Network Resources | Atsuko Takefusa {Atsuko Takefusa Dblphixdffe}; Hidemoto Nakada {Hidemoto Nakada Dblpcexgied}; Tomohiro Kudoh {Tomohiro Kudoh Dblpacxgcae}; Yoshio Tanaka {Yoshio Tanaka Dblpbhxhadd}; Satoshi Sekiguchi {Satoshi Sekiguchi Dblpebxfaff}
+A Self-optimized Job Scheduler for Heterogeneous Server Clusters | Elad Yom-Tov {Elad Yom-Tov Dblpehxeefi}; Yariv Aridor {Yariv Aridor Dblphexfgij}

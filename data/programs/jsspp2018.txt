@@ -1,0 +1,13 @@
+# JSSPP 2018 (22nd JSSPP), held with IPDPS 2018
+# source: https://doi.org/10.1007/978-3-030-10632-4; https://dblp.org/rec/conf/jsspp/SoysalBS18.html; https://dblp.org/rec/conf/jsspp/KlusacekC18.html; https://dblp.org/rec/conf/jsspp/AzevedoGS18.html; https://dblp.org/rec/conf/jsspp/MerzkyTMSJ18.html; https://dblp.org/rec/conf/jsspp/BashizadeLL18.html; https://dblp.org/rec/conf/jsspp/BhuiyanHFMTST18.html; https://dblp.org/rec/conf/jsspp/AbdelmoamenWJ18.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd} [organizer]; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]; Narayan Desai {Narayan Desai Dblpabxgdch} [organizer]
+@session Papers | 
+Analysis of Job Metadata for Enhanced Wall Time Prediction | Mehmet Soysal {Mehmet Soysal Dblpcagxciai}; Marco Berghoff {Marco Berghoff Dblpbecxcaij}; Achim Streit {Achim Streit Dblpsxachimstreit}
+Evaluating the Impact of Soft Walltimes on Job Scheduling Performance | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Václav Chlumský {Václav Chlumský Dblpbfcxhhgi}
+Reducing the Human-in-the-Loop Component of the Scheduling of Large HTC Workloads | Frédéric Azevedo {Frédéric Azevedo Dblpcddxecah}; Luc Gombert {Luc Gombert Dblpcddxebic}; Frédéric Suter {Frédéric Suter Dblpggxddeb}
+Using Pilot Systems to Execute Many Task Workloads on Supercomputers | André Merzky {André Merzky Dblpfixdjib}; Matteo Turilli {Matteo Turilli Dblphbxfgch}; Manuel Maldonado {Manuel Maldonado Dblpcbdxhfie}; Mark Santcroos {Mark Santcroos Dblpebxhfih}; Shantenu Jha {Shantenu Jha Dblpfcxeeah}
+Adaptive Simultaneous Multi-tenancy for GPUs | Ramin Bashizade {Ramin Bashizade Dblpbgdxjefj}; Yuxuan Li {Yuxuan Li Dblpbhxhgce}; Alvin R. Lebeck {Alvin R. Lebeck Dblplxarlebeck}
+Stochastic Programming Approach for Resource Selection Under Demand Uncertainty | Tanveer Hossain Bhuiyan {Tanveer Hossain Bhuiyan Dblpcbhxigje}; Mahantesh Halappanavar {Mahantesh Halappanavar Dblpebxdebd}; Ryan D. Friese {Ryan D. Friese Dblpcacxggfd}; Hugh R. Medal {Hugh R. Medal Dblpbeexihhg}; Luis de la Torre {Luis de la Torre Dblpfgxheej}; Arun V. Sathanur {Arun V. Sathanur Dblpfaxgbai}; Nathan R. Tallent {Nathan R. Tallent Dblpfexfadj}
+Approaching Actor-Level Resource Control for Akka | Ahmed Abdelmoamen {Ahmed Abdelmoamen Dblpbfdxabdh}; Dezhong Wang {Dezhong Wang Dblpabxibbj}; Nadeem Jamali {Nadeem Jamali Dblpjdxcjgg}

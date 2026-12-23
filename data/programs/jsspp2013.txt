@@ -1,0 +1,16 @@
+# JSSPP 2013 (17th JSSPP), held with IPDPS 2013
+# source: https://doi.org/10.1007/978-3-662-43779-7; https://dblp.org/rec/conf/jsspp/EmerasRVR13.html; https://dblp.org/rec/conf/jsspp/BalasubramanianSS13.html; https://dblp.org/rec/conf/jsspp/KrakovF13.html; https://dblp.org/rec/conf/jsspp/CaoZD13.html; https://dblp.org/rec/conf/jsspp/KlusacekRJ13.html; https://dblp.org/rec/conf/jsspp/ZhouLTD13.html; https://dblp.org/rec/conf/jsspp/ShaiSF13.html; https://dblp.org/rec/conf/jsspp/AgostaPS13.html; https://dblp.org/rec/conf/jsspp/DengVRI13.html; https://dblp.org/rec/conf/jsspp/RajbhandaryBL13.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Narayan Desai {Narayan Desai Dblpabxgdch} [organizer]; Walfredo Cirne {Walfredo Cirne Dblpcaxcadb} [organizer]
+@session Papers | 
+Analysis of the Jobs Resource Utilization on a Production System | Joseph Emeras {Joseph Emeras Dblpbefxbaab}; Cristian Ruiz {Cristian Ruiz Dblpbegxgegb}; Jean-Marc Vincent {Jean-Marc Vincent Dblpbhxdeb}; Olivier Richard {Olivier Richard Dblpibxbjba}
+Decentralized Preemptive Scheduling Across Heterogeneous Multi-core Grid Resources | Arun Balasubramanian {Arun Balasubramanian Dblpdjxgghi}; Alan Sussman {Alan Sussman Dblpsxalansussman}; Norman M. Sadeh {Norman M. Sadeh Dblpbixffac}
+Comparing Performance Heatmaps | David Krakov {David Krakov Dblpbcfxgaff}; Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+Distributed Workflow Scheduling Under Throughput and Budget Constraints in Grid Environments | Fei Cao {Fei Cao Dblpjgxcicb}; Mengxia Michelle Zhu {Mengxia Michelle Zhu Dblpzxmengxiazhu}; Dabin Ding {Dabin Ding Dblpgjxieai}
+Multi Resource Fairness: Problems and Challenges | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Hana Rudová {Hana Rudová Dblpahxejac}; Michal Jaros {Michal Jaros Dblpbegxgeea}
+Reducing Energy Costs for IBM Blue Gene/P via Power-Aware Job Scheduling | Zhou Zhou {Zhou Zhou Dblpghxcfdfyg}; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Wei Tang {Wei Tang Dblpfixbiheyb}; Narayan Desai {Narayan Desai Dblpabxgdch}
+Heuristics for Resource Matching in Intel’s Compute Farm | Ohad Shai {Ohad Shai Dblpbegxgfge}; Edi Shmueli {Edi Shmueli Dblphgxfefi}; Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+On Task Assignment in Data Intensive Scalable Computing | Giovanni Agosta {Giovanni Agosta Dblpaxgiovanniagosta}; Gerardo Pelosi {Gerardo Pelosi Dblpiaxbibb}; Ettore Speziale {Ettore Speziale Dblpeaxjjha}
+A Periodic Portfolio Scheduler for Scientific Computing in the Data Center | Kefeng Deng {Kefeng Deng Dblpfgxbccc}; Ruben Verboon {Ruben Verboon Dblpbegxgehg}; Kaijun Ren {Kaijun Ren Dblpbjxbbfb}; Alexandru Iosup {Alexandru Iosup Dblpifxceij}
+Variations of Conservative Backfilling to Improve Fairness | Avinab Rajbhandary {Avinab Rajbhandary Dblpbegxgeib}; David P. Bunde {David P. Bunde Dblpdaxcfjb}; Vitus J. Leung {Vitus J. Leung Dblphhxgfje}

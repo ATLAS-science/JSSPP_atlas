@@ -1,0 +1,22 @@
+# Settings of the JSSPP atlas. Read by tools/build_atlas.py.
+id: jsspp
+short: "JSSPP"
+name: "Workshop on Job Scheduling Strategies for Parallel Processing"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/JSSPP_atlas
+site: https://atlas-science.github.io/JSSPP_atlas/
+intro: >-
+  Every circle is a person who took part in JSSPP, the Workshop on Job Scheduling Strategies for Parallel Processing:
+  a workshop on the timetable of supercomputers: hundreds of users send jobs, and a program decides which job runs when and on which processors.
+  It meets most years with IPDPS (until 1997 the symposium was called IPPS); in 2001, 2004 and 2006 it met with SIGMETRICS, in 2002 and 2003 with HPDC, in 2005 and 2007 with ICS.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/jsspp/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2026, and the talks without a paper.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

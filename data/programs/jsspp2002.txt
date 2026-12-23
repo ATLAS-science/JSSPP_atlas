@@ -1,0 +1,18 @@
+# JSSPP 2002 (8th JSSPP), held with HPDC 2002
+# source: https://doi.org/10.1007/3-540-36180-4; https://dblp.org/rec/conf/jsspp/Streit02.html; https://dblp.org/rec/conf/jsspp/SnellCJ02.html; https://dblp.org/rec/conf/jsspp/KrevatCM02.html; https://dblp.org/rec/conf/jsspp/SrinivasanKSS02.html; https://dblp.org/rec/conf/jsspp/LawsonS02.html; https://dblp.org/rec/conf/jsspp/WardMW02.html; https://dblp.org/rec/conf/jsspp/ChiangAV02.html; https://dblp.org/rec/conf/jsspp/ErnemannHY02.html; https://dblp.org/rec/conf/jsspp/CzajkowskiFKST02.html; https://dblp.org/rec/conf/jsspp/BucurE02.html; https://dblp.org/rec/conf/jsspp/PinchakLG02.html; https://dblp.org/rec/conf/jsspp/NitzbergS02.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]; Uwe Schwiegelshohn {Uwe Schwiegelshohn Dblpbaxeij} [organizer]
+@session Papers | 
+A Self-Tuning Job Scheduler Family with Dynamic Policy Switching | Achim Streit {Achim Streit Dblpsxachimstreit}
+Preemption Based Backfill | Quinn Snell {Quinn Snell Dblpjexgdbf}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}; David B. Jackson {David B. Jackson Dblpgjxcade}
+Job Scheduling for the BlueGene/L System | Elie Krevat {Elie Krevat Dblpfaxeajj}; José G. Castaños {José G. Castaños Dblphexcdje}; José E. Moreira {José E. Moreira Dblpbcxbfjd}
+Selective Reservation Strategies for Backfill Job Scheduling | Srividya Srinivasan {Srividya Srinivasan Dblpgbxehdj}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Vijay Subramani {Vijay Subramani Dblpgexbejh}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Multiple-Queue Backfilling Scheduling with Priorities and Reservations for Parallel Systems | Barry G. Lawson {Barry G. Lawson Dblplxbarrylawson}; Evgenia Smirni {Evgenia Smirni Dblpsxevgeniasmirni}
+Scheduling Jobs on Parallel Systems Using a Relaxed Backfill Strategy | William A. Ward Jr. {William A. Ward Jr. Dblpijxgaab}; Carrie L. Mahood {Carrie L. Mahood Dblpjcxdjii}; John E. West {John E. West Dblpggxdbefyb}
+The Impact of More Accurate Requested Runtimes on Production Job Scheduling Performance | Su-Hui Chiang {Su-Hui Chiang Dblphixedid}; Andrea C. Arpaci-Dusseau {Andrea C. Arpaci-Dusseau Dblpaxandreacarpacidusseau}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Economic Scheduling in Grid Computing | Carsten Ernemann {Carsten Ernemann Dblpgcxfbfh}; Volker Hamscher {Volker Hamscher Dblpijxegdf}; Ramin Yahyapour {Ramin Yahyapour Dblpafxdice}
+SNAP: A Protocol for Negotiating Service Level Agreements and Coordinating Resource Management in Distributed Systems | Karl Czajkowski {Karl Czajkowski Dblpgcxfjbc}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Carl Kesselman {Carl Kesselman Dblpagxeehh}; Volker Sander {Volker Sander Dblpifxbibg}; Steven Tuecke {Steven Tuecke Dblpgdxfgaf}
+Local versus Global Schedulers with Processor Co-allocation in Multicluster Systems | Anca I. D. Bucur {Anca I. D. Bucur Dblpicxjfb}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+Practical Heterogeneous Placeholder Scheduling in Overlay Metacomputers: Early Experiences | Christopher Pinchak {Christopher Pinchak Dblpgaxbiih}; Paul Lu {Paul Lu Dblpihxcij}; Mark Goldenberg {Mark Goldenberg Dblpjexjhjh}
+Current Activities in the Scheduling and Resource Management Area of the Global Grid Forum | Bill Nitzberg {Bill Nitzberg Dblpdjxfefc}; Jennifer M. Schopf {Jennifer M. Schopf Dblpabxgadi}

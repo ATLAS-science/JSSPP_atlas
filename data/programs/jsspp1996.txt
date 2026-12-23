@@ -1,0 +1,21 @@
+# JSSPP 1996 (2nd JSSPP), held with IPDPS 1996
+# source: https://doi.org/10.1007/BFb0022283; https://dblp.org/rec/conf/jsspp/FeitelsonR96.html; https://dblp.org/rec/conf/jsspp/Hotovy96.html; https://dblp.org/rec/conf/jsspp/SkoviraCZL96.html; https://dblp.org/rec/conf/jsspp/WanMKS96.html; https://dblp.org/rec/conf/jsspp/GehringR96.html; https://dblp.org/rec/conf/jsspp/Feitelson96.html; https://dblp.org/rec/conf/jsspp/WangFPPRS96.html; https://dblp.org/rec/conf/jsspp/HoriTISKM96.html; https://dblp.org/rec/conf/jsspp/PruyneL96.html; https://dblp.org/rec/conf/jsspp/NguyenVZ96.html; https://dblp.org/rec/conf/jsspp/NguyenVZ96a.html; https://dblp.org/rec/conf/jsspp/ChiangV96.html; https://dblp.org/rec/conf/jsspp/PadhyeD96.html; https://dblp.org/rec/conf/jsspp/IslamPS96.html; https://dblp.org/rec/conf/jsspp/Bellosa96.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]
+@session Papers | 
+Toward convergence in job schedulers for parallel supercomputers | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}
+Workload evolution on the Cornell Theory Center IBM SP2 | Steven Hotovy {Steven Hotovy Dblpcfxfcd}
+The EASY — LoadLeveler API project | Joseph Skovira {Joseph Skovira Dblpgaxddhc}; Waiman Chan {Waiman Chan Dblpijxbbhd}; Honbo Zhou {Honbo Zhou Dblphexfjhf}; David A. Lifka {David A. Lifka Dblplxdavidalifka}
+A batch scheduler for the Intel Paragon with a non-contiguous node allocation algorithm | Michael Wan {Michael Wan Dblpiexeged}; Reagan W. Moore {Reagan W. Moore Dblpmxreaganmoore}; George Kremenek {George Kremenek Dblpbixdaid}; Ken Steube {Ken Steube Dblpjfxfacf}
+Architecture-independent request-scheduling with tight waiting-time estimations | Jörn Gehring {Jörn Gehring Dblpbaxdbga}; Friedhelm Ramme {Friedhelm Ramme Dblpchxgab}
+Packing schemes for gang scheduling | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+A gang scheduling design for multiprogrammed parallel computing environments | Fang Wang {Fang Wang Dblpdfxfgcf}; Hubertus Franke {Hubertus Franke Dblpbhxdefd}; Marios C. Papaefthymiou {Marios C. Papaefthymiou Dblphdxbjh}; Pratap Pattnaik {Pratap Pattnaik Dblpehxgcfi}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+Implementation of gang-scheduling on workstation cluster | Atsushi Hori {Atsushi Hori Dblpibxhabh}; Hiroshi Tezuka {Hiroshi Tezuka Dblpaixeebd}; Yutaka Ishikawa {Yutaka Ishikawa Dblpjhxgcbh}; Noriyuki Soda {Noriyuki Soda Dblpejxhaee}; Hiroki Konaka {Hiroki Konaka Dblpcbxhdg}; Munenori Maeda {Munenori Maeda Dblpiixgcad}
+Managing checkpoints for parallel programs | Jim Pruyne {Jim Pruyne Dblpcixhe}; Miron Livny {Miron Livny Dblplxmironlivny}
+Using runtime measured workload characteristics in parallel processor scheduling | Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}; Raj Vaswani {Raj Vaswani Dblpjhxbigb}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+Parallel application characterization for multiprocessor scheduling policy design | Thu D. Nguyen {Thu D. Nguyen Dblpnxthudnguyen}; Raj Vaswani {Raj Vaswani Dblpjhxbigb}; John Zahorjan {John Zahorjan Dblpzxjzahorjan}
+Dynamic vs. static quantum-based parallel processor allocation | Su-Hui Chiang {Su-Hui Chiang Dblphixedid}; Mary K. Vernon {Mary K. Vernon Dblpvxmarykvernon}
+Dynamic versus adaptive processor allocation policies for message passing parallel computers: An empirical comparison | Jitendra Padhye {Jitendra Padhye Dblppxjpadhye}; Lawrence W. Dowdy {Lawrence W. Dowdy Dblpdxlwdowdy}
+Dynamic partitioning in different distributed-memory environments | Nayeem Islam {Nayeem Islam Dblpdixdjgh}; Andreas L. Prodromidis {Andreas L. Prodromidis Dblpbexehee}; Mark S. Squillante {Mark S. Squillante Dblpghxdigf}
+Locality-information-based scheduling in shared-memory multiprocessors | Frank Bellosa {Frank Bellosa Dblpbxfrankbellosa}

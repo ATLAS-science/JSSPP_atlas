@@ -1,0 +1,18 @@
+# JSSPP 2000 (6th JSSPP), held with IPDPS 2000
+# source: https://doi.org/10.1007/3-540-39997-6; https://dblp.org/rec/conf/jsspp/Aida00.html; https://dblp.org/rec/conf/jsspp/SilvaS00.html; https://dblp.org/rec/conf/jsspp/RudolphS00.html; https://dblp.org/rec/conf/jsspp/WongOKKB00.html; https://dblp.org/rec/conf/jsspp/Feitelson00.html; https://dblp.org/rec/conf/jsspp/ZhouWB00.html; https://dblp.org/rec/conf/jsspp/MartorellCNNPPL00.html; https://dblp.org/rec/conf/jsspp/PetriniF00.html; https://dblp.org/rec/conf/jsspp/SnellCJG00.html; https://dblp.org/rec/conf/jsspp/BucurE00.html; https://dblp.org/rec/conf/jsspp/LeeC00.html; https://dblp.org/rec/conf/jsspp/CirneB00.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson} [organizer]; Larry Rudolph {Larry Rudolph Dblpfgxdhei} [organizer]
+@session Papers | 
+Effect of Job Size Characteristics on Job Scheduling Performance | Kento Aida {Kento Aida Dblphaxejbc}
+Improving Parallel Job Scheduling Using Runtime Measurements | Fabrício Alves Barbosa da Silva {Fabrício Alves Barbosa da Silva Dblpccxjhhi}; Isaac D. Scherson {Isaac D. Scherson Dblpsxisaacdscherson}
+Valuation of Ultra-scale Computing Systems | Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Paul H. Smith {Paul H. Smith Dblpfgxeggi}
+System Utilization Benchmark on the Cray T3E and IBM SP | Adrian T. Wong {Adrian T. Wong Dblpdcxbhij}; Leonid Oliker {Leonid Oliker Dblphexbiab}; William T. C. Kramer {William T. C. Kramer Dblpcixfcae}; Teresa L. Kaltz {Teresa L. Kaltz Dblphcxfcfi}; David H. Bailey {David H. Bailey Dblphexcjcf}
+A Critique of ESP | Dror G. Feitelson {Dror G. Feitelson Dblpfxdgfeitelson}
+Resource Allocation Schemes for Gang Scheduling | Bing Bing Zhou {Bing Bing Zhou Dblpgaxgfef}; David Walsh {David Walsh Dblpigxeafayg}; Richard P. Brent {Richard P. Brent Dblpbxrichardpbrent}
+A Tool to Schedule Parallel Applications on Multiprocessors: The NANOS CPU Manager | Xavier Martorell {Xavier Martorell Dblpaexdabg}; Julita Corbalán {Julita Corbalán Dblpffxgfca}; Dimitrios S. Nikolopoulos {Dimitrios S. Nikolopoulos Dblpfaxbcdf}; Nacho Navarro {Nacho Navarro Dblpiixggca}; Eleftherios D. Polychronopoulos {Eleftherios D. Polychronopoulos Dblpeexgjji}; Theodore S. Papatheodorou {Theodore S. Papatheodorou Dblpgfxdjad}; Jesús Labarta {Jesús Labarta Dblpihxejde}
+Time-Sharing Parallel Jobs in the Presence of Multiple Resource Requirements | Fabrizio Petrini {Fabrizio Petrini Dblpibxfbcd}; Wu-chun Feng {Wu-chun Feng Dblpicxgifd}
+The Performance Impact of Advance Reservation Meta-scheduling | Quinn Snell {Quinn Snell Dblpjexgdbf}; Mark J. Clement {Mark J. Clement Dblpihxgjbi}; David B. Jackson {David B. Jackson Dblpgjxcade}; Chad Gregory {Chad Gregory Dblpcdxbdfg}
+The Influence of the Structure and Sizes of Jobs on the Performance of Co-allocation | Anca I. D. Bucur {Anca I. D. Bucur Dblpicxjfb}; Dick H. J. Epema {Dick H. J. Epema Dblpexdickhjepema}
+Load Balancing for Minimizing Execution Time of a Target Job on a Network of Heterogeneous Workstations | S.-Y. Lee {S.-Y. Lee Dblpgdxfhha}; C.-H. Cho {C.-H. Cho Dblpjdxdgag}
+Adaptive Selection of Partition Size for Supercomputer Requests | Walfredo Cirne {Walfredo Cirne Dblpcaxcadb}; Francine Berman {Francine Berman Dblpbxfberman}
