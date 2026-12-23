@@ -1,0 +1,19 @@
+# JSSPP 2026 (29th JSSPP), held with IPDPS 2026
+# source: https://jsspp.org/index.php?page=program (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd} [organizer]; Julita Corbalán {Julita Corbalán Dblpffxgfca} [organizer]; Gonzalo P. Rodrigo {Gonzalo P. Rodrigo Dblpbgdxffdi} [organizer]
+@session Programme | 
+Prediction-Augmented Scheduling for Minimizing GPU Fragmentation | Robert Chab {Robert Chab Dblpebgxfada}; Fei Li; Sanjeev Setia {Sanjeev Setia Dblpbaxcghg}
+MARS-HPC: A Multi-Objective Adaptive RL-Scheduler for Energy-Aware HPC Resource Management | Kyrian Adimora {Kyrian Adimora Dblpebgxjiii}; Hongyang Sun {Hongyang Sun Dblpaaxcbbi}
+Duration-Aware Bandwidth Reservation over Two Node-Disjoint Paths in High-Performance Networks | Liudong Zuo {Liudong Zuo Dblpbdhxafjb}; Pan Lai {Pan Lai Dblpbdjxhjac}; Michelle M. Zhu {Mengxia Michelle Zhu Dblpzxmengxiazhu}; Chase Q. Wu {Chase Q. Wu Dblphgxcjae}
+SafeWall: A Risk-Aware Job Walltime Recommendation for HPC Scheduling | Kanglin Xu {Kanglin Xu Dblpgfxbjch}; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}
+A Granularity Characterization of Task Scheduling Effectiveness | Sana Taghipour Anvari {Sana Taghipour Anvari Dblpdfjxfafa}; David R. Kaeli {David R. Kaeli Dblpkxdavidrkaeli}
+Pareto Frontier Optimization for NLP-based Cluster Allocation Directives | Leszek Sliwko {Leszek Sliwko Dblpacxfbgb}; Thorsten Neumann {Thorsten Neumann Dblpgexcdji}
+Opportunistic Resource Reclamation in Kubernetes: From Aggressive Resizing to Flash Jobs | Viktória Spisaková {Viktória Spisaková Dblpdcexcagi}; Radostin Stoyanov {Radostin Stoyanov Dblpcdexeaac}; Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Lukás Hejtmánek {Lukás Hejtmánek Dblpcjxgabf}
+Workload Traces from the Frontier Exascale Supercomputer | Ketan Maheshwari {Ketan Maheshwari Dblpjfxhffb}; Dalibor Klusácek {Dalibor Klusácek Dblpjaxfdhd}; Frédéric Suter {Frédéric Suter Dblpggxddeb}; Wesley Brewer {Wesley Brewer Dblpgdxfhfe}
+From Petascale to Exascale: Evolving User Behavior on the Polaris and Aurora Systems | Niccolò Brembilla {Niccolò Brembilla Dblpecdxgbhe}; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}
+Fusing System Data to Navigate Power-Saving Opportunities | Melanie Cornelius {Melanie Cornelius Dblpdacxfbbi}; Greg Cross {Greg Cross Dblpeaixcigg}; Shilpika; Zhiling Lan {Zhiling Lan Dblpahxcaah}; Michael E. Papka {Michael E. Papka Dblpcbxfgcd}
+Patience vs Restraint as Self-adaptive Scheduling Strategies for Parallel Systems with Barriers | Brenton Walker {Brenton Walker Dblphjxcajf}; Markus Fidler {Markus Fidler Dblpfgxdfcc}
+Sustainable On-Demand HPC through Managed Oversubscription | Aaron Jezghani {Aaron Jezghani Dblpdbaxjeec}; Juyeop Baek; Deepa Phanish {Deepa Phanish Dblpbfgxchhb}; Michael Weiner; Jeffrey S. Young
+GOA: Memory-Safe Oversubscription for Deep Learning Training Workloads | Vasudha Devarakonda; Dat Nguyen {Dat Nguyen Dblpgixbahgh}; Khanh Nguyen

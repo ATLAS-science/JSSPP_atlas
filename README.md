@@ -16,7 +16,7 @@ JSSPP has its own organizers. It meets most years with IPDPS (until 1997 the sym
 
 | Host | Conference | Years in this atlas |
 |---|---|---|
-| IPDPS (IPPS) | The IEEE International Parallel and Distributed Processing Symposium | 1995, 1996, 1997, 1998, 1999, 2000, 2009, 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025 |
+| IPDPS (IPPS) | The IEEE International Parallel and Distributed Processing Symposium | 1995, 1996, 1997, 1998, 1999, 2000, 2009, 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024, 2025, 2026 |
 | SIGMETRICS | The ACM International Conference on Measurement and Modeling of Computer Systems | 2001, 2004, 2006 |
 | HPDC | The International ACM Symposium on High-Performance Parallel and Distributed Computing | 2002, 2003 |
 | ICS | The ACM International Conference on Supercomputing | 2005, 2007 |
@@ -26,7 +26,7 @@ JSSPP has its own organizers. It meets most years with IPDPS (until 1997 the sym
 - The papers and the names of the chairs come from dblp (https://dblp.org/db/conf/jsspp/). Each file in `data/programs/` names its source.
 - The people are matched with [dblp](https://dblp.org/), which gives every author an id of their own. A name that
   fits no single person in dblp is written as printed.
-- **Not complete yet**: the papers of 2026, and the talks without a paper.
+- **Not complete yet**: the talks without a paper.
 
 ## Files
 

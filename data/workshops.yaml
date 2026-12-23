@@ -40,3 +40,4 @@
 - {n: 26, year: 2023, dates: "May 19, 2023", place: "St. Petersburg, FL, USA", web: "https://doi.org/10.1007/978-3-031-43943-8", program: "jsspp2023.txt", checked: true, host: ipdps}   # 26th JSSPP
 - {n: 27, year: 2024, dates: "May 31, 2024", place: "San Francisco, CA, USA", web: "https://doi.org/10.1007/978-3-031-74430-3", program: "jsspp2024.txt", checked: true, host: ipdps}   # 27th JSSPP
 - {n: 28, year: 2025, dates: "June 3-4, 2025", place: "Milan, Italy", web: "https://doi.org/10.1007/978-3-032-10507-3", program: "jsspp2025.txt", checked: true, host: ipdps}   # 28th JSSPP
+- {n: 29, year: 2026, dates: "May 26, 2026", place: "New Orleans, LA, USA", web: "https://jsspp.org/index.php?page=program", program: "jsspp2026.txt", checked: true, host: ipdps}   # 29th JSSPP
