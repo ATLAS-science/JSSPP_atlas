@@ -249,7 +249,7 @@ edition,year,kind,title,people,session,track,programme
 16,2012,paper,DEMB: Cache-Aware Scheduling for Distributed Query Processing,Junyong Lee; Youngmoon Eom; Alan Sussman; Beomseok Nam,Papers,,jsspp2012.txt
 16,2012,paper,Employing Checkpoint to Improve Job Scheduling in Large-Scale Systems,Shuangcheng Niu; Jidong Zhai; Xiaosong Ma; Mingliang Liu; Yan Zhai; Wenguang Chen; Weimin Zheng,Papers,,jsspp2012.txt
 16,2012,paper,Multi-objective Processor-Set Selection for Computational Cluster-Systems,N. Peter Drakenberg,Papers,,jsspp2012.txt
-16,2012,paper,On Workflow Scheduling for End-to-End Performance Optimization in Distributed Network Environments,Qishi Wu; Daqing Yun; Xiangyu Lin; Yi Gu; Wuyin Lin; Yangang Liu,Papers,,jsspp2012.txt
+16,2012,paper,On Workflow Scheduling for End-to-End Performance Optimization in Distributed Network Environments,Chase Q. Wu; Daqing Yun; Xiangyu Lin; Yi Gu; Wuyin Lin; Yangang Liu,Papers,,jsspp2012.txt
 16,2012,paper,Dynamic Kernel/Device Mapping Strategies for GPU-Assisted HPC Systems,Jiadong Wu; Weiming Shi; Bo Hong,Papers,,jsspp2012.txt
 16,2012,paper,Optimal Co-Scheduling to Minimize Makespan on Chip Multiprocessors,Kai Tian; Yunlian Jiang; Xipeng Shen; Weizhen Mao,Papers,,jsspp2012.txt
 16,2012,paper,Evaluating Scalability and Efficiency of the Resource and Job Management System on Large HPC Clusters,Yiannis Georgiou; Matthieu Hautreux,Papers,,jsspp2012.txt
@@ -413,3 +413,19 @@ edition,year,kind,title,people,session,track,programme
 28,2025,paper,Performance Models to Support HPC Co-scheduling,Athanasios Tsoukleidis-Karydakis; Efstratios Karapanagiotis; Nikolaos Triantafyllis; Nectarios Koziris; Georgios I. Goumas,Papers,,jsspp2025.txt
 28,2025,paper,ELiSE: A Tool to Support Algorithmic Design for HPC Co-scheduling,Efstratios Karapanagiotis; Nikolaos Triantafyllis; Athanasios Tsoukleidis-Karydakis; Georgios I. Goumas; Nectarios Koziris,Papers,,jsspp2025.txt
 28,2025,paper,Deadline Miss Minimization Scheduling for License-Constrained CAE Jobs in Hybrid Cloud Infrastructure,Mohamed Noaman; Srishti Dasgupta; Michael Gerndt,Papers,,jsspp2025.txt
+29,2026,session,Organizers,,,,jsspp2026.txt
+29,2026,talk,Organizing committee,Dalibor Klusácek (organizer); Julita Corbalán (organizer); Gonzalo P. Rodrigo (organizer),Organizers,,jsspp2026.txt
+29,2026,session,Programme,,,,jsspp2026.txt
+29,2026,paper,Prediction-Augmented Scheduling for Minimizing GPU Fragmentation,Robert Chab; Fei Li; Sanjeev Setia,Programme,,jsspp2026.txt
+29,2026,paper,MARS-HPC: A Multi-Objective Adaptive RL-Scheduler for Energy-Aware HPC Resource Management,Kyrian Adimora; Hongyang Sun,Programme,,jsspp2026.txt
+29,2026,paper,Duration-Aware Bandwidth Reservation over Two Node-Disjoint Paths in High-Performance Networks,Liudong Zuo; Pan Lai; Mengxia Michelle Zhu; Chase Q. Wu,Programme,,jsspp2026.txt
+29,2026,paper,SafeWall: A Risk-Aware Job Walltime Recommendation for HPC Scheduling,Kanglin Xu; Zhiling Lan; Michael E. Papka,Programme,,jsspp2026.txt
+29,2026,paper,A Granularity Characterization of Task Scheduling Effectiveness,Sana Taghipour Anvari; David R. Kaeli,Programme,,jsspp2026.txt
+29,2026,paper,Pareto Frontier Optimization for NLP-based Cluster Allocation Directives,Leszek Sliwko; Thorsten Neumann,Programme,,jsspp2026.txt
+29,2026,paper,Opportunistic Resource Reclamation in Kubernetes: From Aggressive Resizing to Flash Jobs,Viktória Spisaková; Radostin Stoyanov; Dalibor Klusácek; Lukás Hejtmánek,Programme,,jsspp2026.txt
+29,2026,paper,Workload Traces from the Frontier Exascale Supercomputer,Ketan Maheshwari; Dalibor Klusácek; Frédéric Suter; Wesley Brewer,Programme,,jsspp2026.txt
+29,2026,paper,From Petascale to Exascale: Evolving User Behavior on the Polaris and Aurora Systems,Niccolò Brembilla; Zhiling Lan; Michael E. Papka,Programme,,jsspp2026.txt
+29,2026,paper,Fusing System Data to Navigate Power-Saving Opportunities,Melanie Cornelius; Greg Cross; Shilpika; Zhiling Lan; Michael E. Papka,Programme,,jsspp2026.txt
+29,2026,paper,Patience vs Restraint as Self-adaptive Scheduling Strategies for Parallel Systems with Barriers,Brenton Walker; Markus Fidler,Programme,,jsspp2026.txt
+29,2026,paper,Sustainable On-Demand HPC through Managed Oversubscription,Aaron Jezghani; Juyeop Baek; Deepa Phanish; Michael Weiner; Jeffrey S. Young,Programme,,jsspp2026.txt
+29,2026,paper,GOA: Memory-Safe Oversubscription for Deep Learning Training Workloads,Vasudha Devarakonda; Dat Nguyen; Khanh Nguyen,Programme,,jsspp2026.txt

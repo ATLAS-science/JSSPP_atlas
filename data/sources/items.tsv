@@ -414,3 +414,19 @@ year	kind	title	people	source
 2025	paper	Performance Models to Support HPC Co-scheduling	Athanasios Tsoukleidis-Karydakis#425/3657;Efstratios Karapanagiotis#425/3990;Nikolaos Triantafyllis#425/3958;Nectarios Koziris#24/4627;Georgios I. Goumas#74/3246	https://dblp.org/rec/conf/jsspp/TsoukleidisKarydakisKTK25.html
 2025	paper	ELiSE: A Tool to Support Algorithmic Design for HPC Co-scheduling	Efstratios Karapanagiotis#425/3990;Nikolaos Triantafyllis#425/3958;Athanasios Tsoukleidis-Karydakis#425/3657;Georgios I. Goumas#74/3246;Nectarios Koziris#24/4627	https://dblp.org/rec/conf/jsspp/KarapanagiotisTTGK25.html
 2025	paper	Deadline Miss Minimization Scheduling for License-Constrained CAE Jobs in Hybrid Cloud Infrastructure	Mohamed Noaman#425/3932;Srishti Dasgupta#386/6382;Michael Gerndt#g/MichaelGerndt	https://dblp.org/rec/conf/jsspp/NoamanDG25.html
+2026	session	Organizers		https://jsspp.org/index.php?page=program
+2026	talk	Organizing committee	Dalibor Klusácek [organizer]#90/5373;Julita Corbalán [organizer]#55/6520;Gonzalo P. Rodrigo [organizer]#163/5538	https://jsspp.org/index.php?page=program
+2026	session	Programme		https://jsspp.org/index.php?page=program
+2026	paper	Prediction-Augmented Scheduling for Minimizing GPU Fragmentation	Robert Chab#416/5030;Fei Li#;Sanjeev Setia#10/2676	https://jsspp.org/index.php?page=program
+2026	paper	MARS-HPC: A Multi-Objective Adaptive RL-Scheduler for Energy-Aware HPC Resource Management	Kyrian Adimora#416/9888;Hongyang Sun#00/2118	https://jsspp.org/index.php?page=program
+2026	paper	Duration-Aware Bandwidth Reservation over Two Node-Disjoint Paths in High-Performance Networks	Liudong Zuo#137/0591;Pan Lai#139/7902;Michelle M. Zhu#z/MengxiaZhu;Chase Q. Wu#76/2904	https://jsspp.org/index.php?page=program
+2026	paper	SafeWall: A Risk-Aware Job Walltime Recommendation for HPC Scheduling	Kanglin Xu#65/1927;Zhiling Lan#07/2007;Michael E. Papka#21/5623	https://jsspp.org/index.php?page=program
+2026	paper	A Granularity Characterization of Task Scheduling Effectiveness	Sana Taghipour Anvari#359/5050;David R. Kaeli#k/DavidRKaeli	https://jsspp.org/index.php?page=program
+2026	paper	Pareto Frontier Optimization for NLP-based Cluster Allocation Directives	Leszek Sliwko#02/5161;Thorsten Neumann#64/2398	https://jsspp.org/index.php?page=program
+2026	paper	Opportunistic Resource Reclamation in Kubernetes: From Aggressive Resizing to Flash Jobs	Viktória Spisaková#324/2068;Radostin Stoyanov#234/4002;Dalibor Klusácek#90/5373;Lukás Hejtmánek#29/6015	https://jsspp.org/index.php?page=program
+2026	paper	Workload Traces from the Frontier Exascale Supercomputer	Ketan Maheshwari#95/7551;Dalibor Klusácek#90/5373;Frédéric Suter#66/3341;Wesley Brewer#63/5754	https://jsspp.org/index.php?page=program
+2026	paper	From Petascale to Exascale: Evolving User Behavior on the Polaris and Aurora Systems	Niccolò Brembilla#423/6174;Zhiling Lan#07/2007;Michael E. Papka#21/5623	https://jsspp.org/index.php?page=program
+2026	paper	Fusing System Data to Navigate Power-Saving Opportunities	Melanie Cornelius#302/5118;Greg Cross#408/2866;Shilpika#;Zhiling Lan#07/2007;Michael E. Papka#21/5623	https://jsspp.org/index.php?page=program
+2026	paper	Patience vs Restraint as Self-adaptive Scheduling Strategies for Parallel Systems with Barriers	Brenton Walker#79/2095;Markus Fidler#56/3522	https://jsspp.org/index.php?page=program
+2026	paper	Sustainable On-Demand HPC through Managed Oversubscription	Aaron Jezghani#310/9442;Juyeop Baek#;Deepa Phanish#156/2771;Michael Weiner#;Jeffrey S. Young#	https://jsspp.org/index.php?page=program
+2026	paper	GOA: Memory-Safe Oversubscription for Deep Learning Training Workloads	Vasudha Devarakonda#;Dat Nguyen#68/10767;Khanh Nguyen#	https://jsspp.org/index.php?page=program
